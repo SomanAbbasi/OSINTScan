@@ -3,9 +3,9 @@ import { constructMetadata } from "@/lib/seo";
 import { ToolPageTemplate } from "@/components/tool-page-template";
 
 export const metadata = constructMetadata({
-  title: "Digital Footprint Check — Audit Your Public Presence | OSINTScan",
+  title: "Digital Footprint Check — Free Personal Footprint Audit | OSINTScan",
   description:
-    "Audit your public digital footprint. Search usernames, email addresses, and phone numbers across 720 publicly queryable sources to discover public profiles and exposure points.",
+    "Audit your public digital footprint. Search usernames, email addresses, and phone numbers across 700+ public sources with privacy-first OSINTScan (OSINT Scan).",
   canonical: "/digital-footprint-check",
 });
 
@@ -13,8 +13,8 @@ export default function DigitalFootprintPage() {
   return (
     <ToolPageTemplate
       h1="Digital Footprint Check"
-      badge="Personal Privacy Hygiene"
-      description="Uncover public accounts, registered profiles, and exposure signals you may have created years ago across the internet. Take control of your public presence."
+      badge="Across 700+ Platforms"
+      description="Uncover public accounts, registered profiles, and exposure signals you may have created years ago across 700+ websites. Take control of your public presence."
       canonical="/digital-footprint-check"
       inputType="username"
       howItWorks={[

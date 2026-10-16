@@ -3,9 +3,9 @@ import { constructMetadata } from "@/lib/seo";
 import { ToolPageTemplate } from "@/components/tool-page-template";
 
 export const metadata = constructMetadata({
-  title: "Phone Lookup — Number & Public Footprint Search | OSINTScan",
+  title: "Phone Lookup — Free Reverse Phone Number Search | OSINTScan",
   description:
-    "Look up international phone numbers to analyze carrier routing, geographic allocation, VoIP classification, and public footprint signals. In-memory and private.",
+    "Look up international phone numbers to analyze carrier routing, geographic allocation, VoIP classification, and public footprint signals with OSINTScan (OSINT Scan).",
   canonical: "/phone-lookup",
 });
 
@@ -88,19 +88,19 @@ export default function PhoneLookupPage() {
       ]}
       relatedTools={[
         {
-          name: "Reverse Phone Lookup",
-          href: "/reverse-phone-lookup",
-          desc: "Deep reverse phone analysis and footprint intelligence.",
+          name: "Username Search",
+          href: "/username-search",
+          desc: "Search public handles across 700+ websites simultaneously.",
         },
         {
-          name: "Phone OSINT",
-          href: "/phone-osint",
-          desc: "Advanced open-source intelligence for telephone numbers.",
+          name: "Email Lookup",
+          href: "/email-lookup",
+          desc: "Discover public service accounts and breach exposure for an email.",
         },
         {
-          name: "Phone Number Information",
-          href: "/phone-number-information",
-          desc: "Detailed telecommunication routing and formatting specs.",
+          name: "Digital Footprint Check",
+          href: "/digital-footprint-check",
+          desc: "Audit your overall public digital footprint and exposure surface.",
         },
       ]}
       relatedGuides={[

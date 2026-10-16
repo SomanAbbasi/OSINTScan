@@ -5,9 +5,9 @@ import { getFAQSchema, getBreadcrumbSchema } from "@/lib/structured-data";
 import { HelpCircle, ArrowRight, ShieldCheck, Lock, Search } from "lucide-react";
 
 export const metadata = constructMetadata({
-  title: "Frequently Asked Questions (FAQ) | OSINTScan",
+  title: "Frequently Asked Questions (FAQ) | OSINTScan (OSINT Scan)",
   description:
-    "Comprehensive answers regarding public footprint audits, username searches, reverse email and phone lookups, data privacy, and ethical OSINT methodologies.",
+    "Comprehensive answers regarding public footprint audits, free username search across 700+ websites, reverse email and phone lookups, privacy guarantees, and ethical OSINT methodologies.",
   canonical: "/faq",
 });
 

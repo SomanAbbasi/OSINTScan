@@ -27,17 +27,17 @@ const HOMEPAGE_FAQS = [
   {
     question: "What is OSINT and what does OSINTScan check?",
     answer:
-      "OSINT (Open Source Intelligence) refers to analyzing publicly available data. OSINTScan (osintscan.app) checks whether a public username, email address, or phone number exists across 600+ publicly queryable websites, developer registries, and open telecommunication registers.",
+      "OSINT (Open Source Intelligence) refers to analyzing publicly available data. OSINTScan (osintscan.app) checks whether a public username, email address, or phone number exists across 700+ publicly queryable websites, developer registries, and open telecommunication registers.",
   },
   {
     question: "How does OSINTScan compare to tools like WhatsMyName or Sherlock?",
     answer:
-      "Sherlock and Maigret are Python command-line tools requiring local terminal setups. WhatsMyName provides raw platform signatures. OSINTScan combines 600+ platform coverage into a modern web browser interface with real-time Server-Sent Events (SSE) streaming, category filtering (Social, Dev, Gaming, Crypto), reverse email/phone modules, and zero database logging.",
+      "Sherlock and Maigret are Python command-line tools requiring local terminal setups. WhatsMyName provides raw platform signatures. OSINTScan combines 700+ platform coverage into a modern web browser interface with real-time Server-Sent Events (SSE) streaming, category filtering (Social, Dev, Gaming, Crypto), reverse email/phone modules, and zero database logging.",
   },
   {
     question: "Is OSINTScan completely free to search usernames across platforms?",
     answer:
-      "Yes, OSINTScan is 100% free with no account registration, no search credits, and no paywalls. You can search any public handle across 600+ websites and export results to CSV or JSON immediately.",
+      "Yes, OSINTScan is 100% free with no account registration, no search credits, and no paywalls. You can search any public handle across 700+ websites and export results to CSV or JSON immediately.",
   },
   {
     question: "Does OSINTScan access private accounts or passwords?",
@@ -59,9 +59,9 @@ const HOMEPAGE_FAQS = [
 import { constructMetadata } from "@/lib/seo";
 
 export const metadata = constructMetadata({
-  title: "OSINTScan — Username, Email & Phone Lookup",
+  title: "OSINTScan – Free Username Search & Digital Footprint Checker",
   description:
-    "Search usernames, email addresses, and phone numbers across publicly accessible sources with transparent, privacy-first OSINT scanning.",
+    "Search usernames, email addresses, and phone numbers across 700+ websites with OSINTScan (osintscan.app). Free, instant, privacy-first OSINT scan with zero logs.",
   canonical: "/",
 });
 
@@ -94,17 +94,17 @@ export default function HomePage() {
       <section className="pt-16 pb-12 sm:pt-20 sm:pb-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto text-center space-y-6">
         {/* Eyebrow */}
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 border border-slate-200/80 text-[11px] font-semibold text-slate-700 tracking-wider uppercase">
-          <span>Public Digital Footprint Search</span>
+          <span>OSINTScan · Public OSINT Scan Platform</span>
         </div>
 
         {/* Heading */}
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-950 tracking-tight max-w-3xl mx-auto leading-tight">
-          Search your public digital footprint.
+          Free Username Search Across 700+ Public Websites
         </h1>
 
         {/* Supporting Copy */}
         <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
-          Search usernames, email addresses, and phone numbers across publicly accessible sources with transparent, privacy-first OSINT scanning.
+          OSINTScan (osintscan.app) lets you search any username, email address, or phone number across 700+ websites—including Instagram, YouTube, TikTok, X (Twitter), Reddit, Spotify, and GitHub—with real-time, zero-log OSINT scanning.
         </p>
 
         {/* Primary Interactive Search Workspace */}

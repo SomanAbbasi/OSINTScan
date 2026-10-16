@@ -14,12 +14,15 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.osintscan.app"
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "OSINTScan | Free Username Search across 600+ Social Media Platforms",
+    default: "OSINTScan – Free Username Search & Digital Footprint Checker | OSINT Scan",
     template: "%s | OSINTScan",
   },
   description:
-    "Free username search and digital footprint scanner across 600+ social media platforms, developer communities, and forums. Real-time OSINT scanning, completely free with zero logs.",
+    "Free username search and public digital footprint scanner across 700+ social media platforms, developer communities, and forums. Real-time OSINT scanning, completely free with zero logs.",
   keywords: [
+    "OSINTScan",
+    "OSINT Scan",
+    "osintscan.app",
     "username search",
     "free username search",
     "social media username search",
@@ -29,6 +32,7 @@ export const metadata: Metadata = {
     "reverse username lookup",
     "osint username search",
     "digital footprint search",
+    "digital footprint checker",
     "whatsmyname alternative",
     "sherlock username search online",
     "username availability checker",

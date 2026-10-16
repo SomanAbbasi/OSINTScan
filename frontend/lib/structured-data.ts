@@ -15,8 +15,8 @@ export function getWebApplicationSchema() {
     "applicationCategory": "SecurityApplication",
     "operatingSystem": "Web Browser, iOS, Android, Windows, macOS, Linux",
     "description":
-      "Privacy-first public digital footprint intelligence and username search across 600+ platforms. Free, real-time, and zero database logging.",
-    "keywords": "osintscan, username search, free username search, whatsmyname alternative, sherlock online, check username across platforms",
+      "Privacy-first public digital footprint intelligence and username search across 700+ platforms. Free, real-time, and zero database logging.",
+    "keywords": "osintscan, osint scan, username search, free username search, social media username search, whatsmyname alternative, sherlock online, check username across platforms",
     "sameAs": [
       "https://github.com/SomanAbbasi/OSINTScan"
     ],
@@ -26,7 +26,7 @@ export function getWebApplicationSchema() {
       "priceCurrency": "USD",
     },
     "featureList": [
-      "Public profile detection across 600+ websites",
+      "Public profile detection across 700+ websites",
       "Reverse email presence verification",
       "International phone carrier & telecom metadata lookup",
       "In-memory ephemeral execution with zero database storage",
@@ -43,11 +43,12 @@ export function getWebSiteSchema() {
     "name": "OSINTScan",
     "alternateName": [
       "OSINT Scan",
+      "osintscan",
       "osintscan.app"
     ],
     "url": "https://www.osintscan.app/",
     "description":
-      "Search usernames, email addresses, and phone numbers across publicly accessible sources with transparent, privacy-first OSINT scanning.",
+      "Search usernames, email addresses, and phone numbers across 700+ publicly accessible sources with transparent, privacy-first OSINT scanning.",
     "potentialAction": {
       "@type": "SearchAction",
       "target": {

@@ -92,9 +92,9 @@ export default function EmailBreachCheckPage() {
           desc: "Discover public service accounts registered to your email.",
         },
         {
-          name: "Email Footprint",
-          href: "/email-footprint",
-          desc: "Analyze your complete email footprint and surface area.",
+          name: "Username Search",
+          href: "/username-search",
+          desc: "Search public handles across 700+ websites simultaneously.",
         },
         {
           name: "Digital Footprint Check",

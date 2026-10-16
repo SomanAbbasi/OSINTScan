@@ -4,9 +4,9 @@ import { constructMetadata } from "@/lib/seo";
 import { ShieldCheck, Compass, Heart, Users, CheckCircle } from "lucide-react";
 
 export const metadata = constructMetadata({
-  title: "About OSINTScan — Mission & Ethics",
+  title: "About OSINTScan (OSINT Scan) — Mission & Methodology",
   description:
-    "Learn about OSINTScan: an ethical, transparent public digital footprint auditing tool built on open-source community research.",
+    "Learn about OSINTScan (osintscan.app): an ethical, transparent public digital footprint auditing tool built on open-source community research across 700+ websites.",
   canonical: "/about",
 });
 

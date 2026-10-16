@@ -3,9 +3,9 @@ import { constructMetadata } from "@/lib/seo";
 import { ToolPageTemplate } from "@/components/tool-page-template";
 
 export const metadata = constructMetadata({
-  title: "Email Lookup — Reverse Email & Exposure Search | OSINTScan",
+  title: "Email Lookup — Free Reverse Email & Exposure Search | OSINTScan",
   description:
-    "Perform a privacy-first email lookup to discover registered services, public avatar hashes, and footprint signals tied to an email address. In-memory and secure.",
+    "Perform a free, privacy-first reverse email lookup to discover registered platform accounts, public avatar hashes, and breach exposure signals with OSINTScan (OSINT Scan).",
   canonical: "/email-lookup",
 });
 
@@ -87,19 +87,19 @@ export default function EmailLookupPage() {
       ]}
       relatedTools={[
         {
-          name: "Reverse Email Lookup",
-          href: "/reverse-email-lookup",
-          desc: "Technical reverse email analysis and registration checks.",
-        },
-        {
           name: "Email Breach Check",
           href: "/email-breach-check",
           desc: "Audit public data breach exposures for any email.",
         },
         {
-          name: "Email OSINT",
-          href: "/email-osint",
-          desc: "Comprehensive open-source email intelligence.",
+          name: "Username Search",
+          href: "/username-search",
+          desc: "Search public handles across 700+ websites simultaneously.",
+        },
+        {
+          name: "Digital Footprint Check",
+          href: "/digital-footprint-check",
+          desc: "Comprehensive personal digital footprint auditing.",
         },
       ]}
       relatedGuides={[

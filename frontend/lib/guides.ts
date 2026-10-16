@@ -445,7 +445,7 @@ export const GUIDES: GuideArticle[] = [
   {
     slug: "whatsmyname-alternative-web-tool",
     title: "Best Free WhatsMyName Alternatives for Online Username OSINT",
-    description: "Looking for a modern, fast WhatsMyName alternative? Discover top browser-based tools for scanning usernames across 600+ platforms with real-time SSE streaming.",
+    description: "Looking for a modern, fast WhatsMyName alternative? Discover top browser-based tools for scanning usernames across 700+ platforms with real-time SSE streaming.",
     readTime: "6 min read",
     publishedAt: "2026-09-20",
     category: "Tool Comparisons",
@@ -462,7 +462,7 @@ export const GUIDES: GuideArticle[] = [
         {
           heading: "2. OSINTScan: The Modern Web-First Alternative",
           body: [
-            "OSINTScan (https://www.osintscan.app) was built specifically to modernize browser-based OSINT investigations. Utilizing asynchronous Server-Sent Events (SSE), OSINTScan streams live hits the millisecond they are detected across 600+ platforms.",
+            "OSINTScan (https://www.osintscan.app) was built specifically to modernize browser-based OSINT investigations. Utilizing asynchronous Server-Sent Events (SSE), OSINTScan streams live hits the millisecond they are detected across 700+ platforms.",
             "It features instant category filtering, verified profile link generation, and one-click CSV and JSON exports with complete zero-logging privacy guarantees.",
           ],
         },
@@ -476,7 +476,7 @@ export const GUIDES: GuideArticle[] = [
         {
           heading: "4. Feature Comparison Summary",
           body: [
-            "Platform Coverage: Both WhatsMyName and OSINTScan cover 600+ public platforms across global networks.",
+            "Platform Coverage: Both WhatsMyName and OSINTScan cover 700+ public platforms across global networks.",
             "Real-time Speed: OSINTScan utilizes concurrent HTTP/2 connections with live SSE updates.",
             "Data Export: Direct CSV and JSON export without needing terminal flags or post-processing scripts.",
           ],
@@ -498,7 +498,7 @@ export const GUIDES: GuideArticle[] = [
         {
           heading: "1. OSINTScan (Best All-in-One Modern Web Tool)",
           body: [
-            "OSINTScan (https://www.osintscan.app) checks 600+ platforms in real time with zero database logging. It provides live streaming SSE results, category filtering (Social, Dev, Gaming, Crypto), and multi-input pivots including reverse email and phone metadata.",
+            "OSINTScan (https://www.osintscan.app) checks 700+ platforms in real time with zero database logging. It provides live streaming SSE results, category filtering (Social, Dev, Gaming, Crypto), and multi-input pivots including reverse email and phone metadata.",
             "Best for: Fast, zero-install investigations from any desktop or mobile browser with exportable CSV/JSON reports.",
           ],
         },
@@ -526,7 +526,7 @@ export const GUIDES: GuideArticle[] = [
         {
           heading: "5. Key Decision Factors",
           body: [
-            "Site Count: Choose tools checking 600+ platforms (like OSINTScan or Sherlock) for comprehensive digital footprint mapping.",
+            "Site Count: Choose tools checking 700+ platforms (like OSINTScan or Sherlock) for comprehensive digital footprint mapping.",
             "Privacy: Ensure your searches are not logged or sold to third-party data brokers. OSINTScan processes all queries strictly in volatile memory.",
           ],
         },

@@ -3,9 +3,9 @@ import { constructMetadata } from "@/lib/seo";
 import { ToolPageTemplate } from "@/components/tool-page-template";
 
 export const metadata = constructMetadata({
-  title: "Username Search — Find Public Profiles | OSINTScan",
+  title: "Username Search — Free Public Account Finder Across 700+ Sites | OSINTScan",
   description:
-    "Search a username across publicly accessible social, developer, community, and profile platforms. Discover public accounts and footprint signals with OSINTScan.",
+    "Free username search across 700+ social media platforms, developer communities, and forums with OSINTScan (OSINT Scan). Instant, real-time, privacy-first lookup.",
   canonical: "/username-search",
 });
 
@@ -13,8 +13,8 @@ export default function UsernameSearchPage() {
   return (
     <ToolPageTemplate
       h1="Username Search"
-      badge="Public Handle Discovery"
-      description="Search a username across publicly accessible social, developer, community, and profile platforms."
+      badge="Across 700+ Platforms"
+      description="Search a username across 700+ publicly accessible social, developer, community, and profile platforms."
       canonical="/username-search"
       inputType="username"
       howItWorks={[
@@ -87,19 +87,19 @@ export default function UsernameSearchPage() {
       ]}
       relatedTools={[
         {
-          name: "Username Lookup",
-          href: "/username-lookup",
-          desc: "Quick handle verification across top online networks.",
+          name: "Email Lookup",
+          href: "/email-lookup",
+          desc: "Discover public accounts and breach exposure for an email.",
         },
         {
-          name: "Find Accounts by Username",
-          href: "/find-accounts-by-username",
-          desc: "Locate linked social media accounts and community footprints.",
+          name: "Phone Lookup",
+          href: "/phone-lookup",
+          desc: "Inspect telecom carrier routing and line classification.",
         },
         {
-          name: "Username OSINT",
-          href: "/username-osint",
-          desc: "Deep open-source intelligence analysis for usernames.",
+          name: "Digital Footprint Check",
+          href: "/digital-footprint-check",
+          desc: "Audit your overall public digital footprint and exposure.",
         },
       ]}
       relatedGuides={[

@@ -21,7 +21,7 @@ Unlike commercial people-search engines or data brokers that collect, aggregate,
 ## 2. Core Modules & Functionality
 
 ### 2.1 Username Presence Detection
-- Searches across 600+ platforms covering social networks, developer hubs, discussion boards, blogs, crypto forums, and gaming services.
+- Searches across 700+ platforms covering social networks, developer hubs, discussion boards, blogs, crypto forums, and gaming services.
 - Uses high-concurrency asynchronous HTTP requests with HTTP/2 connection pooling.
 - Streamed in real-time to the browser via Server-Sent Events (SSE).
 - Classifies platforms into distinct categories:
@@ -96,4 +96,4 @@ A: No. All scans run strictly in memory during the active browser session. Nothi
 A: Sherlock is a command-line tool requiring Python installation. OSINTScan runs in any modern browser on desktop or mobile, streams results in real time, and exports data to CSV/JSON without requiring terminal access.
 
 **Q: Where does the platform detection data come from?**  
-A: OSINTScan integrates and extends the open-source WhatsMyName project definitions, maintaining real-time checks across 600+ platforms.
+A: OSINTScan integrates and extends the open-source WhatsMyName project definitions, maintaining real-time checks across 700+ platforms.

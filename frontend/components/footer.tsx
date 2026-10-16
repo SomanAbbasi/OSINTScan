@@ -14,7 +14,7 @@ export function Footer() {
               <OSINTScanLogo />
             </Link>
             <p className="text-slate-500 text-xs leading-relaxed max-w-sm">
-              Public digital footprint intelligence. Discover publicly accessible profiles and exposure signals across the web with privacy-first scanning.
+              Public digital footprint intelligence. Discover publicly accessible profiles and exposure signals across 700+ websites with privacy-first scanning.
             </p>
             <div className="flex items-center gap-1.5 text-[11px] text-slate-400 pt-1">
               <Shield className="w-3.5 h-3.5 text-slate-400 shrink-0" />
@@ -44,18 +44,18 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/reverse-email-lookup" className="hover:text-slate-950 transition-colors">
-                  Reverse Email Lookup
-                </Link>
-              </li>
-              <li>
-                <Link href="/reverse-phone-lookup" className="hover:text-slate-950 transition-colors">
-                  Reverse Phone Lookup
+                <Link href="/email-breach-check" className="hover:text-slate-950 transition-colors">
+                  Email Breach Check
                 </Link>
               </li>
               <li>
                 <Link href="/digital-footprint-check" className="hover:text-slate-950 transition-colors">
                   Digital Footprint Check
+                </Link>
+              </li>
+              <li>
+                <Link href="/comparisons" className="hover:text-slate-950 transition-colors">
+                  Tool Comparisons
                 </Link>
               </li>
               <li>
