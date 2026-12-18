@@ -6,8 +6,7 @@ from sse_starlette.sse import EventSourceResponse
 
 from backend.app.core.manager import scan_manager
 from backend.app.core.rate_limiter import rate_limiter
-from backend.app.core.scanner import run_osint_orchestrator
-from backend.app.plugins import plugin_registry
+from backend.app.core.scanner import load_platform_rules, run_scan_job
 from backend.app.schemas.scan import (
     ScanCreateRequest,
     ScanResponse,
@@ -29,75 +28,23 @@ async def create_scan(payload: ScanCreateRequest, request: Request, response: Re
             detail=f"Rate limit exceeded. Try again in {retry_after} seconds.",
         )
 
-    target = payload.target or payload.username
-    input_type = payload.inputType or "username"
+    if payload.inputType != "username":
+        raise HTTPException(status_code=400, detail="Only personal username checks are available.")
+    if payload.engines and any(engine.lower() != "whatsmyname" for engine in payload.engines):
+        raise HTTPException(status_code=400, detail="Only the reviewed WhatsMyName catalog is available.")
 
-    # 2. Check available plugins for inputType
-    available_plugins = plugin_registry.get_for_input_type(input_type)
-    if payload.engines:
-        selected_ids = [e.lower() for e in payload.engines]
-        active_plugins = [
-            p for p in available_plugins
-            if p.id.lower() in selected_ids or p.name.lower() in selected_ids
-        ]
-    else:
-        active_plugins = available_plugins
+    sites = load_platform_rules(payload.categories)
+    if not sites:
+        raise HTTPException(status_code=400, detail="No public profile rules match the selected categories.")
 
-    if not active_plugins:
-        raise HTTPException(
-            status_code=status.HTTP_400_BAD_REQUEST,
-            detail=f"No active OSINT engines available for input type '{input_type}'.",
-        )
-
-    # Estimate platform counts based on input type & active engines
-    engine_names = [p.name for p in active_plugins]
-    if input_type == "username":
-        est = 0
-        if any(p.id == "whatsmyname" for p in active_plugins):
-            est += 716
-        if any(p.id == "sherlock" for p in active_plugins):
-            est += 482
-        if any(p.id == "maigret" for p in active_plugins):
-            est += 250
-        if any(p.id == "blackbird" for p in active_plugins):
-            est += 140
-        total_est = max(est, 100)
-    elif input_type == "email":
-        est = 0
-        if any(p.id == "holehe" for p in active_plugins):
-            est += 124
-        if any(p.id == "blackbird" for p in active_plugins):
-            est += 16
-        if any(p.id == "ghunt" for p in active_plugins):
-            est += 2
-        if any(p.id == "breach" for p in active_plugins):
-            est += 2
-        total_est = max(est, 140)
-    elif input_type == "phone":
-        est = 0
-        if any(p.id == "phoneinfoga" for p in active_plugins):
-            est += 68
-        if any(p.id == "ignorant" for p in active_plugins):
-            est += 8
-        if any(p.id == "breach" for p in active_plugins):
-            est += 4
-        total_est = max(est, 80)
-    else:
-        total_est = len(active_plugins) * 10
-
-    # 3. Create scan session
     session = scan_manager.create_scan(
-        target=target,
-        input_type=input_type,
-        engines=engine_names,
-        username=payload.username or target,
-        total_platforms=total_est,
+        target=payload.target,
+        input_type="username",
+        engines=["WhatsMyName"],
+        username=payload.target,
+        total_platforms=len(sites),
     )
-
-    # 4. Launch multi-plugin OSINT orchestrator asynchronously
-    options = {"categories": payload.categories}
-    task = asyncio.create_task(run_osint_orchestrator(session, options))
-    session.task = task
+    session.task = asyncio.create_task(run_scan_job(session, sites))
 
     return ScanResponse(
         scanId=session.scan_id,
@@ -177,7 +124,7 @@ async def stream_scan_events(scan_id: str, request: Request):
     return EventSourceResponse(
         event_generator(),
         headers={
-            "Cache-Control": "no-cache",
+            "Cache-Control": "private, no-store",
             "X-Accel-Buffering": "no",
         },
     )

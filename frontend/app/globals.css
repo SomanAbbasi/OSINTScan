@@ -61,3 +61,14 @@ body {
   }
 }
 
+
+.reading-copy { color: #334155; line-height: 1.8; }
+.reading-copy h2 { margin-top: 2.2rem; margin-bottom: .75rem; color: #0f172a; font-size: 1.5rem; font-weight: 700; line-height: 1.3; }
+.reading-copy h3 { margin-top: 1.4rem; color: #0f172a; font-size: 1.1rem; font-weight: 700; }
+.reading-copy p, .reading-copy ul, .reading-copy ol, .reading-copy details { margin-block: .75rem; }
+.reading-copy ul, .reading-copy ol { padding-left: 1.5rem; }
+.reading-copy ul { list-style: disc; }
+.reading-copy ol { list-style: decimal; }
+.reading-copy li + li { margin-top: .4rem; }
+.reading-copy summary { cursor: pointer; font-weight: 650; color: #0f172a; }
+.reading-copy a { color: #4338ca; text-decoration: underline; text-underline-offset: .18em; }

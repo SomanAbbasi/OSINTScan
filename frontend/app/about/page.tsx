@@ -1,126 +1,30 @@
-import React from "react";
 import Link from "next/link";
+import { ReadingPage } from "@/components/reading-page";
 import { constructMetadata } from "@/lib/seo";
-import { ShieldCheck, Compass, Heart, Users, CheckCircle } from "lucide-react";
+import { PROJECT_URL } from "@/lib/site";
 
 export const metadata = constructMetadata({
-  title: "About OSINTScan (OSINT Scan) — Mission & Methodology",
-  description:
-    "Learn about OSINTScan (osintscan.app): an ethical, transparent public digital footprint auditing tool built on open-source community research across 700+ websites.",
+  title: "About OSINTScan",
+  description: "Meet the maintainer and learn how OSINTScan checks your own public usernames, handles data, and credits WhatsMyName.",
   canonical: "/about",
 });
 
 export default function AboutPage() {
   return (
-    <main className="py-16 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto space-y-8">
-      <div className="space-y-3">
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 text-indigo-600 text-xs font-semibold">
-          <Compass className="w-3.5 h-3.5" />
-          <span>Our Mission</span>
-        </div>
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-          About OSINTScan
-        </h1>
-        <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-          Search your public digital footprint across the web with transparent confidence signals and ethical safeguards.
-        </p>
-      </div>
-
-      <div className="space-y-6 text-sm text-slate-600 leading-relaxed">
-        <div className="p-6 rounded-2xl bg-white border border-slate-200 space-y-3 shadow-xs">
-          <h2 className="text-xl font-bold text-slate-900 ">
-            Why We Built OSINTScan
-          </h2>
-          <p>
-            In today&apos;s hyper-connected internet, most people have created dozens of accounts over the past decade — gaming handles, coding forums, old blogs, and forgotten community memberships. These abandoned public accounts represent digital attack surfaces, identity confusion, and privacy leaks.
-          </p>
-          <p>
-            OSINTScan was created to give individuals, creators, and security researchers a clean, fast, and transparent way to audit public handles, email identifiers, and phone registrations across 700+ websites without predatory paywalls, tracking, or deceptive claims.
-          </p>
-        </div>
-
-        <div className="p-6 rounded-2xl bg-white border border-slate-200 space-y-3 shadow-xs">
-          <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
-            <ShieldCheck className="w-5 h-5 text-indigo-600 " />
-            Our Core Principles
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-            <div className="p-4 rounded-xl bg-slate-50 space-y-1">
-              <span className="font-semibold text-slate-900 text-xs">
-                Transparent Uncertainty
-              </span>
-              <p className="text-xs">
-                We clearly communicate confidence levels. A matching username never proves identity.
-              </p>
-            </div>
-            <div className="p-4 rounded-xl bg-slate-50 space-y-1">
-              <span className="font-semibold text-slate-900 text-xs">
-                Privacy First
-              </span>
-              <p className="text-xs">
-                Anonymous searches are processed ephemerally in RAM and are never permanently stored.
-              </p>
-            </div>
-            <div className="p-4 rounded-xl bg-slate-50 space-y-1">
-              <span className="font-semibold text-slate-900 text-xs">
-                Strictly Public Access
-              </span>
-              <p className="text-xs">
-                We only test public HTTP profile URLs. Private accounts and login walls are never accessed.
-              </p>
-            </div>
-            <div className="p-4 rounded-xl bg-slate-50 space-y-1">
-              <span className="font-semibold text-slate-900 text-xs">
-                Open Source Heritage
-              </span>
-              <p className="text-xs">
-                We proudly build upon the community-maintained WhatsMyName detection dataset.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div className="p-6 rounded-2xl bg-indigo-50/50 border border-indigo-100 text-slate-700 space-y-3">
-          <h2 className="text-lg font-bold text-slate-900 flex items-center gap-2">
-            <Heart className="w-4 h-4 text-rose-500" />
-            Open Source Community Credit
-          </h2>
-          <p className="text-xs leading-relaxed">
-            Our platform detection rules build upon open-source community research including the{" "}
-            <a
-              href="https://github.com/WebBreacher/WhatsMyName"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-indigo-600 font-semibold underline"
-            >
-              WhatsMyName project
-            </a>
-            , Sherlock, Maigret, and Blackbird. Learn more on our{" "}
-            <Link href="/open-source" className="text-indigo-600 underline font-semibold">
-              Open Source Attribution page
-            </Link>
-            .
-          </p>
-        </div>
-
-        <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 text-slate-700 space-y-2">
-          <h2 className="text-sm font-bold text-slate-900">
-            Project Disambiguation &amp; Official Repository
-          </h2>
-          <p className="text-xs leading-relaxed">
-            <strong>OSINTScan</strong> (<code className="text-[11px] font-mono">https://www.osintscan.app/</code>, maintained at{" "}
-            <a
-              href="https://github.com/SomanAbbasi/OSINTScan"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-indigo-600 font-semibold underline"
-            >
-              github.com/SomanAbbasi/OSINTScan
-            </a>
-            ) is a web-based public digital-footprint search application for usernames, email addresses, and phone numbers. It is an independent project and is unrelated to the open-source Go CLI network/domain reconnaissance utility (<code className="text-[11px] font-mono">method-security/osintscan</code>) developed by Method Security.
-          </p>
-        </div>
-      </div>
-    </main>
+    <ReadingPage title="About OSINTScan" intro="OSINTScan helps you find and secure accounts you may have forgotten. It is built and maintained by Soman Abbasi.">
+      <h2>Why the project exists</h2>
+      <p>A username can outlast the account you meant to use it for. Old profiles may still show a public bio, an outdated link or activity you no longer want connected to your current accounts. This tool gives you a starting list for reviewing those traces.</p>
+      <p>The software, dataset changes, and issue history are available in the <a href={PROJECT_URL}>OSINTScan repository</a>. The project is independent of the platforms it checks.</p>
+      <h2 id="public-data">How public username checks work</h2>
+      <p>When you enter a username you use or used, the scanner tests publicly reachable profile routes in a reviewed local dataset. It checks for platform-specific signals, such as a recognizable profile response or a missing-page response. An inaccessible page or an unexpected response may leave a check inconclusive.</p>
+      <p id="accuracy">A matching username does not prove account ownership. Sign in through the platform&rsquo;s official site and consult your own records before changing or reporting an account. Read the <Link href="/how-it-works">methodology and limitations</Link> for details.</p>
+      <h2>Privacy commitment</h2>
+      <p>The app does not log search inputs, keep a search history, or publish result pages. It holds the input and results temporarily in memory to run the check and return a response. Review the <Link href="/privacy">Privacy Policy</Link> for server processing, optional analytics, and advertising disclosures.</p>
+      <h2>WhatsMyName attribution</h2>
+      <p>OSINTScan&rsquo;s public-profile detection rules are adapted from <a href="https://github.com/WebBreacher/WhatsMyName">WhatsMyName by Micah WebBreacher Hoffman and contributors</a>, copyright 2015-2026 Micah Hoffman. The source is the final 691-entry archive published November 9, 2026.</p>
+      <p>We removed entries outside the scope of a personal account audit and normalized the remaining rules for this application. The adapted dataset is available under the <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International license</a>. <a href={`${PROJECT_URL}/blob/main/wmn-data.json`}>View OSINTScan&rsquo;s adapted dataset</a>.</p>
+      <h2>Contact</h2>
+      <p><Link href="/contact">Contact the maintainer</Link> about the tool, its dataset, or the privacy policy.</p>
+    </ReadingPage>
   );
 }

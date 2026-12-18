@@ -1,25 +1,14 @@
-import { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.osintscan.app";
-
+  const disallow = ["/api/"];
   return {
     rules: [
-      {
-        userAgent: "*",
-        allow: "/",
-        disallow: [
-          "/api/",
-          "/scans/",
-          "/results",
-          "/*?*username=*",
-          "/*?*email=*",
-          "/*?*phone=*",
-          "/*?*target=*",
-          "/*?*q=*",
-        ],
-      },
+      { userAgent: "Googlebot", allow: "/", disallow },
+      { userAgent: "Mediapartners-Google", allow: "/", disallow },
+      { userAgent: "*", allow: "/", disallow },
     ],
-    sitemap: `${baseUrl}/sitemap.xml`,
+    sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }

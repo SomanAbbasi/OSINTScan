@@ -79,9 +79,9 @@ export function downloadCSV(summary: ScanSummary) {
   const target = summary.target || summary.username;
   const lines = [
     "# ==================================================================",
-    "# OSINTScan — Digital Footprint Intelligence Report",
+    "# OSINTScan — Personal Username Check",
     "# ==================================================================",
-    `# Target: ${target}`,
+    `# Username: ${target}`,
     `# Input Type: ${summary.inputType || "username"}`,
     `# Active Engines: ${(summary.engines || []).join(", ") || "WhatsMyName"}`,
     `# Scan Timestamp (UTC): ${summary.createdAt}`,
@@ -140,7 +140,7 @@ export function downloadJSON(summary: ScanSummary) {
   const target = summary.target || summary.username;
   const payload = {
     tool: "HandleScope OSINT Hub",
-    tagline: "Extensible Multi-Engine OSINT Intelligence Auditing",
+    tagline: "Personal digital footprint and account security",
     auditMetadata: {
       target,
       username: summary.username,
@@ -201,7 +201,7 @@ export function downloadHTMLReport(summary: ScanSummary) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WhatsMyName Audit Report - @${escapeHtml(summary.username)}</title>
+  <title>OSINTScan Personal Username Check - @${escapeHtml(summary.username)}</title>
   <style>
     * { box-sizing: border-box; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #f8fafc; color: #0f172a; margin: 0; padding: 40px 16px; line-height: 1.5; }

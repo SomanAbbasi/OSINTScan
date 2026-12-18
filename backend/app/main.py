@@ -1,6 +1,6 @@
 import asyncio
 from contextlib import asynccontextmanager
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 
 from backend.app.api.v1.router import api_v1_router
@@ -49,6 +49,15 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+@app.middleware("http")
+async def protect_scan_responses(request: Request, call_next):
+    response = await call_next(request)
+    if request.url.path.startswith(f"{settings.API_V1_STR}/scans"):
+        response.headers["Cache-Control"] = "private, no-store"
+        response.headers["X-Robots-Tag"] = "noindex, follow"
+    return response
+
 
 # Mount API routes
 app.include_router(api_v1_router, prefix=settings.API_V1_STR)

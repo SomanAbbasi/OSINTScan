@@ -55,12 +55,14 @@ export function PlatformsDirectoryClient({
             type="text"
             value={search}
             onChange={(e) => handleSearchChange(e.target.value)}
-            placeholder="Search platforms by name (e.g. GitHub, Reddit)..."
+            aria-label="Filter platforms by name"
+            placeholder="Filter platforms by name"
             className="w-full pl-9 pr-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-1 focus:ring-slate-900"
           />
         </div>
 
         <select
+          aria-label="Filter platforms by category"
           value={category}
           onChange={(e) => handleCategoryChange(e.target.value)}
           className="px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:outline-none focus:ring-1 focus:ring-slate-900"
@@ -80,7 +82,7 @@ export function PlatformsDirectoryClient({
         {paginatedPlatforms.map((p) => (
           <Link
             key={p.slug}
-            href={`/platforms/${p.slug}`}
+            href={`/platforms/${p.slug === "youtube-user2" ? "youtube-channel" : p.slug}`}
             className="group p-5 rounded-2xl bg-white border border-slate-200 hover:border-slate-400 transition-all shadow-xs flex flex-col justify-between"
           >
             <div>
@@ -101,7 +103,7 @@ export function PlatformsDirectoryClient({
             </div>
 
             <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400 group-hover:text-slate-900 font-medium">
-              <span>View Detection Spec</span>
+              <span>Review this platform</span>
               <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
             </div>
           </Link>
@@ -110,7 +112,7 @@ export function PlatformsDirectoryClient({
 
       {filtered.length === 0 ? (
         <div className="p-12 text-center text-slate-400 text-sm">
-          No platforms matched your search criteria.
+          No platforms match these filters.
         </div>
       ) : (
         <Pagination

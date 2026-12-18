@@ -264,7 +264,7 @@ export function ReportModal({ isOpen, onClose, summary, matches }: ReportModalPr
 
         {/* Modal Footer */}
         <div className="p-4 border-t border-slate-200 bg-slate-50 flex items-center justify-between text-xs text-slate-500">
-          <span>WhatsMyName OSINT Auditor</span>
+          <span>OSINTScan Personal Username Check</span>
           <button
             onClick={onClose}
             className="px-4 py-1.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 font-medium transition-colors"

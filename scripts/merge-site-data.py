@@ -6,22 +6,30 @@ Merges upstream WhatsMyName dataset snapshot with local overrides into
 the normalized, production-ready data/generated/sites.json.
 """
 
+import hashlib
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
+from site_policy import PUBLIC_CATEGORIES, public_profile_rule
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
-UPSTREAM_PATH = REPO_ROOT / "data" / "upstream" / "wmn-data.json"
+UPSTREAM_PATH = REPO_ROOT / "wmn-data.json"
 OVERRIDES_PATH = REPO_ROOT / "data" / "overrides" / "overrides.json"
 GENERATED_PATH = REPO_ROOT / "data" / "generated" / "sites.json"
 
 
 def slugify(text: str) -> str:
-    text = text.lower().strip()
-    text = re.sub(r"[^\w\s-]", "", text)
-    text = re.sub(r"[\s_-]+", "-", text)
-    return text.strip("-")
+    folded = unicodedata.normalize("NFKD", text.casefold())
+    ascii_name = folded.encode("ascii", "ignore").decode()
+    name_parts = re.sub(r"[^a-z0-9_\s-]", "", ascii_name)
+    slug = re.sub(r"[\s_-]+", "-", name_parts).strip("-")
+    if slug:
+        return slug
+    digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
+    return f"profile-{digest[:12]}"
 
 
 def calculate_default_confidence(site: dict) -> str:
@@ -55,7 +63,9 @@ def merge_data():
             for item in overrides_content.get("disabled_rules", []):
                 disabled_rule_names.add(item.get("name"))
 
-    raw_sites = upstream.get("sites", [])
+    raw_sites = upstream["sites"]
+    if not all(map(public_profile_rule, raw_sites)):
+        raise SystemExit("The local WhatsMyName catalog contains an unreviewed rule.")
     merged_sites = []
     used_slugs = set()
 
@@ -82,6 +92,8 @@ def merge_data():
         uri_pretty = raw.get("uri_pretty") or uri_check
 
         category = override.get("category") or raw.get("cat", "misc")
+        if category not in PUBLIC_CATEGORIES:
+            raise SystemExit(f"Unsupported public category for {name}")
         confidence = override.get("confidence") or calculate_default_confidence(raw)
         requires_manual = override.get("requiresManualVerification", confidence in ("low", "medium"))
 
@@ -122,6 +134,7 @@ def merge_data():
             "enabledCount": sum(1 for s in merged_sites if s["enabled"]),
             "sites": merged_sites,
         }, f, indent=2, ensure_ascii=False)
+        f.write("\n")
 
     print(f"Successfully generated {len(merged_sites)} normalized sites in {GENERATED_PATH}")
     print(f"Enabled: {sum(1 for s in merged_sites if s['enabled'])}, Overrides applied: {len(overrides_data)}")

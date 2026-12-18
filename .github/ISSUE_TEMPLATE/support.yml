@@ -1,0 +1,21 @@
+name: OSINTScan support
+description: Report an app problem or suggest an improvement.
+title: "[Support] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be public. Leave out usernames, passwords, contact details,
+        account recovery information, and private screenshots.
+  - type: input
+    id: page
+    attributes:
+      label: Page or feature
+      placeholder: Guides or username check
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Share the steps to reproduce the issue and what you expected.
+    validations:
+      required: true

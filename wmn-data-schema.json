@@ -163,12 +163,10 @@
             "type": "string",
             "description": "Site category",
             "enum": [
-              "archived",
               "art",
               "blog",
               "business",
               "coding",
-              "dating",
               "finance",
               "gaming",
               "health",
@@ -177,13 +175,10 @@
               "misc",
               "music",
               "news",
-              "political",
-              "search",
               "shopping",
               "social",
               "tech",
-              "video",
-              "xx NSFW xx"
+              "video"
             ],
             "examples": [
               "social"

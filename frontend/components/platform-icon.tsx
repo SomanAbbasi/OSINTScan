@@ -11,9 +11,8 @@ import {
   Headphones,
   CircleDollarSign,
   ShoppingBag,
-  Heart,
   Compass,
-  Image,
+  Image as ImageIcon,
   Rss,
   Search,
   Briefcase,
@@ -25,9 +24,7 @@ interface PlatformIconProps {
   className?: string;
 }
 
-export function PlatformIcon({ category = "misc", name, className = "w-5 h-5" }: PlatformIconProps) {
-  const initial = name.charAt(0).toUpperCase();
-
+export function PlatformIcon({ category = "misc", className = "w-5 h-5" }: PlatformIconProps) {
   const getCategoryIcon = () => {
     switch (category.toLowerCase()) {
       case "coding":
@@ -50,12 +47,10 @@ export function PlatformIcon({ category = "misc", name, className = "w-5 h-5" }:
         return <CircleDollarSign className={className} />;
       case "shopping":
         return <ShoppingBag className={className} />;
-      case "dating":
-        return <Heart className={className} />;
       case "hobby":
         return <Compass className={className} />;
       case "images":
-        return <Image className={className} />;
+        return <ImageIcon className={className} />;
       case "news":
         return <Rss className={className} />;
       case "search":
@@ -68,7 +63,7 @@ export function PlatformIcon({ category = "misc", name, className = "w-5 h-5" }:
   };
 
   return (
-    <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 border border-indigo-100 font-bold text-xs select-none">
+    <div aria-hidden className="flex items-center justify-center w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 border border-indigo-100 font-bold text-xs select-none">
       {getCategoryIcon()}
     </div>
   );

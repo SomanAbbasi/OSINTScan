@@ -123,9 +123,10 @@ export const getScanStatus = getScanSummary;
 
 export async function cancelScan(scanId: string): Promise<void> {
   const apiBase = getApiBase();
-  await fetch(`${apiBase}/api/v1/scans/${scanId}/cancel`, {
+  const response = await fetch(`${apiBase}/api/v1/scans/${scanId}/cancel`, {
     method: "POST",
   });
+  if (!response.ok) throw new Error("The check could not be cancelled.");
 }
 
 export function getScanEventsUrl(scanId: string): string {

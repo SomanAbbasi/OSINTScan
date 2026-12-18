@@ -1,98 +1,40 @@
-# HandleScope
+# OSINTScan
 
-<div align="center">
-  <img src="frontend/public/handlescope-preview.png" alt="HandleScope Logo" width="120" onerror="this.style.display='none'" />
-  <h3>Search your public username footprint across the web.</h3>
-  <p>Production-grade, privacy-aware public username enumeration and OSINT auditing engine.</p>
-</div>
+[OSINTScan](https://www.osintscan.app) is a personal digital-footprint and account-security tool maintained by Soman Abbasi. It checks candidate public profiles for your own username. A possible match does not establish account ownership.
 
----
+## Development
 
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC--BY--SA--4.0-blue.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
-[![Platforms Tracked](https://img.shields.io/badge/Platforms-700%2B-indigo.svg)](data/manifest.json)
-[![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688.svg)](backend/)
-[![Next.js](https://img.shields.io/badge/Frontend-Next.js%2015-black.svg)](frontend/)
+The Next.js frontend lives in `frontend/`. The FastAPI backend runs the reviewed username checks. The frontend and API must be deployed together so the live scanner and platform directory use the same catalog.
 
-HandleScope is a browser-based username footprint auditing tool. A user enters a public username or handle, and the application queries 700+ public websites in real-time using community-maintained detection fingerprints, returning possible profile URLs with transparent confidence labels.
-
----
-
-<img width="1919" height="996" alt="Screenshot 2026-09-24 014044" src="https://github.com/user-attachments/assets/7df3b04d-21b3-40f0-9d9a-3a4b108e8fed" />
-
-## 🌟 Key Features
-
-* **⚡ Real-Time Streaming (SSE):** High-concurrency async scanner in Python (FastAPI + `httpx`) streams results directly to the browser via Server-Sent Events.
-* **🛡️ Responsible OSINT Disclosures:** Results clearly state uncertainty: *"Possible public profile found. Ownership is not confirmed. Manual verification recommended."*
-* **🔒 Privacy by Design:** Anonymous queries are processed ephemerally in server memory; no permanent search history is stored.
-* **📊 Comprehensive Exports:** Download audit reports in **CSV**, **JSON**, or generate a clean **Printable HTML report**.
-* **🌐 Complete SEO Architecture:** High-intent landing pages, JSON-LD schemas (`WebApplication`, `FAQPage`, `BreadcrumbList`, `Article`), and static platform directories.
-* **🔄 Upstream Data Pipeline:** Separated data layers (`data/upstream/`, `data/overrides/`, `data/generated/`) with automated weekly synchronization via GitHub Actions.
-
----
-
-## 🚀 Quick Start
-
-### 1. Prerequisites
-* Python 3.12+
-* Node.js 20+ & npm
-
-### 2. Install & Initialize
-```bash
-# Clone the repository
-git clone https://github.com/your-org/handlescope.git
-cd handlescope
-
-# Install backend dependencies
-pip install -r backend/requirements.txt
-
-# Run data normalization and validation pipeline
-npm run data:import
-npm run data:merge
-npm run data:validate
-
-# Install frontend dependencies
-npm --prefix frontend install
+```sh
+npm --prefix frontend ci
+python -m pip install -r backend/requirements.txt
+npm run dev:backend
 ```
 
-### 3. Run Development Servers
-```bash
-# Terminal 1: Start FastAPI backend (Port 8000)
-npm run dev:backend
+In a second terminal:
 
-# Terminal 2: Start Next.js frontend (Port 3000)
+```sh
 npm run dev:frontend
 ```
 
-Visit **[http://localhost:3000](http://localhost:3000)** in your browser.
+Verify changes with `npm run lint`, `npm run build`, and `python -m pytest backend/tests`. See [frontend environment options](frontend/.env.example) for the support inbox override, consent-gated analytics, and AdSense ownership verification.
 
----
+## Dataset and attribution
 
-## 🧪 Testing
+The scanner uses the checked-in [cleaned WhatsMyName dataset](wmn-data.json), derived from the 691-rule archive published November 9, 2026. WhatsMyName is copyright 2015–2026 Micah Hoffman and is available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit goes to [WhatsMyName and its contributors](https://github.com/WebBreacher/WhatsMyName).
 
-```bash
-# Run backend unit and integration tests (16 tests)
-pytest backend/tests -v
+OSINTScan excludes adult, dating, archived, and out-of-scope checks and publishes a reviewed subset under the same license. The archive commit and original checksum are recorded in [the data manifest](data/manifest.json). Runtime checks and the directory use generated files derived from the local catalog.
 
-# Run site rules validation
-npm run data:validate
-
-# Run smoke test on platform rules
-npm run data:test
+```sh
+python scripts/merge-site-data.py
+python scripts/generate-platform-index.py
+python scripts/validate-site-rules.py
+python scripts/check-upstream-updates.py
 ```
 
----
+To reproduce the cleaned source from the original archive, pass a local copy of the JSON from the commit in the manifest to `python scripts/import-upstream-data.py <file>` before rebuilding the indexes. The import verifies the archive checksum and applies the repository policy before writing any dataset.
 
-## 📜 Open-Source Attribution
+## Advertising setup
 
-HandleScope uses and adapts platform detection fingerprints from the community-maintained **[WhatsMyName](https://github.com/WebBreacher/WhatsMyName)** dataset by Micah "WebBreacher" Hoffman and hundreds of global contributors.
-
-* **Dataset License:** [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](http://creativecommons.org/licenses/by-sa/4.0/)
-* **Attribution Page:** Visit `/open-source` within the application for complete licensing notices, adaptation details, and instructions for submitting platform corrections upstream.
-
----
-
-## ⚖️ Terms of Use & Ethical Stance
-
-HandleScope only checks publicly accessible profile pages. It does not access private accounts, bypass login systems, solve CAPTCHAs, or circumvent rate limits. 
-
-**Prohibited Uses:** Stalking, harassment, doxxing, identity theft, or unauthorized profiling. See `/terms` for the full Acceptable Use Policy.
+`ADSENSE_PUBLISHER_ID` adds the optional account verification meta tag. Use the authorized seller record from AdSense in `frontend/public/ads.txt`. Ownership verification and the placeholder do not load ad code. Configure the applicable consent flow before enabling the advertising slot on editorial pages. Keep ads away from the username form and results.

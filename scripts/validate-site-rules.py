@@ -18,14 +18,10 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
+from site_policy import PUBLIC_CATEGORIES
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 GENERATED_PATH = REPO_ROOT / "data" / "generated" / "sites.json"
-
-ALLOWED_CATEGORIES = {
-    "archived", "art", "blog", "business", "coding", "dating", "finance",
-    "gaming", "health", "hobby", "images", "misc", "music", "news",
-    "political", "search", "shopping", "social", "tech", "video", "xx NSFW xx"
-}
 
 DISALLOWED_HOSTS = {
     "localhost", "127.0.0.1", "0.0.0.0", "169.254.169.254", "metadata.google.internal"
@@ -72,8 +68,8 @@ def validate_rules():
         # 1. Required fields
         if not name:
             errors.append(f"Site #{idx}: Missing 'name'")
-        if not slug:
-            errors.append(f"Site #{idx} ({name}): Missing 'slug'")
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+            errors.append(f"Site #{idx} ({name}): Invalid public route slug")
         if not uri_check:
             errors.append(f"Site #{idx} ({name}): Missing 'uriCheck'")
 
@@ -106,7 +102,7 @@ def validate_rules():
                 errors.append(f"Site '{name}': Invalid mCode '{m_code}'")
 
         # 6. Category validation
-        if cat and cat not in ALLOWED_CATEGORIES:
+        if cat and cat not in PUBLIC_CATEGORIES:
             errors.append(f"Site '{name}': Category '{cat}' not in recognized categories list")
 
     if errors:

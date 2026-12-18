@@ -2,7 +2,7 @@
   "name": "handlescope",
   "version": "1.0.0",
   "private": true,
-  "description": "HandleScope — Search your public username footprint across the web",
+  "description": "HandleScope \u2014 Search your public username footprint across the web",
   "scripts": {
     "data:import": "python scripts/import-upstream-data.py",
     "data:merge": "python scripts/merge-site-data.py",
@@ -13,7 +13,9 @@
     "dev:backend": "uvicorn backend.app.main:app --host 0.0.0.0 --port 8000 --reload",
     "test:backend": "pytest backend/tests -v",
     "dev:frontend": "npm --prefix frontend run dev",
-    "build:frontend": "npm --prefix frontend run build"
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint"
   },
   "keywords": [
     "handlescope",

@@ -45,51 +45,22 @@ def test_plugins_registry():
 def test_api_plugins_list():
     resp = client.get("/api/v1/plugins")
     assert resp.status_code == 200
-    data = resp.json()
-    assert len(data) >= 6
-    ids = [p["id"] for p in data]
-    assert "whatsmyname" in ids
-    assert "blackbird" in ids
-    assert "holehe" in ids
-    assert "ghunt" in ids
-    assert "ignorant" in ids
-    assert "breach" in ids
+    assert [plugin["id"] for plugin in resp.json()] == ["whatsmyname"]
 
 
-def test_create_email_scan():
-    resp = client.post(
-        "/api/v1/scans",
-        json={"target": "security_test@example.com", "inputType": "email"},
-    )
-    assert resp.status_code == 201
-    data = resp.json()
-    assert "scanId" in data
-    assert data["target"] == "security_test@example.com"
-    assert data["inputType"] == "email"
-    assert len(data["engines"]) > 0
+@pytest.mark.parametrize("input_type,target", [
+    ("email", "test@example.com"),
+    ("phone", "+12025550101"),
+    ("breach", "test@example.com"),
+])
+def test_non_username_scans_are_unavailable(input_type, target):
+    resp = client.post("/api/v1/scans", json={"target": target, "inputType": input_type})
+    assert resp.status_code == 400
 
 
-def test_create_phone_scan():
-    resp = client.post(
-        "/api/v1/scans",
-        json={"target": "+14155552671", "inputType": "phone"},
-    )
-    assert resp.status_code == 201
-    data = resp.json()
-    assert "scanId" in data
-    assert data["target"] == "+14155552671"
-    assert data["inputType"] == "phone"
-
-
-def test_create_breach_scan():
-    resp = client.post(
-        "/api/v1/scans",
-        json={"target": "audit_victim@gmail.com", "inputType": "breach"},
-    )
-    assert resp.status_code == 201
-    data = resp.json()
-    assert "scanId" in data
-    assert data["inputType"] == "breach"
+def test_public_scan_rejects_unreviewed_engines():
+    resp = client.post("/api/v1/scans", json={"target": "sample_name", "engines": ["sherlock"]})
+    assert resp.status_code == 400
 
 
 def test_invalid_input_validation():
@@ -208,18 +179,6 @@ def test_holehe_plugin_loading():
     assert len(funcs) >= 120, f"Expected >= 120 functions, got {len(funcs)}"
 
 
-def test_email_scan_estimation():
-    resp = client.post(
-        "/api/v1/scans",
-        json={"target": "test_user_osint@gmail.com", "inputType": "email"},
-    )
-    assert resp.status_code == 201
-    data = resp.json()
-    assert data["totalPlatforms"] >= 130
-    assert "Holehe" in data["engines"]
-    assert "Blackbird" in data["engines"]
-
-
 def test_phoneinfoga_plugin_execution():
     import asyncio
     from backend.app.plugins.phoneinfoga_plugin import PhoneInfogaPlugin
@@ -247,18 +206,3 @@ def test_phoneinfoga_plugin_execution():
     assert telephony.metadata["e164"] == "+14155552671"
     assert telephony.metadata["countryCode"] == "+1"
     assert "lineType" in telephony.metadata
-
-
-def test_phone_scan_engines():
-    resp = client.post(
-        "/api/v1/scans",
-        json={"target": "+14155552671", "inputType": "phone"},
-    )
-    assert resp.status_code == 201
-    data = resp.json()
-    assert "PhoneInfoga" in data["engines"]
-    assert "Ignorant" in data["engines"]
-    assert "Breach Intelligence" in data["engines"]
-    assert data["totalPlatforms"] >= 75
-
-

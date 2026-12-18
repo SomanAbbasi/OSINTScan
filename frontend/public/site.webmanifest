@@ -1,7 +1,7 @@
 {
   "name": "OSINTScan \u2014 Public Digital Footprint Search",
   "short_name": "OSINTScan",
-  "description": "Search usernames, emails, and phone numbers across publicly accessible sources.",
+  "description": "Check your own public usernames and secure old accounts.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

@@ -18,7 +18,7 @@ class WhatsMyNamePlugin(BaseOSINTPlugin):
     id = "whatsmyname"
     name = "WhatsMyName"
     version = "1.0.0"
-    description = "Checks public handle existence across 700+ websites and services."
+    description = "Checks candidate public profiles against the reviewed WhatsMyName catalog."
     icon = "user-check"
     supported_input_types = ["username"]
 

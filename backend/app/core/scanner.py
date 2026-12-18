@@ -24,7 +24,7 @@ def load_platform_rules(category_filter: Optional[List[str]] = None) -> List[Pla
 
     rules = []
     for raw in data.get("sites", []):
-        if not raw.get("enabled", True):
+        if not raw.get("enabled", True) or raw.get("postBody"):
             continue
         if category_filter and raw.get("category") not in category_filter:
             continue
@@ -84,7 +84,6 @@ async def check_single_platform(
             headers = {
                 "User-Agent": settings.USER_AGENT,
                 "Accept-Language": "en-US,en;q=0.9",
-                "Cookie": "SOCS=CAESHAgBEhJnd3NfMjAyMzA4MTAtMF9SQzIaAmVuIAEaBgiAo_CmBg; CONSENT=YES+cb.20210720-07-p0.en+FX+410",
             }
             if site.headers:
                 headers.update(site.headers)
@@ -100,23 +99,12 @@ async def check_single_platform(
                 else:
                     profile_url = url
 
-                if site.postBody:
-                    post_body_str = json.dumps(site.postBody) if isinstance(site.postBody, (dict, list)) else str(site.postBody)
-                    post_payload = post_body_str.replace("{account}", candidate)
-                    response = await client.post(
-                        url,
-                        content=post_payload,
-                        headers=headers,
-                        timeout=settings.SCAN_SITE_TIMEOUT_SECONDS,
-                        follow_redirects=True,
-                    )
-                else:
-                    response = await client.get(
-                        url,
-                        headers=headers,
-                        timeout=settings.SCAN_SITE_TIMEOUT_SECONDS,
-                        follow_redirects=True,
-                    )
+                response = await client.get(
+                    url,
+                    headers=headers,
+                    timeout=settings.SCAN_SITE_TIMEOUT_SECONDS,
+                    follow_redirects=False,
+                )
 
                 duration_ms = int((time.monotonic() - start_time) * 1000)
                 status_code = response.status_code
@@ -202,7 +190,7 @@ async def run_scan_job(session: ScanSession, sites: List[PlatformRule]):
     semaphore = asyncio.Semaphore(settings.SCAN_MAX_CONCURRENCY)
 
     limits = httpx.Limits(max_keepalive_connections=20, max_connections=50)
-    async with httpx.AsyncClient(limits=limits, verify=False) as client:
+    async with httpx.AsyncClient(limits=limits) as client:
         tasks = [
             check_single_platform(client, session, site, semaphore)
             for site in sites

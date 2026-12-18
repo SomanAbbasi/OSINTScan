@@ -61,8 +61,8 @@ class PluginInfo(BaseModel):
 class ScanCreateRequest(BaseModel):
     target: Optional[str] = Field(default=None, description="Target query: username, email, E.164 phone, or breach query")
     username: Optional[str] = Field(default=None, description="Legacy username input parameter for backward compatibility")
-    inputType: str = Field(default="username", description="Input category: 'username', 'email', 'phone', or 'breach'")
-    engines: Optional[List[str]] = Field(default=None, description="Optional list of specific engine IDs to execute")
+    inputType: str = Field(default="username", description="Input category. Public scans accept usernames only.")
+    engines: Optional[List[str]] = Field(default=None, description="Optional engine IDs. Public scans accept WhatsMyName only.")
     categories: Optional[List[str]] = Field(default=None, description="Optional platform category filter")
 
     @model_validator(mode="before")
@@ -90,6 +90,8 @@ class ScanCreateRequest(BaseModel):
         data["username"] = target
 
         # Validate input format according to inputType
+        if not isinstance(input_type, str):
+            raise ValueError("Input type must be a string.")
         input_type_normalized = input_type.lower().strip()
         data["inputType"] = input_type_normalized
 

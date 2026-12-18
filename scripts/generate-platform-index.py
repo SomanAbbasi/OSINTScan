@@ -68,12 +68,14 @@ def generate_platform_index():
     display_index = []
 
     for site in sites:
+        if not site["enabled"]:
+            continue
         slug = site["slug"]
         name = site["name"]
         cat = site.get("category", "misc")
         uri_check = site.get("uriCheck", "")
         parsed = urlparse(uri_check)
-        official_url = f"{parsed.scheme}://{parsed.netloc}"
+        official_url = "" if "{account}" in parsed.netloc else f"{parsed.scheme}://{parsed.netloc}"
 
         icon = CATEGORY_ICONS.get(cat, "globe")
         color = CATEGORY_COLORS.get(cat, "#6366f1")
@@ -113,6 +115,7 @@ def generate_platform_index():
             "count": len(display_index),
             "platforms": display_index,
         }, f, indent=2, ensure_ascii=False)
+        f.write("\n")
 
     print(f"Generated platform display index with {len(display_index)} items in {PLATFORM_DISPLAY_PATH}")
 

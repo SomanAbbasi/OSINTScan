@@ -1,37 +1,31 @@
-import React from "react";
 import Link from "next/link";
-import { constructMetadata } from "@/lib/seo";
 import { getAllPlatforms } from "@/lib/platforms";
-import { PlatformIcon } from "@/components/platform-icon";
-import { Layers, ArrowRight, ExternalLink } from "lucide-react";
+import { PLATFORM_ARTICLES } from "@/lib/platform-articles";
+import { constructMetadata } from "@/lib/seo";
 import { PlatformsDirectoryClient } from "./client";
 
 export const metadata = constructMetadata({
-  title: "Supported Platforms Directory (700+ Sites) | OSINTScan",
-  description:
-    "Browse the full directory of 700+ public websites, communities, and developer hubs audited by OSINTScan's footprint detection engine.",
+  title: "Public Profile Coverage",
+  description: "Browse the reviewed platforms available for your personal username self-audit.",
   canonical: "/platforms",
+  noIndex: true,
 });
 
 export default function PlatformsPage() {
   const platforms = getAllPlatforms();
-  const categories = Array.from(new Set(platforms.map((p) => p.category))).sort();
-
+  const categories = Array.from(new Set(platforms.map(({ category }) => category))).sort();
   return (
-    <main className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-8">
-      <div className="space-y-3 max-w-3xl">
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 text-indigo-600 text-xs font-semibold">
-          <Layers className="w-3.5 h-3.5" />
-          <span>{platforms.length} Platforms Cataloged</span>
-        </div>
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-          Supported Platforms Directory
-        </h1>
-        <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-          Every platform below is tested using community-maintained detection fingerprints. Click any platform to view its profile URL pattern, detection rules, and verification guidance.
-        </p>
-      </div>
-
+    <main className="mx-auto max-w-6xl space-y-6 px-5 py-14">
+      <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Public profile coverage</h1>
+      <p className="max-w-2xl leading-7 text-slate-600">
+        Browse the {platforms.length} platform rules in the username self-audit. Each check evaluates a public profile signal.
+        Results can become stale as platforms change. <Link href="/how-it-works">How the checks work</Link>.
+      </p>
+      <nav aria-label="Featured account reviews" className="flex flex-wrap gap-4 text-sm font-medium">
+        {Object.entries(PLATFORM_ARTICLES).map(([slug, article]) => (
+          <Link key={slug} href={`/platforms/${slug}`}>{article.name} account review</Link>
+        ))}
+      </nav>
       <PlatformsDirectoryClient platforms={platforms} categories={categories} />
     </main>
   );

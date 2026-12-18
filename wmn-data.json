@@ -14,15 +14,14 @@
     "mbiesiad",
     "Micah Hoffman",
     "mtedholm",
+    "NovaCode37",
     "Owen Ross"
   ],
   "categories": [
-    "archived",
     "art",
     "blog",
     "business",
     "coding",
-    "dating",
     "finance",
     "gaming",
     "health",
@@ -31,33 +30,12 @@
     "misc",
     "music",
     "news",
-    "political",
-    "search",
     "shopping",
     "social",
     "tech",
-    "video",
-    "xx NSFW xx"
+    "video"
   ],
   "sites": [
-    {
-      "name": "247CTF",
-      "uri_check": "https://247ctf.com/progress/{account}",
-      "e_code": 200,
-      "e_string": "avatar-container d-flex",
-      "m_string": "",
-      "m_code": 302,
-      "known": [
-        "pottm",
-        "jusb3"
-      ],
-      "cat": "tech",
-      "protection": [
-        "captcha",
-        "cloudflare",
-        "multiple"
-      ]
-    },
     {
       "name": "247sports",
       "uri_check": "https://247sports.com/User/{account}/",
@@ -101,20 +79,6 @@
       "cat": "hobby"
     },
     {
-      "name": "7cup",
-      "uri_check": "https://www.7cups.com/@{account}",
-      "e_code": 200,
-      "e_string": "Profile - 7 Cups",
-      "m_string": "Oops! The content you're attempting to access could not be found.",
-      "m_code": 404,
-      "known": [
-        "john",
-        "jbob"
-      ],
-      "cat": "social",
-      "valid": false
-    },
-    {
       "name": "7dach",
       "uri_check": "https://7dach.ru/profile/{account}",
       "e_code": 200,
@@ -154,32 +118,6 @@
       "cat": "coding"
     },
     {
-      "name": "AdmireMe.VIP",
-      "uri_check": "https://admireme.vip/{account}/",
-      "e_code": 200,
-      "e_string": "creator-stat subscriber",
-      "m_string": "<title>Page Not Found |",
-      "m_code": 404,
-      "known": [
-        "justjessicarabbit",
-        "savannah250xo"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "adultism",
-      "uri_check": "https://www.adultism.com/profile/{account}",
-      "e_code": 200,
-      "e_string": "Last login:",
-      "m_string": "<title> Not Found",
-      "m_code": 404,
-      "known": [
-        "laura",
-        "sara"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "ADVFN",
       "uri_check": "https://uk.advfn.com/forum/profile/{account}",
       "e_code": 200,
@@ -191,20 +129,6 @@
         "crypto1"
       ],
       "cat": "finance"
-    },
-    {
-      "name": "Albicla",
-      "uri_check": "https://albicla.com/{account}/post/1",
-      "uri_pretty": "https://albicla.com/{account}",
-      "e_code": 500,
-      "e_string": "500 Post tymczasowo niedostępny",
-      "m_string": "404 Nie znaleziono użytkownika",
-      "m_code": 200,
-      "known": [
-        "GazetaPolska",
-        "GPCodziennie"
-      ],
-      "cat": "social"
     },
     {
       "name": "alik",
@@ -246,59 +170,6 @@
       "cat": "blog"
     },
     {
-      "name": "AmericanThinker",
-      "uri_check": "https://www.americanthinker.com/author/{account}/",
-      "e_code": 200,
-      "e_string": "class=\"author_image\"",
-      "m_string": "title>404 Not Found</title>",
-      "m_code": 404,
-      "known": [
-        "james_g_robertson",
-        "monicashowalter"
-      ],
-      "cat": "political"
-    },
-    {
-      "name": "AniList",
-      "uri_check": "https://graphql.anilist.co",
-      "uri_pretty": "https://anilist.co/user/{account}",
-      "post_body": "{\"query\":\"query{User(name:\\\"{account}\\\"){id name}}\"}",
-      "headers": {
-        "Accept": "application/json",
-        "Content-Type": "application/json"
-      },
-      "e_code": 200,
-      "e_string": "\"id\":",
-      "m_string": "Not Found",
-      "m_code": 404,
-      "known": [
-        "test",
-        "johndoe"
-      ],
-      "cat": "social"
-    },
-    {
-      "name": "Anime-Planet",
-      "uri_check": "https://www.anime-planet.com/api/validation/username",
-      "uri_pretty": "https://www.anime-planet.com/users/{account}",
-      "post_body": "{\"username\":\"{account}\"}",
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "e_code": 400,
-      "e_string": "\"msg\":\"Username is unavailable\"",
-      "m_string": "\"status\":\"ok\"",
-      "m_code": 200,
-      "known": [
-        "zala",
-        "lindapearl"
-      ],
-      "cat": "social",
-      "protection": [
-        "cloudflare"
-      ]
-    },
-    {
       "name": "Aparat",
       "uri_check": "https://www.aparat.com/api/fa/v1/user/user/information/username/{account}",
       "uri_pretty": "https://www.aparat.com/{account}",
@@ -311,27 +182,6 @@
         "Dokhmal1389"
       ],
       "cat": "video"
-    },
-    {
-      "name": "Apex Legends",
-      "uri_check": "https://api.tracker.gg/api/v2/apex/standard/profile/origin/{account}",
-      "uri_pretty": "https://apex.tracker.gg/apex/profile/origin/{account}/overview",
-      "headers": {
-        "Accept-Language": "en-US,en;q=0.5",
-        "Origin": "https://apex.tracker.gg",
-        "Referer": "https://apex.tracker.gg/",
-        "TE": "trailers",
-        "User-Agent": "Mozilla/5.0 (X11; Linux i686; rv:128.0) Gecko/20100101 Firefox/128.0"
-      },
-      "e_code": 200,
-      "e_string": "platformInfo",
-      "m_string": "CollectorResultStatus::NotFound",
-      "m_code": 404,
-      "known": [
-        "tttcheekyttt",
-        "RollsRoyce_Dawn"
-      ],
-      "cat": "gaming"
     },
     {
       "name": "appian Community",
@@ -402,20 +252,6 @@
         "sammy"
       ],
       "cat": "gaming"
-    },
-    {
-      "name": "Arsmate",
-      "uri_check": "https://arsmate.com/api/creators/{account}",
-      "uri_pretty": "https://arsmate.com/{account}",
-      "e_code": 200,
-      "e_string": "\"success\":true",
-      "m_string": "404,\"Server Error",
-      "m_code": 404,
-      "known": [
-        "Angelic",
-        "Vardoc"
-      ],
-      "cat": "xx NSFW xx"
     },
     {
       "name": "Artbreeder",
@@ -497,41 +333,6 @@
       "cat": "music"
     },
     {
-      "name": "Avid Community",
-      "uri_check": "https://community.avid.com/members/{account}/default.aspx",
-      "headers": {
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/png,image/svg+xml,*/*;q=0.8",
-        "Cache-Control": "no-cache",
-        "Host": "community.avid.com",
-        "User-Agent": "Mozilla/5.0 (X11; Linux i686; rv:128.0) Gecko/20100101 Firefox/128.0"
-      },
-      "e_code": 200,
-      "e_string": "My Activity",
-      "m_string": "The user you requested cannot be found.",
-      "m_code": 302,
-      "known": [
-        "Thayne",
-        "Admin"
-      ],
-      "cat": "music",
-      "protection": [
-        "cloudflare"
-      ]
-    },
-    {
-      "name": "babepedia",
-      "uri_check": "https://www.babepedia.com/user/{account}",
-      "e_code": 200,
-      "e_string": "'s Page</title>",
-      "m_string": "Profile not found",
-      "m_code": 404,
-      "known": [
-        "cherry",
-        "betty"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "BabyPips",
       "uri_check": "https://forums.babypips.com/u/{account}.json",
       "uri_pretty": "https://forums.babypips.com/u/{account}/summary",
@@ -589,37 +390,6 @@
       ]
     },
     {
-      "name": "BDSMLR",
-      "uri_check": "https://api-prod.bdsmlr.com/v2/api/blog-tag-affinity",
-      "uri_pretty": "https://bdsmlr.com/blog/{account}",
-      "post_body": "{\"blog_name\":\"{account}\"}",
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "e_code": 200,
-      "e_string": "\"blogId\":",
-      "m_string": "\"error\":\"blog_id or blog_name required\"",
-      "m_code": 400,
-      "known": [
-        "themunch",
-        "shibari4all"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "bdsmsingles",
-      "uri_check": "https://www.bdsmsingles.com/members/{account}/",
-      "e_code": 200,
-      "e_string": "<title>Profile",
-      "m_string": "",
-      "m_code": 302,
-      "known": [
-        "GoddessBlueDiamo",
-        "Hank437"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "Beacons",
       "uri_check": "https://beacons.ai/{account}",
       "e_code": 200,
@@ -648,20 +418,6 @@
         "atelieravocado"
       ],
       "cat": "business"
-    },
-    {
-      "name": "Bentbox",
-      "uri_check": "https://bentbox.co/{account}",
-      "e_code": 200,
-      "e_string": "<div id=\"user_bar\">",
-      "m_string": "This user is currently not available",
-      "m_code": 200,
-      "known": [
-        "brockdoom",
-        "witchhouse",
-        "hotoptics"
-      ],
-      "cat": "xx NSFW xx"
     },
     {
       "name": "BiggerPockets",
@@ -733,33 +489,17 @@
       "uri_check": "https://bitbucket.org/!api/2.0/repositories/{account}?page=1&pagelen=25&sort=-updated_on&q=&fields=-values.owner%2C-values.workspace",
       "uri_pretty": "https://bitbucket.org/{account}/workspace/repositories/",
       "e_code": 200,
-      "e_string": "full_name",
-      "m_string": "No workspace with identifier",
+      "e_string": "\"full_name\":",
+      "m_string": "\"message\":\"No workspace with identifier",
       "m_code": 404,
       "known": [
-        "LaNMaSteR53",
-        "osamahalisawi"
+        "jlippuner",
+        "memahaxx"
       ],
-      "cat": "coding"
-    },
-    {
-      "name": "Bitchute",
-      "uri_check": "https://api.bitchute.com/api/beta/channel",
-      "uri_pretty": "https://www.bitchute.com/channel/{account}/",
-      "post_body": "{\"channel_id\":\"{account}\"}",
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "e_code": 200,
-      "e_string": "\"channel_id\":",
-      "m_string": "\"errors\":",
-      "m_code": 404,
-      "known": [
-        "simon_parkes",
-        "americafloats",
-        "daindor"
-      ],
-      "cat": "political"
+      "cat": "coding",
+      "protection": [
+        "other"
+      ]
     },
     {
       "name": "blogi.pl",
@@ -773,19 +513,6 @@
         "izkpaw"
       ],
       "cat": "blog"
-    },
-    {
-      "name": "Blogmarks",
-      "uri_check": "http://blogmarks.net/user/{account}",
-      "e_code": 200,
-      "e_string": "class=\"mark\"",
-      "m_string": "",
-      "m_code": 200,
-      "known": [
-        "test",
-        "mike"
-      ],
-      "cat": "misc"
     },
     {
       "name": "Blogspot",
@@ -827,20 +554,6 @@
         "mark"
       ],
       "cat": "social"
-    },
-    {
-      "name": "BoardGameGeek",
-      "uri_check": "https://api.geekdo.com/api/accounts/validate/username?username={account}",
-      "uri_pretty": "https://boardgamegeek.com/user/{account}",
-      "e_code": 200,
-      "e_string": "\"message\":\"Sorry, this username is already taken.\"",
-      "m_string": "\"isValid\":true",
-      "m_code": 200,
-      "known": [
-        "ntrautner",
-        "Petdoc"
-      ],
-      "cat": "gaming"
     },
     {
       "name": "Bookcrossing",
@@ -941,27 +654,6 @@
         "honey"
       ],
       "cat": "social"
-    },
-    {
-      "name": "Buy Me a Coffee",
-      "uri_check": "https://app.buymeacoffee.com/api/v1/check_availability",
-      "uri_pretty": "https://buymeacoffee.com/{account}",
-      "post_body": "{\"project_slug\":\"{account}\"}",
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "e_code": 200,
-      "e_string": "\"available\":false",
-      "m_string": "\"available\":true",
-      "m_code": 200,
-      "known": [
-        "freebird",
-        "robinwong"
-      ],
-      "cat": "finance",
-      "protection": [
-        "cloudflare"
-      ]
     },
     {
       "name": "BuzzFeed",
@@ -1228,19 +920,6 @@
       "cat": "misc"
     },
     {
-      "name": "Chyoa",
-      "uri_check": "https://chyoa.com/user/{account}",
-      "e_code": 200,
-      "e_string": "When I'm not reading erotica I like to read",
-      "m_string": "Sorry, I got distracted...",
-      "m_code": 404,
-      "known": [
-        "joe",
-        "carlos01"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "Cloudflare",
       "uri_check": "https://community.cloudflare.com/u/{account}/card.json",
       "uri_pretty": "https://community.cloudflare.com/u/{account}",
@@ -1271,8 +950,8 @@
       "name": "cnet",
       "uri_check": "https://www.cnet.com/profiles/{account}/",
       "e_code": 200,
-      "e_string": "<span>Joined CNET</span>",
-      "m_string": "class=\"c-error404_message\">",
+      "e_string": "class=\"author-header__stat-label\"",
+      "m_string": "<title>Page Not Found - CNET",
       "m_code": 404,
       "known": [
         "mlong",
@@ -1418,27 +1097,6 @@
       "cat": "coding"
     },
     {
-      "name": "COLOURlovers",
-      "uri_check": "https://www.colourlovers.com/ajax/check-username-availability",
-      "uri_pretty": "https://www.colourlovers.com/lover/{account}",
-      "post_body": "userName={account}",
-      "headers": {
-        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"
-      },
-      "e_code": 200,
-      "e_string": "\"_status\":\"unavailable\"",
-      "m_string": "\"_status\":\"available\"",
-      "m_code": 200,
-      "known": [
-        "timanttimaarit",
-        "tsoloweyko"
-      ],
-      "cat": "hobby",
-      "protection": [
-        "cloudflare"
-      ]
-    },
-    {
       "name": "Commudle",
       "uri_check": "https://json.commudle.com/api/v2/users?username={account}",
       "uri_pretty": "https://www.commudle.com/users/{account}",
@@ -1491,19 +1149,6 @@
         "mcnorington"
       ],
       "cat": "social"
-    },
-    {
-      "name": "cowboys4angels",
-      "uri_check": "https://cowboys4angels.com/cowboy/{account}/",
-      "e_code": 200,
-      "e_string": " - Cowboys 4 Angels</title>",
-      "m_string": "Error Page not found",
-      "m_code": 404,
-      "known": [
-        "jaxjames",
-        "jordan-2"
-      ],
-      "cat": "xx NSFW xx"
     },
     {
       "name": "Cracked",
@@ -1589,11 +1234,11 @@
       "name": "Daily Kos",
       "uri_check": "https://www.dailykos.com/user/{account}",
       "e_code": 200,
-      "e_string": "id=\"userData\"",
+      "e_string": "\"@type\":\"ProfilePage\"",
       "m_string": "Page not found! (404)",
       "m_code": 404,
       "known": [
-        "msouza",
+        "Hunter",
         "kos"
       ],
       "cat": "news"
@@ -1626,45 +1271,6 @@
       "cat": "misc"
     },
     {
-      "name": "dateinasia",
-      "uri_check": "https://www.dateinasia.com/{account}",
-      "e_code": 200,
-      "e_string": "About me",
-      "m_string": "The page you are looking for does not exist",
-      "m_code": 404,
-      "known": [
-        "shime",
-        "janeferater"
-      ],
-      "cat": "dating"
-    },
-    {
-      "name": "datezone",
-      "uri_check": "https://en.datezone.com/users/{account}",
-      "e_code": 200,
-      "e_string": "property=\"og:url\"",
-      "m_string": "<title>Page not found</title>",
-      "m_code": 404,
-      "known": [
-        "maniektwist",
-        "carllos"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "Dating.ru",
-      "uri_check": "https://dating.ru/{account}/",
-      "e_code": 200,
-      "e_string": "| dating.ru",
-      "m_string": "Такой страницы не существует.",
-      "m_code": 404,
-      "known": [
-        "john",
-        "blue"
-      ],
-      "cat": "dating"
-    },
-    {
       "name": "Demotywatory",
       "uri_check": "https://demotywatory.pl/user/{account}",
       "e_code": 200,
@@ -1681,12 +1287,12 @@
       "name": "depop",
       "uri_check": "https://www.depop.com/{account}/",
       "e_code": 200,
-      "e_string": "s Shop - Depop",
+      "e_string": "{\"name\":\"",
       "m_string": "Sorry, that page doesn't exist",
       "m_code": 404,
       "known": [
         "sara",
-        "susan"
+        "avastone1234"
       ],
       "cat": "shopping"
     },
@@ -1709,27 +1315,13 @@
       "uri_pretty": "https://destream.net/live/{account}",
       "e_code": 200,
       "e_string": "\"userName\":",
-      "m_string": "\"errorMessage\":\"Error happened.\"",
-      "m_code": 400,
+      "m_string": "",
+      "m_code": 404,
       "known": [
         "skromnuy_fifa",
         "wudjer"
       ],
       "cat": "finance"
-    },
-    {
-      "name": "Destructoid",
-      "uri_check": "https://www.destructoid.com/?name={account}",
-      "e_code": 200,
-      "e_string": "Follow",
-      "m_string": "Error in query",
-      "m_code": 200,
-      "known": [
-        "john",
-        "alice",
-        "bob"
-      ],
-      "cat": "social"
     },
     {
       "name": "dev.to",
@@ -1752,7 +1344,7 @@
       "name": "DeviantArt",
       "uri_check": "https://www.deviantart.com/{account}",
       "e_code": 200,
-      "e_string": " | DeviantArt</title>",
+      "e_string": " on DeviantArt</title>",
       "m_string": "DeviantArt: 404",
       "m_code": 404,
       "known": [
@@ -1859,37 +1451,6 @@
       "cat": "music"
     },
     {
-      "name": "Discord (Invite)",
-      "uri_check": "https://discord.com/api/v9/invites/{account}?with_counts=true&with_expiration=true",
-      "uri_pretty": "https://discord.com/invite/{account}",
-      "e_code": 200,
-      "e_string": "\"channel\":",
-      "m_string": "\"message\": \"Unknown Invite\"",
-      "m_code": 404,
-      "known": [
-        "test",
-        "web"
-      ],
-      "cat": "social"
-    },
-    {
-      "name": "Discord (User)",
-      "uri_check": "https://discord.com/api/v9/unique-username/username-attempt-unauthed",
-      "post_body": "{\"username\":\"{account}\"}",
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "e_code": 200,
-      "e_string": "\"taken\":true",
-      "m_string": "\"taken\":false",
-      "m_code": 200,
-      "known": [
-        "test",
-        "web"
-      ],
-      "cat": "social"
-    },
-    {
       "name": "Discourse",
       "uri_check": "https://meta.discourse.org/u/{account}/summary.json",
       "uri_pretty": "https://meta.discourse.org/u/{account}",
@@ -1929,19 +1490,6 @@
         "50calibercat"
       ],
       "cat": "social"
-    },
-    {
-      "name": "Dissenter",
-      "uri_check": "https://dissenter.com/user/{account}",
-      "e_code": 200,
-      "e_string": "Dissenter | The Comment Section of the Internet",
-      "m_string": "That user is not registered here.",
-      "m_code": 404,
-      "known": [
-        "pryerlee",
-        "archdukeofevil"
-      ],
-      "cat": "political"
     },
     {
       "name": "Docker Hub (Organization)",
@@ -2075,8 +1623,8 @@
       "name": "dot.cards",
       "uri_check": "https://dot.cards/{account}",
       "e_code": 200,
-      "e_string": "status\": \"success",
-      "m_string": "status\": \"username_not_found",
+      "e_string": "\"user_id\":\"",
+      "m_string": "\"status\":\"username_not_found",
       "m_code": 200,
       "known": [
         "dakmusic",
@@ -2193,16 +1741,19 @@
     },
     {
       "name": "eBay",
-      "uri_check": "https://www.ebay.com/usr/{account}",
+      "uri_check": "https://www.ebay.com/usr/{account}?_tab=about",
       "e_code": 200,
-      "e_string": "on eBay</title>",
-      "m_string": "The User ID you entered was not found",
+      "e_string": "\"text\":\" followers\"",
+      "m_string": "Sorry, this store was not found.",
       "m_code": 200,
       "known": [
-        "the_gqs",
-        "johnny"
+        "mwdavis50",
+        "quickshipelectronics"
       ],
-      "cat": "shopping"
+      "cat": "shopping",
+      "protection": [
+        "other"
+      ]
     },
     {
       "name": "ebay_stores",
@@ -2216,55 +1767,6 @@
         "tactical-security"
       ],
       "cat": "shopping"
-    },
-    {
-      "name": "Electrobel",
-      "uri_check": "https://be.electrobel.org/register.ajax",
-      "uri_pretty": "https://be.electrobel.org/{account}",
-      "post_body": "action=checkUsername&username={account}",
-      "headers": {
-        "Content-Type": "application/x-www-form-urlencoded"
-      },
-      "e_code": 200,
-      "e_string": "\"html\":\"Username exists<br\\/>Please choose another\"",
-      "m_string": "\"html\":\"Name is available\"",
-      "m_code": 200,
-      "known": [
-        "wixel",
-        "Gloomer"
-      ],
-      "cat": "social"
-    },
-    {
-      "name": "Engadget",
-      "uri_check": "https://www.engadget.com/about/editors/{account}/",
-      "e_code": 200,
-      "e_string": "\"displayName\"",
-      "m_string": "<title>,  - Engadget</title>",
-      "m_code": 200,
-      "known": [
-        "devindra-hardawar",
-        "kris-holt"
-      ],
-      "cat": "tech"
-    },
-    {
-      "name": "EPORNER",
-      "uri_check": "https://www.eporner.com/xhr/check/",
-      "uri_pretty": "https://www.eporner.com/profile/{account}/",
-      "post_body": "xhr=1&act=check_login&login={account}",
-      "headers": {
-        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"
-      },
-      "e_code": 200,
-      "e_string": "\"msg_body\":\"This login already exists. Choose another one\"",
-      "m_string": "\"msg_body\":\"Available\"",
-      "m_code": 200,
-      "known": [
-        "LAM_2030",
-        "DianaX814"
-      ],
-      "cat": "xx NSFW xx"
     },
     {
       "name": "Etoro",
@@ -2324,20 +1826,6 @@
       "cat": "social"
     },
     {
-      "name": "Fabswingers",
-      "uri_check": "https://www.fabswingers.com/profile/{account}",
-      "e_code": 200,
-      "e_string": "View Profile",
-      "m_string": "The user you tried to view doesn't seem to be on the site any more",
-      "m_code": 200,
-      "known": [
-        "justusboth2013",
-        "hellfireclub",
-        "fabswingers.com"
-      ],
-      "cat": "dating"
-    },
-    {
       "name": "Facebook",
       "uri_check": "https://www.facebook.com/{account}/",
       "e_code": 200,
@@ -2378,20 +1866,6 @@
       "cat": "images"
     },
     {
-      "name": "FanCentro",
-      "uri_check": "https://fancentro.com/api/profile.get?profileAlias={account}&limit=1",
-      "uri_pretty": "https://fancentro.com/{account}/",
-      "e_code": 200,
-      "e_string": "\"status\":true",
-      "m_string": "\"status\":false",
-      "m_code": 200,
-      "known": [
-        "medroxy",
-        "miaaamador"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "Fandom",
       "uri_check": "https://www.fandom.com/u/{account}",
       "e_code": 200,
@@ -2403,62 +1877,6 @@
         "Drew_Dietsch"
       ],
       "cat": "gaming"
-    },
-    {
-      "name": "fanpop",
-      "uri_check": "https://www.fanpop.com/fans/{account}",
-      "e_code": 200,
-      "e_string": "Fanpopping since",
-      "m_string": "",
-      "m_code": 302,
-      "known": [
-        "test",
-        "johndoe"
-      ],
-      "cat": "social"
-    },
-    {
-      "name": "Fanslist (OnlyFans)",
-      "uri_check": "https://fanslist.com/search?q={account}",
-      "e_code": 200,
-      "e_string": "data-username=",
-      "m_string": "No results found for query",
-      "m_code": 200,
-      "known": [
-        "mirasong",
-        "milaamour"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "Fansly",
-      "uri_check": "https://apiv3.fansly.com/api/v1/account?usernames={account}",
-      "uri_pretty": "https://fansly.com/{account}/posts",
-      "e_code": 200,
-      "e_string": "\"id\":",
-      "m_string": "\"response\":[]",
-      "m_code": 200,
-      "known": [
-        "Mikomin",
-        "magicalgirlbuny"
-      ],
-      "cat": "xx NSFW xx",
-      "protection": [
-        "cloudfront"
-      ]
-    },
-    {
-      "name": "Fark",
-      "uri_check": "https://www.fark.com/users/{account}",
-      "e_code": 200,
-      "e_string": "Fark account number",
-      "m_string": "Tastes like chicken.",
-      "m_code": 200,
-      "known": [
-        "bob",
-        "bobby"
-      ],
-      "cat": "social"
     },
     {
       "name": "Federated.press (Mastodon Instance)",
@@ -2492,32 +1910,6 @@
       ]
     },
     {
-      "name": "Filmot Channel Search",
-      "uri_check": "https://filmot.com/channelsearch/{account}",
-      "e_code": 200,
-      "e_string": "Subscribers",
-      "m_string": "No channels found",
-      "m_code": 200,
-      "known": [
-        "bobicraft",
-        "parodiadoranimado"
-      ],
-      "cat": "archived"
-    },
-    {
-      "name": "Filmot Unlisted Videos",
-      "uri_check": "https://filmot.com/unlistedSearch?channelQuery={account}&sortField=uploaddate&sortOrder=desc&",
-      "e_code": 200,
-      "e_string": "clips found",
-      "m_string": "No results",
-      "m_code": 200,
-      "known": [
-        "holasoygerman",
-        "elrubiusomg"
-      ],
-      "cat": "archived"
-    },
-    {
       "name": "Filmweb",
       "uri_check": "https://www.filmweb.pl/api/v1/users/{account}/id",
       "uri_pretty": "https://www.filmweb.pl/user/{account}",
@@ -2541,24 +1933,6 @@
       "known": [
         "scott-norris",
         "mary-helmreich"
-      ],
-      "cat": "shopping"
-    },
-    {
-      "name": "Fiverr",
-      "uri_check": "https://www.fiverr.com/validate_username",
-      "uri_pretty": "https://www.fiverr.com/{account}",
-      "post_body": "{\"username\": \"{account}\"}",
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "e_code": 201,
-      "e_string": "\"errorKeys\":[[\"username\",\"user_taken\"]]",
-      "m_string": "\"status\":\"success\"",
-      "m_code": 201,
-      "known": [
-        "yellowdd",
-        "samanvay"
       ],
       "cat": "shopping"
     },
@@ -2674,19 +2048,6 @@
       "cat": "gaming"
     },
     {
-      "name": "forumprawne.org",
-      "uri_check": "https://forumprawne.org/members/{account}.html",
-      "e_code": 200,
-      "e_string": "Wiadomość",
-      "m_string": "",
-      "m_code": 500,
-      "known": [
-        "test",
-        "test2"
-      ],
-      "cat": "misc"
-    },
-    {
       "name": "Fosstodon.org (Mastodon Instance)",
       "uri_check": "https://fosstodon.org/api/v1/accounts/lookup?acct={account}",
       "uri_pretty": "https://fosstodon.org/@{account}",
@@ -2713,20 +2074,6 @@
         "czaarnullkaaa"
       ],
       "cat": "social"
-    },
-    {
-      "name": "Fotolog Archived Profile",
-      "uri_check": "https://archive.org/wayback/available?url=https://www.fotolog.com/{account}",
-      "uri_pretty": "https://web.archive.org/web/2/fotolog.com/{account}",
-      "e_code": 200,
-      "e_string": "\"archived_snapshots\": {\"closest\"",
-      "m_string": "\"archived_snapshots\": {}",
-      "m_code": 200,
-      "known": [
-        "x_zudex_x",
-        "angelito"
-      ],
-      "cat": "archived"
     },
     {
       "name": "Foursquare",
@@ -2845,58 +2192,6 @@
       "cat": "music"
     },
     {
-      "name": "FriendFinder",
-      "uri_check": "https://friendfinder.com/profile/{account}",
-      "e_code": 200,
-      "e_string": "Last Visit:",
-      "m_string": "302 Found",
-      "m_code": 302,
-      "known": [
-        "alex56",
-        "john"
-      ],
-      "cat": "dating"
-    },
-    {
-      "name": "FriendFinder-X",
-      "uri_check": "https://www.friendfinder-x.com/profile/{account}",
-      "e_code": 200,
-      "e_string": "'s Dating Profile on FriendFinder-x",
-      "m_string": "The document has moved",
-      "m_code": 302,
-      "known": [
-        "john"
-      ],
-      "cat": "dating"
-    },
-    {
-      "name": "Fur Affinity",
-      "uri_check": "https://www.furaffinity.net/user/{account}/",
-      "e_code": 200,
-      "e_string": "<userpage-nav-header>",
-      "m_string": "<h2>System Error</h2>",
-      "m_code": 200,
-      "known": [
-        "karintina",
-        "mikrogoat"
-      ],
-      "cat": "images"
-    },
-    {
-      "name": "Gab",
-      "uri_check": "https://gab.com/api/v1/account_by_username/{account}",
-      "uri_pretty": "https://gab.com/{account}",
-      "e_code": 200,
-      "e_string": "\"id\":",
-      "m_string": "\"error\":\"Record not found\"",
-      "m_code": 404,
-      "known": [
-        "RealMarjorieGreene",
-        "LaurenBoebert"
-      ],
-      "cat": "political"
-    },
-    {
       "name": "Game Jolt",
       "uri_check": "https://gamejolt.com/site-api/web/profile/@{account}/",
       "uri_pretty": "https://gamejolt.com/@{account}",
@@ -2907,19 +2202,6 @@
       "known": [
         "nilllzz",
         "KorbloxTeams"
-      ],
-      "cat": "gaming"
-    },
-    {
-      "name": "game_debate",
-      "uri_check": "https://www.game-debate.com/profile/{account}",
-      "e_code": 200,
-      "e_string": "| , , GB pc game performance",
-      "m_string": "Not Found",
-      "m_code": 404,
-      "known": [
-        "Johnboy",
-        "Crazy"
       ],
       "cat": "gaming"
     },
@@ -3042,19 +2324,6 @@
       "cat": "social"
     },
     {
-      "name": "getmonero",
-      "uri_check": "https://forum.getmonero.org/user/{account}",
-      "e_code": 200,
-      "e_string": "Monero | User",
-      "m_string": "Monero | Page not found. Error: 404",
-      "m_code": 200,
-      "known": [
-        "silverfox",
-        "monero"
-      ],
-      "cat": "misc"
-    },
-    {
       "name": "Gettr",
       "uri_check": "https://gettr.com/api/s/uinf/{account}",
       "uri_pretty": "https://gettr.com/user/{account}",
@@ -3067,19 +2336,6 @@
         "support"
       ],
       "cat": "social"
-    },
-    {
-      "name": "Gigapan",
-      "uri_check": "https://www.gigapan.com/profiles/{account}",
-      "e_code": 200,
-      "e_string": "width=\"100\"",
-      "m_string": "<a href=\"/gigapans\">View Gigapans</a>",
-      "m_code": 404,
-      "known": [
-        "test",
-        "lucahammer"
-      ],
-      "cat": "hobby"
     },
     {
       "name": "Giphy (Channel)",
@@ -3196,17 +2452,20 @@
       "name": "GNOME (GitLab)",
       "uri_check": "https://gitlab.gnome.org/api/v4/users?username={account}",
       "uri_pretty": "https://gitlab.gnome.org/{account}",
+      "headers": {
+        "User-Agent": "curl/8.4.0"
+      },
       "e_code": 200,
       "e_string": "\"username\":",
       "m_string": "[]",
       "m_code": 200,
       "known": [
-        "MystikNinja",
+        "ebassi",
         "0xMRTT"
       ],
       "cat": "coding",
       "protection": [
-        "anubis"
+        "user-agent"
       ]
     },
     {
@@ -3293,13 +2552,14 @@
       "uri_check": "https://en.gravatar.com/{account}.json",
       "uri_pretty": "https://en.gravatar.com/{account}",
       "e_code": 200,
-      "e_string": "entry",
-      "m_string": "User not found",
+      "e_string": "{\"entry\":",
+      "m_string": "\"User not found\"",
       "m_code": 404,
       "known": [
-        "test"
+        "webbreacher",
+        "mubix"
       ],
-      "cat": "images"
+      "cat": "social"
     },
     {
       "name": "Greasy Fork",
@@ -3316,14 +2576,14 @@
     },
     {
       "name": "GTAinside.com",
-      "uri_check": "https://www.gtainside.com/user/{account}",
+      "uri_check": "https://www.gtainside.com/profile/{account}",
       "e_code": 200,
-      "e_string": "userpage_user",
-      "m_string": "<h1>404 Not Found",
-      "m_code": 200,
+      "e_string": "class=\"user-profile-name\"",
+      "m_string": "<title>Page not found - 404</title>",
+      "m_code": 404,
       "known": [
-        "daniel",
-        "franco"
+        "yessin0624",
+        "Asyr0n"
       ],
       "cat": "gaming"
     },
@@ -3576,24 +2836,6 @@
       "cat": "tech"
     },
     {
-      "name": "HackerOne",
-      "uri_check": "https://hackerone.com/graphql",
-      "uri_pretty": "https://hackerone.com/{account}",
-      "post_body": "{\"query\":\"query($url: URI!) {\\n        resource(url: $url) {\\n            ... on User { username }\\n        }\\n    }\",\"variables\":{\"url\":\"{account}\"}}",
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "e_code": 200,
-      "e_string": "\"username\":",
-      "m_string": "\"type\":\"NOT_FOUND\"",
-      "m_code": 200,
-      "known": [
-        "born2hack",
-        "godiego"
-      ],
-      "cat": "tech"
-    },
-    {
       "name": "HackerRank",
       "uri_check": "https://www.hackerrank.com/rest/contests/master/hackers/{account}/profile",
       "uri_pretty": "https://www.hackerrank.com/profile/{account}",
@@ -3609,25 +2851,6 @@
       "protection": [
         "other"
       ]
-    },
-    {
-      "name": "hackrocks",
-      "uri_check": "https://hackrocks.com/api/users/profile",
-      "uri_pretty": "https://hackrocks.com/id/{account}",
-      "post_body": "{\"username\":\"{account}\"}",
-      "headers": {
-        "Accept": "application/json, text/plain, */*",
-        "Content-Type": "application/json"
-      },
-      "e_code": 200,
-      "e_string": "\"username\":",
-      "m_string": "\"error_data\":\"USER_NOT_FOUND\"",
-      "m_code": 404,
-      "known": [
-        "mespejo",
-        "NeoWaveCode"
-      ],
-      "cat": "tech"
     },
     {
       "name": "Hackster",
@@ -3654,37 +2877,6 @@
         "misha"
       ],
       "cat": "finance"
-    },
-    {
-      "name": "Hanime",
-      "uri_check": "https://hanime.tv/channels/{account}",
-      "e_code": 200,
-      "e_string": "Channel Views",
-      "m_string": "DYNAMIC",
-      "m_code": 302,
-      "known": [
-        "thecolorred-7902",
-        "arisu-cum-stats-2787"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "Hashnode",
-      "uri_check": "https://gql.hashnode.com/",
-      "uri_pretty": "https://hashnode.com/@{account}",
-      "post_body": "{\"operationName\":\"UserBadge\",\"query\":\"query UserBadge($username:String!){user(username:$username){id}}\",\"variables\":{\"username\":\"{account}\"}}",
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "e_code": 200,
-      "e_string": "\"id\":",
-      "m_string": "\"user\":null",
-      "m_code": 200,
-      "known": [
-        "33win1net",
-        "goober99"
-      ],
-      "cat": "tech"
     },
     {
       "name": "Hcommons.social (Mastodon Instance)",
@@ -3714,19 +2906,6 @@
       "cat": "misc"
     },
     {
-      "name": "hiberworld",
-      "uri_check": "https://hiberworld.com/user/{account}",
-      "e_code": 200,
-      "e_string": "Member since ",
-      "m_string": "Looks like you got lost ",
-      "m_code": 200,
-      "known": [
-        "Axeman",
-        "Silver01"
-      ],
-      "cat": "gaming"
-    },
-    {
       "name": "HiHello",
       "uri_check": "https://www.hihello.com/author/{account}",
       "e_code": 200,
@@ -3738,25 +2917,6 @@
         "kortnee-paiha"
       ],
       "cat": "business"
-    },
-    {
-      "name": "Holopin",
-      "uri_check": "https://www.holopin.io/api/auth/username",
-      "uri_pretty": "https://holopin.io/@{account}#",
-      "post_body": "{\"username\":\"{account}\"}",
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "e_code": 200,
-      "e_string": "\"available\":false",
-      "m_string": "\"available\":true",
-      "m_code": 200,
-      "known": [
-        "holo",
-        "john",
-        "fire"
-      ],
-      "cat": "hobby"
     },
     {
       "name": "Home Design 3D",
@@ -3789,14 +2949,14 @@
       "name": "hoo.be",
       "uri_check": "https://hoo.be/{account}",
       "e_code": 200,
-      "e_string": "--profile-name-color",
-      "m_string": "Page Not Found</h3>",
+      "e_string": "ProfilePage\",\"mainEntity",
+      "m_string": "<title>hoo.be</title>",
       "m_code": 404,
       "known": [
         "chrishemsworth",
         "alextackie"
       ],
-      "cat": "business"
+      "cat": "social"
     },
     {
       "name": "Hostux.social (Mastodon Instance)",
@@ -3837,32 +2997,6 @@
         "lmmartin"
       ],
       "cat": "blog"
-    },
-    {
-      "name": "Hubski",
-      "uri_check": "https://hubski.com/user/{account}",
-      "e_code": 200,
-      "e_string": "'s profile",
-      "m_string": "No such user.",
-      "m_code": 200,
-      "known": [
-        "john",
-        "blue"
-      ],
-      "cat": "social"
-    },
-    {
-      "name": "HudsonRock",
-      "uri_check": "https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-username?username={account}",
-      "e_code": 200,
-      "e_string": "This username is associated with a computer that was infected by an info-stealer",
-      "m_string": "This username is not associated with a computer infected by an info-stealer",
-      "m_code": 200,
-      "known": [
-        "testadmin",
-        "testadmin1"
-      ],
-      "cat": "tech"
     },
     {
       "name": "HuggingFace",
@@ -3947,33 +3081,6 @@
       ]
     },
     {
-      "name": "ILGM Growers Forum",
-      "uri_check": "https://ilgmforum.com/u/{account}/summary.json",
-      "uri_pretty": "https://ilgmforum.com/u/{account}/summary",
-      "e_code": 200,
-      "e_string": "user_summary\":{",
-      "m_string": "errors\":[\"The requested URL",
-      "m_code": 404,
-      "known": [
-        "spc95b00",
-        "growdoc"
-      ],
-      "cat": "social"
-    },
-    {
-      "name": "imagefap",
-      "uri_check": "https://www.imagefap.com/profile/{account}",
-      "e_code": 200,
-      "e_string": "s Profile",
-      "m_string": "Invalid uid",
-      "m_code": 200,
-      "known": [
-        "lover03",
-        "SecretSide15"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "ImageShack",
       "uri_check": "https://imageshack.com/user/{account}",
       "e_code": 200,
@@ -3982,20 +3089,6 @@
       "m_code": 302,
       "known": [
         "test"
-      ],
-      "cat": "images"
-    },
-    {
-      "name": "iMGSRC.RU",
-      "uri_check": "https://imgsrc.ru/main/user.php?lang=ru&user={account}",
-      "e_code": 200,
-      "e_string": "Присоединился",
-      "m_string": "",
-      "m_code": 302,
-      "known": [
-        "natalisn",
-        "andydiamond",
-        "natalyck"
       ],
       "cat": "images"
     },
@@ -4054,19 +3147,6 @@
       "cat": "hobby"
     },
     {
-      "name": "InkBunny",
-      "uri_check": "https://inkbunny.net/{account}",
-      "e_code": 200,
-      "e_string": "Profile | Inkbunny, the Furry Art Community</title>",
-      "m_string": "<title>Members | Inkbunny, the Furry Art Community</title>",
-      "m_code": 302,
-      "known": [
-        "AdminBunny",
-        "test"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "InsaneJournal",
       "uri_check": "https://{account}.insanejournal.com/profile",
       "strip_bad_char": ".",
@@ -4095,35 +3175,6 @@
       "cat": "social"
     },
     {
-      "name": "Instagram (Imginn)",
-      "uri_check": "https://imginn.com/{account}/",
-      "e_code": 200,
-      "e_string": "class=\"userinfo\"",
-      "m_string": "class=\"page-error notfound\"",
-      "m_code": 410,
-      "known": [
-        "therock",
-        "ramarim"
-      ],
-      "cat": "social",
-      "protection": [
-        "cloudflare"
-      ]
-    },
-    {
-      "name": "Instagram_archives",
-      "uri_check": "https://archive.org/wayback/available?url=https://instagram.com/{account}/",
-      "e_code": 200,
-      "e_string": "\"archived_snapshots\": {\"closest\"",
-      "m_string": "\"archived_snapshots\": {}}",
-      "m_code": 200,
-      "known": [
-        "zuck",
-        "jack"
-      ],
-      "cat": "social"
-    },
-    {
       "name": "Instructables",
       "uri_check": "https://www.instructables.com/json-api/showAuthorExists?screenName={account}",
       "uri_pretty": "https://www.instructables.com/member/{account}/",
@@ -4136,46 +3187,6 @@
         "test"
       ],
       "cat": "hobby"
-    },
-    {
-      "name": "Internet Archive User Contribution Search",
-      "uri_check": "https://archive.org/advancedsearch.php?q=creator:{account}&output=json",
-      "uri_pretty": "https://archive.org/search.php?query=creator:{account}",
-      "e_code": 200,
-      "e_string": "backup_location",
-      "m_string": "numFound\":0",
-      "m_code": 200,
-      "known": [
-        "brewster_kahle",
-        "mubix"
-      ],
-      "cat": "misc"
-    },
-    {
-      "name": "Internet Archive Username Mentions",
-      "uri_check": "https://archive.org/advancedsearch.php?q={account}&output=json",
-      "uri_pretty": "https://archive.org/search.php?query={account}",
-      "e_code": 200,
-      "e_string": "backup_location",
-      "m_string": "numFound\":0",
-      "m_code": 200,
-      "known": [
-        "anazgnos",
-        "mubix"
-      ],
-      "cat": "misc"
-    },
-    {
-      "name": "interpals",
-      "uri_check": "https://www.interpals.net/{account}",
-      "e_code": 200,
-      "e_string": "Looking for",
-      "m_string": "User not found",
-      "m_code": 200,
-      "known": [
-        "test"
-      ],
-      "cat": "dating"
     },
     {
       "name": "Intigriti",
@@ -4192,20 +3203,6 @@
       "cat": "tech"
     },
     {
-      "name": "Issuu",
-      "uri_check": "https://issuu.com/call/signup/v2/check-username/{account}",
-      "uri_pretty": "https://issuu.com/{account}",
-      "e_code": 200,
-      "e_string": "\"status\":\"unavailable\"",
-      "m_string": "\"status\":\"available\"",
-      "m_code": 200,
-      "known": [
-        "letsplayhockey",
-        "the_anchor"
-      ],
-      "cat": "social"
-    },
-    {
       "name": "itch.io",
       "uri_check": "https://itch.io/profile/{account}",
       "e_code": 200,
@@ -4217,19 +3214,6 @@
         "finch"
       ],
       "cat": "gaming"
-    },
-    {
-      "name": "iXBT Forum",
-      "uri_check": "https://forum.ixbt.com/users.cgi?id=info:{account}",
-      "e_code": 200,
-      "e_string": "Информация об участнике:",
-      "m_string": "Проверьте регистр написания.",
-      "m_code": 404,
-      "known": [
-        "phosphor",
-        "Dronich"
-      ],
-      "cat": "tech"
     },
     {
       "name": "JapanDict",
@@ -4297,32 +3281,6 @@
       "cat": "misc"
     },
     {
-      "name": "JSFiddle",
-      "uri_check": "https://jsfiddle.net/user/{account}/",
-      "e_code": 200,
-      "e_string": "Settings - JSFiddle - Code Playground",
-      "m_string": "That page doesn't exist.",
-      "m_code": 404,
-      "known": [
-        "john",
-        "alex"
-      ],
-      "cat": "coding"
-    },
-    {
-      "name": "Justforfans",
-      "uri_check": "https://justfor.fans/{account}",
-      "e_code": 200,
-      "e_string": " @ JustFor.Fans",
-      "m_string": "",
-      "m_code": 302,
-      "known": [
-        "devinfrancoxxx",
-        "RileyChaux"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "Kaggle",
       "uri_check": "https://www.kaggle.com/{account}",
       "e_code": 200,
@@ -4334,24 +3292,6 @@
         "tunguz"
       ],
       "cat": "coding"
-    },
-    {
-      "name": "kashipara",
-      "uri_check": "https://www.kashipara.com/ajax/checkNewUser.php",
-      "uri_pretty": "https://www.kashipara.com/profile/user/{account}",
-      "post_body": "id=UserName&value={account}",
-      "headers": {
-        "Content-Type": "application/x-www-form-urlencoded"
-      },
-      "e_code": 200,
-      "e_string": "\"message\":\"UserName already Exist\"",
-      "m_string": "\"message\":\"UserName avalible\"",
-      "m_code": 200,
-      "known": [
-        "lopalopa",
-        "westde123"
-      ],
-      "cat": "tech"
     },
     {
       "name": "Keybase",
@@ -4410,19 +3350,6 @@
         "jones"
       ],
       "cat": "social"
-    },
-    {
-      "name": "kipin",
-      "uri_check": "https://kipin.app/{account}",
-      "e_code": 200,
-      "e_string": "kipin.app/data/photos/resized2/",
-      "m_string": "Page not found. Link expired, broken or wrong.",
-      "m_code": 302,
-      "known": [
-        "monethica",
-        "asd_fca"
-      ],
-      "cat": "business"
     },
     {
       "name": "KnowYourMeme",
@@ -4506,24 +3433,6 @@
       "cat": "images"
     },
     {
-      "name": "Kwork",
-      "uri_check": "https://kwork.ru/user_kworks/{account}",
-      "uri_pretty": "https://kwork.ru/user/{account}",
-      "post_body": "{\"username\":\"{account}\",\"offset\":0,\"limit\":10}",
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "e_code": 200,
-      "e_string": "\"success\":true",
-      "m_string": "\"success\":false",
-      "m_code": 200,
-      "known": [
-        "ilkarkarakurt",
-        "sergeymeshiy"
-      ],
-      "cat": "social"
-    },
-    {
       "name": "Last.fm",
       "uri_check": "https://www.last.fm/user/{account}",
       "e_code": 200,
@@ -4535,58 +3444,6 @@
         "alex"
       ],
       "cat": "music"
-    },
-    {
-      "name": "LeakIX",
-      "uri_check": "https://leakix.net/u/{account}",
-      "e_code": 200,
-      "e_string": ">Joined ",
-      "m_string": "<title>LeakIX - Server error</title>",
-      "m_code": 500,
-      "known": [
-        "Chocapikk",
-        "Hug1337"
-      ],
-      "cat": "tech",
-      "protection": [
-        "other"
-      ]
-    },
-    {
-      "name": "Learn CW Online",
-      "uri_check": "https://lcwo.net/api/user_exists.php",
-      "uri_pretty": "https://lcwo.net/profile/{account}",
-      "post_body": "username={account}",
-      "headers": {
-        "Content-Type": "application/x-www-form-urlencoded"
-      },
-      "e_code": 200,
-      "e_string": "\"user_exists\": 1",
-      "m_string": "\"user_exists\": 0",
-      "m_code": 200,
-      "known": [
-        "wm3o",
-        "test"
-      ],
-      "cat": "hobby"
-    },
-    {
-      "name": "LeetCode",
-      "uri_check": "https://leetcode.com/graphql/",
-      "uri_pretty": "https://leetcode.com/u/{account}/",
-      "post_body": "{\"query\":\"query userPublicProfile($username: String!) { matchedUser(username: $username) { username } }\",\"variables\":{\"username\":\"{account}\"},\"operationName\":\"userPublicProfile\"}",
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "e_code": 200,
-      "e_string": "\"username\":",
-      "m_string": "\"matchedUser\":null",
-      "m_code": 200,
-      "known": [
-        "aku_2000",
-        "wengh"
-      ],
-      "cat": "coding"
     },
     {
       "name": "Lemon8",
@@ -4611,20 +3468,6 @@
       "known": [
         "serdaraltin",
         "choi"
-      ],
-      "cat": "social"
-    },
-    {
-      "name": "LevelBlue",
-      "uri_check": "https://otx.alienvault.com/otxapi/auth/validate?username={account}",
-      "uri_pretty": "https://otx.alienvault.com/user/{account}/pulses",
-      "e_code": 400,
-      "e_string": "\"username\": [\"This username is already taken\"]",
-      "m_string": "{}",
-      "m_code": 200,
-      "known": [
-        "BotnetExposer",
-        "jamesbrine"
       ],
       "cat": "social"
     },
@@ -4689,7 +3532,7 @@
       "name": "LINE",
       "uri_check": "https://line.me/R/ti/p/@{account}?from=page",
       "e_code": 200,
-      "e_string": "Add LINE Friends via QR Code",
+      "e_string": "Add LINE friend",
       "m_string": "404 Not Found",
       "m_code": 404,
       "known": [
@@ -4725,20 +3568,6 @@
       "cat": "tech"
     },
     {
-      "name": "LiveJasmin",
-      "uri_check": "https://www.livejasmin.com/en/flash/get-performer-details/{account}",
-      "uri_pretty": "https://www.livejasmin.com/en/chat/{account}",
-      "e_code": 200,
-      "e_string": "\"success\":true",
-      "m_string": "\"success\":false",
-      "m_code": 200,
-      "known": [
-        "NaiaCollins",
-        "LoraClay"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "Livejournal",
       "uri_check": "https://{account}.livejournal.com",
       "strip_bad_char": ".",
@@ -4763,7 +3592,10 @@
         "redart",
         "ellentoy"
       ],
-      "cat": "shopping"
+      "cat": "shopping",
+      "protection": [
+        "other"
+      ]
     },
     {
       "name": "lobste.rs",
@@ -4819,19 +3651,6 @@
       "cat": "gaming"
     },
     {
-      "name": "MAGABOOK",
-      "uri_check": "https://magabook.com/{account}",
-      "e_code": 200,
-      "e_string": "Timeline",
-      "m_string": "",
-      "m_code": 302,
-      "known": [
-        "KristenSuzanne",
-        "mikeflbmer"
-      ],
-      "cat": "social"
-    },
-    {
       "name": "Magix",
       "uri_check": "https://www.magix.info/us/users/profile/{account}/",
       "e_code": 200,
@@ -4859,25 +3678,12 @@
       "cat": "art"
     },
     {
-      "name": "Malpedia Actors",
-      "uri_check": "https://malpedia.caad.fkie.fraunhofer.de/actor/{account}",
-      "e_code": 200,
-      "e_string": "href=\"/actors\"",
-      "m_string": "Page not Found.",
-      "m_code": 404,
-      "known": [
-        "USDoD",
-        "AeroBlade"
-      ],
-      "cat": "tech"
-    },
-    {
       "name": "MapMyTracks",
       "uri_check": "https://www.mapmytracks.com/{account}",
       "e_code": 200,
-      "e_string": "Daily distance this week",
-      "m_string": "Outside together",
-      "m_code": 302,
+      "e_string": "class=\"profile-header\"",
+      "m_string": "Sorry, there is nothing to see here!",
+      "m_code": 200,
       "known": [
         "ulirad",
         "CBSloan"
@@ -4936,19 +3742,6 @@
         "james-green"
       ],
       "cat": "business"
-    },
-    {
-      "name": "Massage Anywhere",
-      "uri_check": "https://www.massageanywhere.com/profile/{account}",
-      "e_code": 200,
-      "e_string": "<title>MassageAnywhere.com Profile for ",
-      "m_string": "<title>MassageAnywhere.com: Search Results</title>",
-      "m_code": 200,
-      "known": [
-        "lorilmccluskey",
-        "LomiNYC"
-      ],
-      "cat": "health"
     },
     {
       "name": "masto.ai",
@@ -5150,6 +3943,20 @@
       "cat": "social"
     },
     {
+      "name": "MAX",
+      "uri_check": "https://max.ru/{account}",
+      "e_code": 200,
+      "e_string": "в мессенджере MAX</title>",
+      "m_string": "linkInfo:{}",
+      "m_code": 200,
+      "known": [
+        "er_molnia",
+        "maxbot",
+        "medvedev_max"
+      ],
+      "cat": "social"
+    },
+    {
       "name": "MCUUID (Minecraft)",
       "uri_check": "https://playerdb.co/api/player/minecraft/{account}",
       "uri_pretty": "https://mcuuid.net/?q={account}",
@@ -5178,19 +3985,6 @@
       "cat": "news"
     },
     {
-      "name": "meet me",
-      "uri_check": "https://www.meetme.com/{account}",
-      "e_code": 200,
-      "e_string": "<title>Meet people like ",
-      "m_string": "<title>MeetMe - Chat and Meet New People</title",
-      "m_code": 302,
-      "known": [
-        "john",
-        "marsha"
-      ],
-      "cat": "dating"
-    },
-    {
       "name": "Meta-Wiki (Wikimedia)",
       "uri_check": "https://meta.wikimedia.org/wiki/Special:CentralAuth?target={account}",
       "headers": {
@@ -5210,15 +4004,15 @@
       ]
     },
     {
-      "name": "Metacritic",
+      "name": "metacritic",
       "uri_check": "https://www.metacritic.com/user/{account}/",
       "e_code": 200,
-      "e_string": "class=\"c-pageProfile-wrapper\"",
-      "m_string": "class=\"c-error404\"",
+      "e_string": "data-testid=\"profile-name\">",
+      "m_string": "re looking for. Sorry about that.</p>",
       "m_code": 404,
       "known": [
-        "Mcguy",
-        "goldzweig"
+        "Joxel",
+        "Amartyesh"
       ],
       "cat": "hobby"
     },
@@ -5235,20 +4029,6 @@
         "kimberlm"
       ],
       "cat": "tech"
-    },
-    {
-      "name": "Minds",
-      "uri_check": "https://www.minds.com/api/v3/register/validate?username={account}",
-      "uri_pretty": "https://www.minds.com/{account}/",
-      "e_code": 200,
-      "e_string": "\"valid\":false",
-      "m_string": "\"valid\":true",
-      "m_code": 200,
-      "known": [
-        "gigan996",
-        "mindsgaming"
-      ],
-      "cat": "social"
     },
     {
       "name": "Minecraft List",
@@ -5504,19 +4284,6 @@
       "cat": "music"
     },
     {
-      "name": "MUYZORRAS",
-      "uri_check": "https://www.muyzorras.com/usuarios/{account}",
-      "e_code": 200,
-      "e_string": "og:title",
-      "m_string": "<title>Error 404",
-      "m_code": 404,
-      "known": [
-        "anuel",
-        "esteban"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "my_instants",
       "uri_check": "https://www.myinstants.com/en/profile/{account}/",
       "e_code": 200,
@@ -5543,24 +4310,24 @@
       "cat": "social"
     },
     {
-      "name": "MyBuilder.com",
-      "uri_check": "https://www.mybuilder.com/profile/view/{account}",
+      "name": "MyBuilder",
+      "uri_check": "https://www.mybuilder.com/profile/{account}",
       "e_code": 200,
-      "e_string": "feedback",
-      "m_string": "Whoops! You broke our site!",
+      "e_string": "\"legalName\":",
+      "m_string": "Sorry, we can't find that page.",
       "m_code": 404,
       "known": [
-        "blue",
-        "john"
+        "breeze_roofing",
+        "jsb_construction"
       ],
-      "cat": "social"
+      "cat": "business"
     },
     {
-      "name": "MyFitnessPal Author",
+      "name": "myfitnesspal Author",
       "uri_check": "https://blog.myfitnesspal.com/author/{account}/",
       "e_code": 200,
-      "e_string": "About the Author",
-      "m_string": "<title>Page not found ",
+      "e_string": "\"isPartOf\":",
+      "m_string": "<title>Page not found | MyFitnessPal Blog</title>",
       "m_code": 404,
       "known": [
         "lauren-krouse",
@@ -5569,7 +4336,7 @@
       "cat": "health"
     },
     {
-      "name": "MyFitnessPal Community",
+      "name": "myfitnesspal Community",
       "uri_check": "https://community.myfitnesspal.com/en/profile/{account}",
       "e_code": 200,
       "e_string": ">Last Active<",
@@ -5594,19 +4361,6 @@
       "cat": "social"
     },
     {
-      "name": "MYM",
-      "uri_check": "https://mym.fans/{account}",
-      "e_code": 200,
-      "e_string": "class=\"page profile\"",
-      "m_string": "class=\"page page-404\"",
-      "m_code": 404,
-      "known": [
-        "Unmissabl",
-        "Nicolasmauranmedium"
-      ],
-      "cat": "social"
-    },
-    {
       "name": "MyNickname",
       "uri_check": "https://mynickname.com/en/search?q={account}",
       "e_code": 200,
@@ -5616,20 +4370,6 @@
       "known": [
         "tw1st",
         "0xDEFACED"
-      ],
-      "cat": "misc"
-    },
-    {
-      "name": "myportfolio",
-      "uri_check": "https://{account}.myportfolio.com/work",
-      "strip_bad_char": ".",
-      "e_code": 200,
-      "e_string": "class=\"page-title",
-      "m_string": "<title>Adobe Portfolio | Build your own personalized website</title>",
-      "m_code": 302,
-      "known": [
-        "artkonina",
-        "fox"
       ],
       "cat": "misc"
     },
@@ -5647,44 +4387,17 @@
       "cat": "social"
     },
     {
-      "name": "Myspreadshop",
-      "uri_check": "https://myspreadshop.de/{account}/shopData/list",
-      "uri_pretty": "https://{account}.myspreadshop.com",
-      "e_code": 200,
-      "e_string": "siteName",
-      "m_string": "not found",
-      "m_code": 404,
-      "known": [
-        "arukori",
-        "honey"
-      ],
-      "cat": "business"
-    },
-    {
       "name": "myWishBoard",
       "uri_check": "https://mywishboard.com/@{account}",
       "e_code": 200,
-      "e_string": "class=\"MwbUserHeader\"",
-      "m_string": "class=\"MwbError\"",
+      "e_string": "user.profile\\\",\\\"login\\\":",
+      "m_string": "User not found</span>",
       "m_code": 404,
       "known": [
-        "ke7_2024",
+        "ilia_komarov",
         "alekseevvasil"
       ],
       "cat": "shopping"
-    },
-    {
-      "name": "naija_planet",
-      "uri_check": "https://naijaplanet.com/{account}",
-      "e_code": 200,
-      "e_string": "dating Profile, ",
-      "m_string": "- NaijaPlanet!",
-      "m_code": 200,
-      "known": [
-        "daniel01",
-        "wales73"
-      ],
-      "cat": "dating"
     },
     {
       "name": "nairaland",
@@ -5698,19 +4411,6 @@
         "seun"
       ],
       "cat": "news"
-    },
-    {
-      "name": "NaturalNews",
-      "uri_check": "https://naturalnews.com/author/{account}/",
-      "e_code": 200,
-      "e_string": "All posts by",
-      "m_string": "The page you are looking for cannot be found or is no longer available.",
-      "m_code": 200,
-      "known": [
-        "jdheyes",
-        "healthranger"
-      ],
-      "cat": "political"
     },
     {
       "name": "Naver",
@@ -5751,19 +4451,6 @@
         "bob"
       ],
       "cat": "gaming"
-    },
-    {
-      "name": "newmeet",
-      "uri_check": "https://www.newmeet.com/en/profile/{account}/",
-      "e_code": 200,
-      "e_string": "<h2>The profile of",
-      "m_string": "Chat with , , ,  - ",
-      "m_code": 200,
-      "known": [
-        "Harmonie06",
-        "Bach007"
-      ],
-      "cat": "dating"
     },
     {
       "name": "Nifty Gateway",
@@ -5931,6 +4618,19 @@
       "cat": "social"
     },
     {
+      "name": "OP.GG",
+      "uri_check": "https://eune.op.gg/summoners/eune/{account}",
+      "e_code": 200,
+      "e_string": "- Summoner Stats - League of Legends",
+      "m_string": "Guide - OP.GG",
+      "m_code": 200,
+      "known": [
+        "xin",
+        "carlos01"
+      ],
+      "cat": "gaming"
+    },
+    {
       "name": "Opencollective",
       "uri_check": "https://opencollective.com/{account}",
       "e_code": 200,
@@ -5997,31 +4697,6 @@
       "cat": "tech"
     },
     {
-      "name": "OPGG",
-      "uri_check": "https://eune.op.gg/summoners/eune/{account}",
-      "e_code": 200,
-      "e_string": "- Summoner Stats - League of Legends",
-      "m_string": "Guide - OP.GG",
-      "m_code": 200,
-      "known": [
-        "xin",
-        "carlos01"
-      ],
-      "cat": "gaming"
-    },
-    {
-      "name": "Orbys",
-      "uri_check": "https://orbys.net/{account}",
-      "e_code": 200,
-      "e_string": "profile_user_image",
-      "m_string": "The page you are looking for cannot be found.",
-      "m_code": 404,
-      "known": [
-        "txmustang302"
-      ],
-      "cat": "social"
-    },
-    {
       "name": "Origins.Habbo.com",
       "uri_check": "https://origins.habbo.com/api/public/users?name={account}",
       "e_code": 200,
@@ -6074,19 +4749,6 @@
       "cat": "gaming"
     },
     {
-      "name": "Our Freedom Book",
-      "uri_check": "https://www.ourfreedombook.com/{account}",
-      "e_code": 200,
-      "e_string": "meta property=\"og:",
-      "m_string": "Sorry, page not found",
-      "m_code": 302,
-      "known": [
-        "DaveLipsky",
-        "StarlaJene"
-      ],
-      "cat": "social"
-    },
-    {
       "name": "palnet",
       "uri_check": "https://www.palnet.io/@{account}/",
       "e_code": 200,
@@ -6094,7 +4756,7 @@
       "m_string": "Unknown user account!",
       "m_code": 404,
       "known": [
-        "trincowski-pt",
+        "ruffatotmeee",
         "anggreklestari"
       ],
       "cat": "social"
@@ -6128,34 +4790,6 @@
         "SeanHannity"
       ],
       "cat": "social"
-    },
-    {
-      "name": "Parler archived posts",
-      "uri_check": "http://archive.org/wayback/available?url=https://parler.com/profile/{account}/posts",
-      "uri_pretty": "https://web.archive.org/web/2/https://parler.com/profile/{account}/posts",
-      "e_code": 200,
-      "e_string": "\"archived_snapshots\": {\"closest\"",
-      "m_string": "\"archived_snapshots\": {}",
-      "m_code": 200,
-      "known": [
-        "JoePags",
-        "dineshdsouza"
-      ],
-      "cat": "archived"
-    },
-    {
-      "name": "Parler archived profile",
-      "uri_check": "http://archive.org/wayback/available?url=https://parler.com/profile/{account}",
-      "uri_pretty": "https://web.archive.org/web/2/https://parler.com/profile/{account}",
-      "e_code": 200,
-      "e_string": "\"archived_snapshots\": {\"closest\"",
-      "m_string": "\"archived_snapshots\": {}",
-      "m_code": 200,
-      "known": [
-        "JoePags",
-        "dineshdsouza"
-      ],
-      "cat": "archived"
     },
     {
       "name": "Pastebin",
@@ -6209,20 +4843,6 @@
         "doughboys"
       ],
       "cat": "finance"
-    },
-    {
-      "name": "Patriots Win",
-      "uri_check": "https://patriots.win/api/v2/user/about.json?user={account}",
-      "uri_pretty": "https://patriots.win/u/{account}/",
-      "e_code": 200,
-      "e_string": "\"users\":[{",
-      "m_string": "\"error\":\"invalid user\"",
-      "m_code": 200,
-      "known": [
-        "r3deleven",
-        "MemeFactory"
-      ],
-      "cat": "political"
     },
     {
       "name": "Patronite",
@@ -6425,27 +5045,6 @@
       "cat": "misc"
     },
     {
-      "name": "Pikabu",
-      "uri_check": "https://pikabu.ru/ajax.php",
-      "uri_pretty": "https://pikabu.ru/@{account}",
-      "post_body": "route=signup/check-username&username={account}",
-      "headers": {
-        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"
-      },
-      "e_code": 200,
-      "e_string": "\"result\":false",
-      "m_string": "\"result\":true",
-      "m_code": 200,
-      "known": [
-        "igor01",
-        "serguei"
-      ],
-      "cat": "social",
-      "protection": [
-        "ddos-guard"
-      ]
-    },
-    {
       "name": "Pillowfort",
       "uri_check": "https://www.pillowfort.social/{account}/json/?p=1",
       "uri_pretty": "https://www.pillowfort.social/{account}",
@@ -6489,7 +5088,7 @@
       "name": "pixelfed.social",
       "uri_check": "https://pixelfed.social/{account}",
       "e_code": 200,
-      "e_string": "on pixelfed</title>",
+      "e_string": "- Pixelfed</title>",
       "m_string": "<title>pixelfed</title>",
       "m_code": 404,
       "known": [
@@ -6568,11 +5167,11 @@
       "uri_check": "https://pokec.azet.sk/{account}",
       "e_code": 200,
       "e_string": "idReportedUser",
-      "m_string": "Neexistujúci používateľ",
+      "m_string": "profile--unknown_title\">Neexistujúci používateľ",
       "m_code": 404,
       "known": [
-        "tobias",
-        "brahim1"
+        "frantisekraj",
+        "palinoo100"
       ],
       "cat": "social"
     },
@@ -6591,17 +5190,16 @@
     },
     {
       "name": "Polarsteps",
-      "uri_check": "https://api.polarsteps.com/users/byusername/{account}",
-      "uri_pretty": "https://www.polarsteps.com/{account}",
+      "uri_check": "https://www.polarsteps.com/{account}",
       "e_code": 200,
-      "e_string": "\"id\":",
-      "m_string": "<title>404 Not Found</title>",
-      "m_code": 404,
+      "e_string": "\"user-profile\"",
+      "m_string": "Ups! User not found.",
+      "m_code": 200,
       "known": [
-        "EngelBos",
-        "GunnarEndlich"
+        "CharlineVerhulst",
+        "TwenteTravelers"
       ],
-      "cat": "hobby"
+      "cat": "social"
     },
     {
       "name": "Polchat.pl",
@@ -6615,19 +5213,6 @@
         "Lesik"
       ],
       "cat": "social"
-    },
-    {
-      "name": "policja2009",
-      "uri_check": "http://www.policja2009.fora.pl/search.php?search_author={account}",
-      "e_code": 200,
-      "e_string": "Autor",
-      "m_string": "Nie znaleziono tematów ani postów pasujących do Twoich kryteriów",
-      "m_code": 200,
-      "known": [
-        "Pvwel",
-        "janek"
-      ],
-      "cat": "misc"
     },
     {
       "name": "Poll Everywhere",
@@ -6671,45 +5256,6 @@
       "cat": "business"
     },
     {
-      "name": "Pornhub (Model)",
-      "uri_check": "https://www.pornhub.com/model/{account}",
-      "e_code": 200,
-      "e_string": "class=\"topProfileHeader\"",
-      "m_string": "",
-      "m_code": 301,
-      "known": [
-        "sexyc4u",
-        "desadelegacy"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "Pornhub (Pornstar)",
-      "uri_check": "https://www.pornhub.com/pornstar/{account}",
-      "e_code": 200,
-      "e_string": "class=\"topProfileHeader\"",
-      "m_string": "",
-      "m_code": 301,
-      "known": [
-        "riley-reid",
-        "dani-daniels"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "Pornhub (User)",
-      "uri_check": "https://www.pornhub.com/users/{account}",
-      "e_code": 200,
-      "e_string": "id=\"topProfileHeader\"",
-      "m_string": "<title>Page Not Found</title>",
-      "m_code": 404,
-      "known": [
-        "viannabi",
-        "zayed_home"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "Poshmark",
       "uri_check": "https://poshmark.com/closet/{account}",
       "e_code": 200,
@@ -6750,27 +5296,10 @@
       "cat": "social"
     },
     {
-      "name": "Pr0gramm",
-      "uri_check": "https://pr0gramm.com/api/profile/info?name={account}",
-      "uri_pretty": "https://pr0gramm.com/user/{account}",
-      "e_code": 200,
-      "e_string": "\"user\":",
-      "m_string": "\"code\":404",
-      "m_code": 404,
-      "known": [
-        "kaizernero",
-        "Giga1337"
-      ],
-      "cat": "social",
-      "protection": [
-        "cloudflare"
-      ]
-    },
-    {
       "name": "Pravda.me",
       "uri_check": "https://pravda.me/@{account}",
       "e_code": 200,
-      "e_string": "Российская социальная сеть (by mastodon)</title>",
+      "e_string": "Социальная сеть - Правда (by mastodon)</title>",
       "m_string": "<title>The page you are looking for isn&#39;t here.",
       "m_code": 404,
       "known": [
@@ -6784,7 +5313,7 @@
       "uri_check": "https://discuss.privacyguides.net/u/{account}.json",
       "uri_pretty": "https://discuss.privacyguides.net/u/{account}/summary",
       "e_code": 200,
-      "e_string": "assign_path",
+      "e_string": "\"user_badges\":",
       "m_string": "The requested URL or resource could not be found.",
       "m_code": 404,
       "known": [
@@ -6807,34 +5336,16 @@
       "cat": "business"
     },
     {
-      "name": "PromoDJ",
-      "uri_check": "https://promodj.com/ajax/register.html?lang=en",
-      "uri_pretty": "https://promodj.com/{account}",
-      "post_body": "kind=nick&value={account}",
-      "headers": {
-        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"
-      },
-      "e_code": 200,
-      "e_string": "Address you entered is already taken",
-      "m_string": "The address is free, it's great;)",
-      "m_code": 200,
-      "known": [
-        "sekoy",
-        "vovasmallny"
-      ],
-      "cat": "music"
-    },
-    {
-      "name": "Pronouns.Page",
+      "name": "Pronouns.page",
       "uri_check": "https://pronouns.page/api/profile/get/{account}?version=2",
       "uri_pretty": "https://pronouns.page/@{account}",
       "e_code": 200,
-      "e_string": "username",
-      "m_string": "\"profiles\": {}",
-      "m_code": 304,
+      "e_string": "\"username\":",
+      "m_string": "Page was not found",
+      "m_code": 404,
       "known": [
-        "cannabis_cervi",
-        "user"
+        "neo",
+        "john"
       ],
       "cat": "social"
     },
@@ -6879,19 +5390,6 @@
       "cat": "tech"
     },
     {
-      "name": "Public.com",
-      "uri_check": "https://public.com/@{account}",
-      "e_code": 200,
-      "e_string": "\"publicId\":",
-      "m_string": "<title>404 - Page Not Found</title>",
-      "m_code": 404,
-      "known": [
-        "igor1",
-        "david2"
-      ],
-      "cat": "finance"
-    },
-    {
       "name": "pypi",
       "uri_check": "https://pypi.org/user/{account}/",
       "e_code": 200,
@@ -6908,26 +5406,11 @@
       "name": "QUEER PL",
       "uri_check": "https://queer.pl/user/{account}",
       "e_code": 200,
-      "e_string": "Ostatnio on-line",
+      "e_string": " - Profile</title>",
       "m_string": "Strona nie została znaleziona",
       "m_code": 404,
       "known": [
-        "claudii",
         "kowalski"
-      ],
-      "cat": "social"
-    },
-    {
-      "name": "quitter.pl",
-      "uri_check": "https://quitter.pl/api/v1/accounts/{account}",
-      "uri_pretty": "https://quitter.pl/users/{account}",
-      "e_code": 200,
-      "e_string": "avatar_static",
-      "m_string": "\"error\":",
-      "m_code": 404,
-      "known": [
-        "smok",
-        "mik"
       ],
       "cat": "social"
     },
@@ -7019,44 +5502,19 @@
     },
     {
       "name": "Reddit",
-      "uri_check": "https://www.reddit.com/user/{account}/about.json",
-      "uri_pretty": "https://www.reddit.com/user/{account}",
+      "uri_check": "https://www.reddit.com/user/{account}/",
       "e_code": 200,
-      "e_string": "\"id\":",
-      "m_string": "\"error\":404",
-      "m_code": 404,
+      "e_string": "aria-label=\"Profile information",
+      "m_string": "Sorry, nobody on Reddit goes by that name.",
+      "m_code": 200,
       "known": [
-        "koavf",
-        "alabasterheart"
+        "horrible_curiosity",
+        "ExactlySorta"
       ],
-      "cat": "social"
-    },
-    {
-      "name": "RedGIFs",
-      "uri_check": "https://api.redgifs.com/v1/users/{account}",
-      "uri_pretty": "https://www.redgifs.com/users/{account}",
-      "e_code": 200,
-      "e_string": "\"name\":",
-      "m_string": "\"status\":404",
-      "m_code": 404,
-      "known": [
-        "alexbreecooper",
-        "Jose-Roberto-Rasi"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "Refsheet",
-      "uri_check": "https://refsheet.net/{account}",
-      "e_code": 200,
-      "e_string": "og:title",
-      "m_string": "That's unfortunate. Where did it go?",
-      "m_code": 404,
-      "known": [
-        "razzyaurealis",
-        "saki"
-      ],
-      "cat": "hobby"
+      "cat": "social",
+      "protection": [
+        "other"
+      ]
     },
     {
       "name": "Replit",
@@ -7138,20 +5596,6 @@
       "cat": "gaming"
     },
     {
-      "name": "Roblox",
-      "uri_check": "https://auth.roblox.com/v1/usernames/validate?username={account}&birthday=2019-12-31T23:00:00.000Z",
-      "uri_pretty": "https://www.roblox.com/search/users?keyword={account}",
-      "e_code": 200,
-      "e_string": "Username is already in use",
-      "m_string": "Username is valid",
-      "m_code": 200,
-      "known": [
-        "LeetPawn",
-        "elephant459"
-      ],
-      "cat": "gaming"
-    },
-    {
       "name": "RoutineHub",
       "uri_check": "https://routinehub.co/user/{account}",
       "e_code": 200,
@@ -7192,32 +5636,6 @@
       "cat": "coding"
     },
     {
-      "name": "RumbleChannel",
-      "uri_check": "https://rumble.com/c/{account}",
-      "e_code": 200,
-      "e_string": "href=https://rumble.com/c/",
-      "m_string": "404 error, this page does not exist",
-      "m_code": 404,
-      "known": [
-        "SaltyCracker",
-        "GGreenwald"
-      ],
-      "cat": "political"
-    },
-    {
-      "name": "RumbleUser",
-      "uri_check": "https://rumble.com/user/{account}",
-      "e_code": 200,
-      "e_string": "href=https://rumble.com/user/",
-      "m_string": "404 error, this page does not exist",
-      "m_code": 404,
-      "known": [
-        "SimonParkes",
-        "djmrmusic"
-      ],
-      "cat": "political"
-    },
-    {
       "name": "RuneScape",
       "uri_check": "https://apps.runescape.com/runemetrics/profile/profile?user={account}",
       "uri_pretty": "https://apps.runescape.com/runemetrics/app/overview/player/{account}",
@@ -7230,19 +5648,6 @@
         "Wahisietel"
       ],
       "cat": "hobby"
-    },
-    {
-      "name": "RuTracker.org",
-      "uri_check": "https://rutracker.org/forum/profile.php?mode=viewprofile&u={account}",
-      "e_code": 200,
-      "e_string": "Профиль пользователя",
-      "m_string": "Пользователь не найден",
-      "m_code": 200,
-      "known": [
-        "Rutracker",
-        "Feo156"
-      ],
-      "cat": "misc"
     },
     {
       "name": "ruVoIP.net",
@@ -7326,59 +5731,6 @@
       "cat": "coding"
     },
     {
-      "name": "Scribd (Document)",
-      "uri_check": "https://www.scribd.com/search/query?query={account}&verbatim=true",
-      "uri_pretty": "https://www.scribd.com/search?query={account}&verbatim=true",
-      "e_code": 200,
-      "e_string": "\"compilationId\":\"",
-      "m_string": "\"compilationId\":null",
-      "m_code": 200,
-      "known": [
-        "WebBreacher",
-        "WhatsMyName"
-      ],
-      "cat": "hobby"
-    },
-    {
-      "name": "Searchengines",
-      "uri_check": "https://searchengines.guru/ru/search?keyword=&author={account}&sortByDate=true",
-      "e_code": 200,
-      "e_string": "class=\"search-result__item\"",
-      "m_string": "class=\"nothing-found\"",
-      "m_code": 200,
-      "known": [
-        "admin",
-        "tom"
-      ],
-      "cat": "hobby"
-    },
-    {
-      "name": "Seneporno",
-      "uri_check": "https://seneporno.com/user/{account}",
-      "e_code": 200,
-      "e_string": "Dernier Login",
-      "m_string": "Unexpected error! Please contact us and tell us more how you got to this page!",
-      "m_code": 301,
-      "known": [
-        "Kalsobbc",
-        "Boymariste"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "sentimente",
-      "uri_check": "https://www.sentimente.com/amp/{account}.html",
-      "e_code": 200,
-      "e_string": "Chat online with",
-      "m_string": "HTTP Error code: 404. Resource not found",
-      "m_code": 404,
-      "known": [
-        "david01",
-        "brahim01"
-      ],
-      "cat": "dating"
-    },
-    {
       "name": "SEOClerks",
       "uri_check": "https://www.seoclerks.com/user/{account}",
       "e_code": 200,
@@ -7390,20 +5742,6 @@
         "gokudadon"
       ],
       "cat": "social"
-    },
-    {
-      "name": "Sepia Search (PeerTube)",
-      "uri_check": "https://sepiasearch.org/api/v1/search/video-channels?search=%22{account}%22&start=0&count=10",
-      "uri_pretty": "https://sepiasearch.org/search?search=%22{account}%22&page=1&resultType=channels",
-      "e_code": 200,
-      "e_string": "\"data\":[{",
-      "m_string": "\"data\":[]",
-      "m_code": 200,
-      "known": [
-        "sustainable_sailing",
-        "t_mattei"
-      ],
-      "cat": "video"
     },
     {
       "name": "setlist.fm",
@@ -7432,19 +5770,6 @@
       "cat": "health"
     },
     {
-      "name": "Shesfreaky",
-      "uri_check": "https://www.shesfreaky.com/profile/{account}/",
-      "e_code": 200,
-      "e_string": "s Profile - ShesFreaky</title>",
-      "m_string": "",
-      "m_code": 302,
-      "known": [
-        "tata23",
-        "fitzsta"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "Shikimori",
       "uri_check": "https://shikimori.io/{account}",
       "e_code": 200,
@@ -7470,22 +5795,6 @@
         "daniel"
       ],
       "cat": "shopping"
-    },
-    {
-      "name": "Showup.tv",
-      "uri_check": "https://showup.tv/profile/{account}",
-      "headers": {
-        "Cookie": "accept_rules=true;"
-      },
-      "e_code": 200,
-      "e_string": "O mnie",
-      "m_string": "<title>Darmowe",
-      "m_code": 404,
-      "known": [
-        "LunaVee",
-        "Jane_Frou"
-      ],
-      "cat": "xx NSFW xx"
     },
     {
       "name": "shutterstock",
@@ -7526,19 +5835,6 @@
         "sime064"
       ],
       "cat": "art"
-    },
-    {
-      "name": "SlackHoles",
-      "uri_check": "https://slackholes.com/actor/{account}/",
-      "e_code": 200,
-      "e_string": "Pussy and Ass Sizes",
-      "m_string": "It looks like nothing was found at this location",
-      "m_code": 404,
-      "known": [
-        "alexbreecooper",
-        "roxy-raye"
-      ],
-      "cat": "xx NSFW xx"
     },
     {
       "name": "Slant",
@@ -7659,20 +5955,6 @@
       "cat": "social"
     },
     {
-      "name": "sofurry",
-      "uri_check": "https://{account}.sofurry.com",
-      "strip_bad_char": ".",
-      "e_code": 200,
-      "e_string": "'s Profile | SoFurry",
-      "m_string": "SoFurry - Error | SoFurry",
-      "m_code": 404,
-      "known": [
-        "reeden-landshey",
-        "tigerzero"
-      ],
-      "cat": "art"
-    },
-    {
       "name": "solo.to",
       "uri_check": "https://solo.to/{account}",
       "e_code": 200,
@@ -7753,19 +6035,6 @@
         "chris"
       ],
       "cat": "gaming"
-    },
-    {
-      "name": "SpiceWorks",
-      "uri_check": "https://community.spiceworks.com/people/{account}",
-      "e_code": 200,
-      "e_string": "Portfolio of IT Projects - Spiceworks",
-      "m_string": "Page Not Found",
-      "m_code": 404,
-      "known": [
-        "spicerex",
-        "rod-it"
-      ],
-      "cat": "tech"
     },
     {
       "name": "SPOJ",
@@ -7911,24 +6180,6 @@
       "cat": "gaming"
     },
     {
-      "name": "Steemit",
-      "uri_check": "https://signup.steemit.com/api/check_username",
-      "uri_pretty": "https://steemit.com/@{account}",
-      "post_body": "{\"username\":\"{account}\"}",
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "e_code": 200,
-      "e_string": "\"type\":\"error_api_username_used\"",
-      "m_string": "\"success\":true",
-      "m_code": 200,
-      "known": [
-        "petlover",
-        "zalat"
-      ],
-      "cat": "social"
-    },
-    {
       "name": "steller",
       "uri_check": "https://steller.co/{account}",
       "e_code": 200,
@@ -7996,33 +6247,6 @@
       "cat": "finance"
     },
     {
-      "name": "Stripchat",
-      "uri_check": "https://stripchat.com/api/front/users/checkUsername?username={account}",
-      "uri_pretty": "https://stripchat.com/{account}",
-      "e_code": 400,
-      "e_string": "\"error\":\"This username already exists\"",
-      "m_string": "[]",
-      "m_code": 200,
-      "known": [
-        "DulcieRichard",
-        "Katie-Mili"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "Subscribestar",
-      "uri_check": "https://subscribestar.adult/{account}",
-      "e_code": 200,
-      "e_string": "CREATOR STATS",
-      "m_string": "WE ARE SORRY, THE PAGE YOU REQUESTED CANNOT BE FOUND",
-      "m_code": 404,
-      "known": [
-        "missmoonified",
-        "honey"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "Substack",
       "uri_check": "https://substack.com/api/v1/user/{account}/public_profile",
       "uri_pretty": "https://substack.com/@{account}",
@@ -8035,19 +6259,6 @@
         "janeclairebradley"
       ],
       "cat": "social"
-    },
-    {
-      "name": "sukebei.nyaa.si",
-      "uri_check": "https://sukebei.nyaa.si/user/{account}",
-      "e_code": 200,
-      "e_string": "'s torrents",
-      "m_string": "404 Not Found",
-      "m_code": 404,
-      "known": [
-        "kouhy76",
-        "Rektr0"
-      ],
-      "cat": "xx NSFW xx"
     },
     {
       "name": "Suzuri",
@@ -8154,20 +6365,6 @@
         "engendrometal"
       ],
       "cat": "social"
-    },
-    {
-      "name": "Taringa Archived Profile",
-      "uri_check": "https://archive.org/wayback/available?url=https://www.taringa.net/{account}",
-      "uri_pretty": "https://web.archive.org/web/2/taringa.net/{account}",
-      "e_code": 200,
-      "e_string": "\"archived_snapshots\": {\"closest\"",
-      "m_string": "\"archived_snapshots\": {}",
-      "m_code": 200,
-      "known": [
-        "farantic",
-        "elrubius"
-      ],
-      "cat": "archived"
     },
     {
       "name": "taskrabbit",
@@ -8305,26 +6502,10 @@
       "cat": "gaming"
     },
     {
-      "name": "The Gateway Pundit",
-      "uri_check": "https://www.thegatewaypundit.com/author/{account}/",
-      "e_code": 200,
-      "e_string": "meta property=\"og:type\" content=\"profile\"",
-      "m_string": "<title>The Gateway Pundit * Conservative news and commentary",
-      "m_code": 200,
-      "known": [
-        "andrewmeyer",
-        "jimhoft"
-      ],
-      "cat": "political",
-      "protection": [
-        "cloudflare"
-      ]
-    },
-    {
       "name": "theguardian",
       "uri_check": "https://www.theguardian.com/profile/{account}",
       "e_code": 200,
-      "e_string": "<h2 class=\"dcr-1ln6kec\">",
+      "e_string": "content=\"&#x3C;p&#x3E;",
       "m_string": "<title>Page Not Found | The Guardian</title>",
       "m_code": 404,
       "known": [
@@ -8415,38 +6596,6 @@
       "cat": "social"
     },
     {
-      "name": "Tinder",
-      "uri_check": "https://tinder.com/@{account}",
-      "e_code": 200,
-      "e_string": ") | Tinder</title>",
-      "m_string": "Tinder | Dating, Make Friends &amp; Meet New People",
-      "m_code": 200,
-      "known": [
-        "Alexey",
-        "peter",
-        "john"
-      ],
-      "cat": "dating"
-    },
-    {
-      "name": "Tindie",
-      "uri_check": "https://www.tindie.com/accounts/check_username/",
-      "uri_pretty": "https://www.tindie.com/stores/{account}/",
-      "post_body": "username={account}",
-      "headers": {
-        "Content-Type": "application/x-www-form-urlencoded"
-      },
-      "e_code": 200,
-      "e_string": "\"errors\": [\"Username taken!\"]",
-      "m_string": "\"valid\": true",
-      "m_code": 200,
-      "known": [
-        "tehrabbitt",
-        "dekunukem"
-      ],
-      "cat": "shopping"
-    },
-    {
       "name": "TipeeeStream",
       "uri_check": "https://www.tipeeestream.com/v3.0/pages/{account}",
       "uri_pretty": "https://www.tipeeestream.com/{account}/",
@@ -8487,19 +6636,6 @@
         "mwakanosya"
       ],
       "cat": "coding"
-    },
-    {
-      "name": "toyhou.se",
-      "uri_check": "https://toyhou.se/{account}",
-      "e_code": 200,
-      "e_string": "display-user",
-      "m_string": "We can't find that page!",
-      "m_code": 404,
-      "known": [
-        "22RII",
-        "honey"
-      ],
-      "cat": "hobby"
     },
     {
       "name": "TradingView",
@@ -8625,19 +6761,6 @@
       "cat": "tech"
     },
     {
-      "name": "Tryst",
-      "uri_check": "https://tryst.link/escort/{account}",
-      "e_code": 200,
-      "e_string": "Caters to</div>",
-      "m_string": "<title>Page not found",
-      "m_code": 404,
-      "known": [
-        "lpatterson32",
-        "kansasgirl69"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "tumblr",
       "uri_check": "https://www.tumblr.com/{account}",
       "strip_bad_char": ".",
@@ -8667,20 +6790,6 @@
       "cat": "music"
     },
     {
-      "name": "Tweetapus",
-      "uri_check": "https://tweetapus.tiag.workers.dev/@{account}.json",
-      "uri_pretty": "https://tweeta.tiago.zip/@{account}",
-      "e_code": 200,
-      "e_string": "\"username\":",
-      "m_string": "\"error\": \"User not found\"",
-      "m_code": 404,
-      "known": [
-        "tiago",
-        "admin"
-      ],
-      "cat": "social"
-    },
-    {
       "name": "Twitcast",
       "uri_check": "https://frontendapi.twitcasting.tv/users/{account}",
       "uri_pretty": "https://twitcasting.tv/{account}",
@@ -8693,66 +6802,6 @@
         "2_t0_"
       ],
       "cat": "social"
-    },
-    {
-      "name": "Twitch",
-      "uri_check": "https://twitchtracker.com/{account}",
-      "uri_pretty": "https://twitch.tv/{account}/",
-      "e_code": 200,
-      "e_string": "Overview</a>",
-      "m_string": "<title>404 Page Not Found",
-      "m_code": 404,
-      "known": [
-        "summit1g",
-        "cohhcarnage"
-      ],
-      "cat": "gaming"
-    },
-    {
-      "name": "Twitter archived profile",
-      "uri_check": "http://archive.org/wayback/available?url=https://twitter.com/{account}",
-      "uri_pretty": "https://web.archive.org/web/2/https://twitter.com/{account}",
-      "e_code": 200,
-      "e_string": "\"archived_snapshots\": {\"closest\"",
-      "m_string": "\"archived_snapshots\": {}",
-      "m_code": 200,
-      "known": [
-        "jack",
-        "dineshdsouza"
-      ],
-      "cat": "archived"
-    },
-    {
-      "name": "Twitter archived tweets",
-      "uri_check": "http://archive.org/wayback/available?url=https://twitter.com/{account}/status/*",
-      "uri_pretty": "https://web.archive.org/web/*/https://twitter.com/{account}/status/*",
-      "e_code": 200,
-      "e_string": "\"archived_snapshots\": {\"closest\"",
-      "m_string": "\"archived_snapshots\": {}",
-      "m_code": 200,
-      "known": [
-        "jack",
-        "dineshdsouza"
-      ],
-      "cat": "archived"
-    },
-    {
-      "name": "twoplustwo",
-      "uri_check": "https://forumserver.twoplustwo.com/ajax.php?do=usersearch",
-      "uri_pretty": "https://forumserver.twoplustwo.com/search.php",
-      "post_body": "securitytoken=guest&do=usersearch&fragment={account}",
-      "headers": {
-        "Content-Type": "application/x-www-form-urlencoded"
-      },
-      "e_code": 200,
-      "e_string": "userid=",
-      "m_string": "",
-      "m_code": 404,
-      "known": [
-        "redsox",
-        "adam"
-      ],
-      "cat": "hobby"
     },
     {
       "name": "twpro",
@@ -8807,32 +6856,6 @@
         "MeGaDeth2314"
       ],
       "cat": "hobby"
-    },
-    {
-      "name": "Ultras Diary",
-      "uri_check": "http://ultrasdiary.pl/u/{account}/",
-      "e_code": 200,
-      "e_string": "Mecze wyjazdowe:",
-      "m_string": "Ile masz wyjazdów?",
-      "m_code": 404,
-      "known": [
-        "janek",
-        "kowal"
-      ],
-      "cat": "hobby"
-    },
-    {
-      "name": "Unlisted Videos",
-      "uri_check": "https://unlistedvideos.com/search.php?user={account}",
-      "e_code": 200,
-      "e_string": "Date submitted",
-      "m_string": "content=\"\"/>",
-      "m_code": 200,
-      "known": [
-        "emudshit",
-        "hirumaredx"
-      ],
-      "cat": "archived"
     },
     {
       "name": "unsplash",
@@ -8905,7 +6928,7 @@
       "name": "Uwumarket",
       "uri_check": "https://uwumarket.us/collections/{account}",
       "e_code": 200,
-      "e_string": "collection-hero__text-wrapper",
+      "e_string": "data-collection-filters",
       "m_string": "Page not found",
       "m_code": 404,
       "known": [
@@ -8913,19 +6936,6 @@
         "aicandii"
       ],
       "cat": "business"
-    },
-    {
-      "name": "vapenews",
-      "uri_check": "https://vapenews.ru/profile/{account}",
-      "e_code": 200,
-      "e_string": "<title inertia>Профиль</title></head>",
-      "m_string": "<title>404</title>",
-      "m_code": 404,
-      "known": [
-        "igor",
-        "vladimir"
-      ],
-      "cat": "hobby"
     },
     {
       "name": "Venmo",
@@ -8957,7 +6967,7 @@
       "name": "vibilagare",
       "uri_check": "https://www.vibilagare.se/users/{account}",
       "e_code": 200,
-      "e_string": "Profil på vibilagare.se",
+      "e_string": "class=\"user-profile\"",
       "m_string": "Sidan hittades inte |",
       "m_code": 404,
       "known": [
@@ -8970,7 +6980,7 @@
       "name": "VIEWBUG",
       "uri_check": "https://www.viewbug.com/member/{account}",
       "e_code": 200,
-      "e_string": "class=\"top-profile-since\"",
+      "e_string": "class=\"top-profile-membership\"",
       "m_string": "id=\"missing-this\"",
       "m_code": 404,
       "known": [
@@ -9019,26 +7029,6 @@
         "brahim01"
       ],
       "cat": "blog"
-    },
-    {
-      "name": "VirusTotal",
-      "uri_check": "https://www.virustotal.com/ui/users/{account}",
-      "uri_pretty": "https://www.virustotal.com/gui/user/{account}",
-      "headers": {
-        "Accept-Language": "en-US",
-        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:127.0) Gecko/20100101 Firefox/127.0",
-        "X-Tool": "vt-ui-main",
-        "X-VT-Anti-Abuse-Header": "MTAxOTFwMDcxOTEtWkc5dWRDQmlaU0JsZG2scy5xNzE4Mjc1NDI0LjUzMw=="
-      },
-      "e_code": 200,
-      "e_string": "\"data\"",
-      "m_string": "\"code\": \"NotFoundError\"",
-      "m_code": 404,
-      "known": [
-        "cyber",
-        "cybersecstu"
-      ],
-      "cat": "misc"
     },
     {
       "name": "visnesscard",
@@ -9172,7 +7162,7 @@
       "name": "W3Schools",
       "uri_check": "https://pathfinder-api.kai.w3spaces.com/public-profile-api/{account}",
       "e_code": 200,
-      "e_string": "\"userId\":",
+      "e_string": "\"createdAt\":",
       "m_string": "\"message\":\"Profile does not exists or not visible\"",
       "m_code": 404,
       "known": [
@@ -9222,33 +7212,6 @@
       "cat": "hobby"
     },
     {
-      "name": "watchmemore.com",
-      "uri_check": "https://api.watchmemore.com/api4/profile/{account}/",
-      "uri_pretty": "https://watchmemore.com/{account}/",
-      "e_code": 200,
-      "e_string": "displayName",
-      "m_string": "notExists",
-      "m_code": 400,
-      "known": [
-        "medroxy",
-        "nodjev"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "Watchmyfeed",
-      "uri_check": "https://watchmyfeed.com/{account}",
-      "e_code": 200,
-      "e_string": "SEND ME A TIP",
-      "m_string": "",
-      "m_code": 302,
-      "known": [
-        "jennifer-ann",
-        "shay-loveless"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "Wattpad",
       "uri_check": "https://www.wattpad.com/api/v3/users/{account}",
       "uri_pretty": "https://www.wattpad.com/user/{account}",
@@ -9277,19 +7240,6 @@
         "anna"
       ],
       "cat": "social"
-    },
-    {
-      "name": "Weasyl",
-      "uri_check": "https://www.weasyl.com/~{account}",
-      "e_code": 200,
-      "e_string": "profile — Weasyl</title>",
-      "m_string": "This user doesn't seem to be in our database.",
-      "m_code": 404,
-      "known": [
-        "weasyl",
-        "test"
-      ],
-      "cat": "images"
     },
     {
       "name": "Weblancer",
@@ -9333,19 +7283,6 @@
         "john"
       ],
       "cat": "misc"
-    },
-    {
-      "name": "wego",
-      "uri_check": "https://wego.social/{account}",
-      "e_code": 200,
-      "e_string": "Following</span>",
-      "m_string": "Sorry, page not found!",
-      "m_code": 302,
-      "known": [
-        "mmish2",
-        "Lisa_M_S"
-      ],
-      "cat": "political"
     },
     {
       "name": "weheartit",
@@ -9401,34 +7338,6 @@
       "cat": "social"
     },
     {
-      "name": "Wikimapia",
-      "uri_check": "https://wikimapia.org/user/register/?check=username&value={account}",
-      "uri_pretty": "https://wikimapia.org/user/tools/users_rating/?username={account}",
-      "e_code": 200,
-      "e_string": "\"ok\":false",
-      "m_string": "\"ok\":true",
-      "m_code": 200,
-      "known": [
-        "bubnilka",
-        "Teresa"
-      ],
-      "cat": "social"
-    },
-    {
-      "name": "Wimkin-PublicProfile",
-      "uri_check": "https://wimkin.com/{account}",
-      "e_code": 200,
-      "e_string": "is on WIMKIN",
-      "m_string": " The page you are looking for cannot be found.",
-      "m_code": 404,
-      "known": [
-        "alex",
-        "smith",
-        "boomer"
-      ],
-      "cat": "political"
-    },
-    {
       "name": "Wireclub",
       "uri_check": "https://www.wireclub.com/users/{account}",
       "e_code": 200,
@@ -9471,34 +7380,6 @@
         "john"
       ],
       "cat": "gaming"
-    },
-    {
-      "name": "WordPress.com (Deleted)",
-      "uri_check": "https://public-api.wordpress.com/rest/v1.1/sites/{account}.wordpress.com",
-      "uri_pretty": "https://{account}.wordpress.com",
-      "e_code": 403,
-      "e_string": "\"message\":\"API calls to this endpoint have been disabled.\"",
-      "m_string": "\"error\":\"unknown_blog\"",
-      "m_code": 404,
-      "known": [
-        "ahegyes",
-        "santinamichelle"
-      ],
-      "cat": "blog"
-    },
-    {
-      "name": "WordPress.com (Private)",
-      "uri_check": "https://public-api.wordpress.com/rest/v1.1/sites/{account}.wordpress.com",
-      "uri_pretty": "https://{account}.wordpress.com",
-      "e_code": 403,
-      "e_string": "\"message\":\"User cannot access this private blog.\"",
-      "m_string": "\"error\":\"unknown_blog\"",
-      "m_code": 404,
-      "known": [
-        "webbreacher",
-        "mary"
-      ],
-      "cat": "blog"
     },
     {
       "name": "WordPress.com (Public)",
@@ -9569,20 +7450,6 @@
       "cat": "social"
     },
     {
-      "name": "X",
-      "uri_check": "https://api.x.com/i/users/username_available.json?username={account}",
-      "uri_pretty": "https://x.com/{account}",
-      "e_code": 200,
-      "e_string": "\"reason\":\"taken\"",
-      "m_string": "\"reason\":\"available\"",
-      "m_code": 200,
-      "known": [
-        "WebBreacher",
-        "OSINT_Tactical"
-      ],
-      "cat": "social"
-    },
-    {
       "name": "Xakep.ru",
       "uri_check": "https://xakep.ru/author/{account}/",
       "e_code": 200,
@@ -9623,19 +7490,6 @@
       "cat": "gaming"
     },
     {
-      "name": "xHamster",
-      "uri_check": "https://xhamster.com/users/{account}",
-      "e_code": 200,
-      "e_string": "s profile | xHamster</title>",
-      "m_string": "User not found</title>",
-      "m_code": 404,
-      "known": [
-        "john",
-        "tonystark85"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "Xing",
       "uri_check": "https://www.xing.com/profile/{account}",
       "e_code": 200,
@@ -9647,34 +7501,6 @@
         "Stephan_Abele2"
       ],
       "cat": "social"
-    },
-    {
-      "name": "XNXX",
-      "uri_check": "https://www.xnxx.com/mobile/profile/{account}",
-      "e_code": 200,
-      "e_string": "<table id=\"profile\">",
-      "m_string": "<title>Bad request",
-      "m_code": 400,
-      "known": [
-        "john",
-        "mumrra"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "XVideos",
-      "uri_check": "https://www.xvideos.com/profiles/{account}/feed/",
-      "uri_pretty": "https://www.xvideos.com/profiles/{account}",
-      "e_code": 200,
-      "e_string": "\"result\":true",
-      "m_string": "\"message\":\"Unknown user\"",
-      "m_code": 404,
-      "known": [
-        "nympho-nailer",
-        "vvalencourt3",
-        "lia-lin"
-      ],
-      "cat": "xx NSFW xx"
     },
     {
       "name": "Yahoo! JAPAN Auction",
@@ -9700,19 +7526,6 @@
         "semion"
       ],
       "cat": "hobby"
-    },
-    {
-      "name": "Yazawaj",
-      "uri_check": "https://www.yazawaj.com/profile/{account}",
-      "e_code": 200,
-      "e_string": "profile-description",
-      "m_string": "<title>nodata",
-      "m_code": 302,
-      "known": [
-        "monya14555d",
-        "LordMohy"
-      ],
-      "cat": "dating"
     },
     {
       "name": "YesWeHack",
@@ -9798,22 +7611,6 @@
       "cat": "video"
     },
     {
-      "name": "Zbiornik",
-      "uri_check": "https://mini.zbiornik.com/{account}",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:133.0) Gecko/20100101 Firefox/133.0"
-      },
-      "e_code": 200,
-      "e_string": "INFO",
-      "m_string": "",
-      "m_code": 301,
-      "known": [
-        "69uzytkownik69",
-        "Soif"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
       "name": "Zenn",
       "uri_check": "https://zenn.dev/{account}",
       "e_code": 200,
@@ -9868,36 +7665,6 @@
       "cat": "shopping"
     },
     {
-      "name": "zmarsa.com",
-      "uri_check": "https://zmarsa.com/uzytkownik/{account}",
-      "e_code": 200,
-      "e_string": "Statystyki",
-      "m_string": "<title>Error 404 - zMarsa.com<",
-      "m_code": 404,
-      "known": [
-        "janek",
-        "test"
-      ],
-      "cat": "xx NSFW xx"
-    },
-    {
-      "name": "Znanija",
-      "uri_check": "https://znanija.com/graphql/ru?operationName=NickAvailability&query=query%20NickAvailability%28%24nick%3AString%21%29%7BnickAvailability%28nick%3A%24nick%29%7BisAvailable%7D%7D&variables=%7B%22nick%22%3A%22{account}%22%7D",
-      "uri_pretty": "https://www.google.com/search?q=site:znanija.com+intext:{account}",
-      "e_code": 200,
-      "e_string": "\"isAvailable\":false",
-      "m_string": "\"isAvailable\":true",
-      "m_code": 200,
-      "known": [
-        "ila817674",
-        "abduabubakir42"
-      ],
-      "cat": "misc",
-      "protection": [
-        "cloudflare"
-      ]
-    },
-    {
       "name": "Zomato",
       "uri_check": "https://www.zomato.com/{account}/reviews",
       "headers": {
@@ -9925,32 +7692,6 @@
         "hosssssein"
       ],
       "cat": "tech"
-    },
-    {
-      "name": "Военное обозрение",
-      "uri_check": "https://topwar.ru/user/{account}/",
-      "e_code": 200,
-      "e_string": "class=\"puser-info\"",
-      "m_string": "class=\"error-container\"",
-      "m_code": 404,
-      "known": [
-        "Cympak",
-        "Madrina"
-      ],
-      "cat": "hobby"
-    },
-    {
-      "name": "Чатовка.net",
-      "uri_check": "https://chatovka.net/search?user_nick=+{account}&user_sex_m=on&user_sex_f=on",
-      "e_code": 200,
-      "e_string": "href=\"/user/",
-      "m_string": "По Вашему запросу люди не найдены.",
-      "m_code": 200,
-      "known": [
-        "ФорматА4",
-        "Alinka1313"
-      ],
-      "cat": "social"
     }
   ]
 }

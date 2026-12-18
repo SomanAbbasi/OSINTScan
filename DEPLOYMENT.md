@@ -1,24 +1,23 @@
-# HandleScope — Production Deployment & Architecture Guide
+# OSINTScan — Production Deployment & Architecture Guide
 
-This document provides complete instructions for deploying and maintaining **HandleScope** — a production-grade, cybersecurity-aware public username footprint auditing platform.
+This document provides complete instructions for deploying and maintaining **OSINTScan** — a production-grade, cybersecurity-aware public username footprint auditing platform.
 
 ---
 
 ## 1. Architecture Overview
 
-HandleScope is structured as a decoupled monorepo:
+OSINTScan is structured as a decoupled monorepo:
 
 ```
 ├── backend/          # Python 3.12+ FastAPI async scanner service
 ├── frontend/         # Next.js 15 App Router frontend (TypeScript, Tailwind)
 ├── data/
-│   ├── upstream/     # Pinned WhatsMyName snapshot
 │   ├── overrides/    # Local rule overrides & confidence adjustments
-│   ├── generated/    # Normalized production dataset (700+ platforms)
+│   ├── generated/    # Normalized production dataset (reviewed public-profile rules)
 │   ├── manifest.json # Dataset provenance, SHA256, and metadata
 │   └── platform-display.json # Curated SEO & display registry
 ├── scripts/          # Data pipeline, validation, and sync scripts
-└── .github/          # Automated weekly upstream update workflow
+└── .github/          # Pinned catalog validation workflow
 ```
 
 ---
@@ -41,7 +40,7 @@ cp .env.example .env
 | `SCAN_SITE_TIMEOUT_SECONDS` | `8.0` | Timeout per individual platform check |
 | `SCAN_TOTAL_TIMEOUT_SECONDS` | `60.0` | Total execution timeout for a scan session |
 | `SCAN_MAX_PER_IP` | `30` | Max scans per IP per 5-minute window |
-| `USER_AGENT` | `HandleScope/1.0 (+https://handlescope.org/bot)` | Honest scanner identity |
+| `USER_AGENT` | `OSINTScan/1.0 (+https://osintscan.app/bot)` | Honest scanner identity |
 | `ADMIN_API_KEY` | *(Set secret)* | Key for `/api/v1/admin/health-metrics` |
 
 ---
@@ -87,7 +86,7 @@ gunicorn backend.app.main:app -w 4 -k uvicorn.workers.UvicornWorker --bind 127.0
 
 ```nginx
 server {
-    server_name api.handlescope.org;
+    server_name osint-scan-backend.vercel.app;
 
     location / {
         proxy_pass http://127.0.0.1:8000;
@@ -110,7 +109,7 @@ server {
 
 ### Frontend Deployment (Vercel or Node.js)
 
-1. **Vercel:** Connect the repository, set Root Directory to `frontend`, and configure `NEXT_PUBLIC_API_BASE_URL=https://api.handlescope.org`.
+1. **Vercel:** Connect the repository, set Root Directory to `frontend`, and configure `NEXT_PUBLIC_API_BASE_URL=https://osint-scan-backend.vercel.app`.
 2. **Self-Hosted Node.js:**
    ```bash
    cd frontend
@@ -123,7 +122,7 @@ server {
 ## 5. Automated Data Maintenance
 
 A weekly GitHub Actions workflow (`.github/workflows/data-update.yml`) runs every Monday at 04:00 UTC to:
-1. Check for updates in the upstream WhatsMyName dataset.
+1. Verify the pinned local catalog against its manifest.
 2. Run schema and SSRF validation.
 3. Automatically open a Pull Request with a human-readable diff if changes are detected.
 4. **Never directly overwrites production without human review.**
