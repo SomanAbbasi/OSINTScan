@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { ScanWorkspace } from "@/components/scan-workspace";
 import { reviewedPlatformIds } from "@/lib/platforms";
 import { constructMetadata } from "@/lib/seo";

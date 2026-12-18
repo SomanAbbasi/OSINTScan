@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { breadcrumbSchema, type Crumb } from "@/lib/structured-data";
 import { JsonLd } from "./json-ld";
 

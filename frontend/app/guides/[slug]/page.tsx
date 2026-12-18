@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { AdSenseScript } from "@/components/adsense-script";
+import Link from "@/components/site-link";
 import { notFound } from "next/navigation";
 import { GUIDE_AUTHOR, GUIDE_DATE, GUIDES, getGuideBySlug } from "@/lib/guides";
 import { constructMetadata } from "@/lib/seo";
@@ -41,6 +42,7 @@ export default async function GuidePage({ params }: Props) {
 
   return (
     <main className="mx-auto max-w-3xl px-5 py-12 sm:py-16">
+      <AdSenseScript pathname={`/guides/${guide.slug}`} />
       <JsonLd data={schema} />
       <Breadcrumbs items={[
         { name: "Home", path: "/" },

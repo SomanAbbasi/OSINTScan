@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { GUIDE_DATE, GUIDES } from "@/lib/guides";
 import { constructMetadata } from "@/lib/seo";
 

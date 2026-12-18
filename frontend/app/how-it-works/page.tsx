@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { AdSenseScript } from "@/components/adsense-script";
+import Link from "@/components/site-link";
 import { ReadingPage } from "@/components/reading-page";
 import { constructMetadata } from "@/lib/seo";
 
@@ -11,6 +12,7 @@ export const metadata = constructMetadata({
 export default function MethodologyPage() {
   return (
     <ReadingPage title="How the username self-audit works" intro="A profile check gives you leads for reviewing your own accounts. The result is one observation about a public page at a particular time.">
+      <AdSenseScript pathname="/how-it-works" />
       <h2>What happens when you submit a username</h2>
       <ol>
         <li>Enter a single handle you use or remember using. Leave out your real name, email address, and password.</li>

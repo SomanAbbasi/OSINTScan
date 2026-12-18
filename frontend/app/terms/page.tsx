@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { ReadingPage } from "@/components/reading-page";
 import { constructMetadata } from "@/lib/seo";
 

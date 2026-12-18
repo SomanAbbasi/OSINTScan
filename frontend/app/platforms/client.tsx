@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { Search, ArrowRight } from "lucide-react";
 import { PlatformDisplay } from "@/lib/types";
 import { PlatformIcon } from "@/components/platform-icon";

@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { AdSenseScript } from "@/components/adsense-script";
+import Link from "@/components/site-link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqList } from "@/components/faq-list";
@@ -38,6 +39,7 @@ export default async function PlatformPage({ params }: Props) {
 
   return (
     <main className="mx-auto max-w-5xl space-y-6 px-5 py-14 sm:py-16">
+      <AdSenseScript pathname={`/platforms/${slug}`} />
       <Breadcrumbs items={[
         { name: "Home", path: "/" },
         { name: "Platforms", path: "/platforms" },

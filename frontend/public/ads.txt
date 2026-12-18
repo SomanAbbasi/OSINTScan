@@ -1,2 +1,1 @@
-# Add the authorized seller record from your AdSense account after setup.
-# Format: google.com, pub-YOUR_PUBLISHER_ID, DIRECT, f08c47fec0942fa0
+google.com, pub-7120193638077004, DIRECT, f08c47fec0942fa0

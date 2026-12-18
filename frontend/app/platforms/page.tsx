@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { getAllPlatforms } from "@/lib/platforms";
 import { PLATFORM_ARTICLES } from "@/lib/platform-articles";
 import { constructMetadata } from "@/lib/seo";

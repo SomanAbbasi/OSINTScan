@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { ShieldCheck } from "lucide-react";
 
 export function Header() {

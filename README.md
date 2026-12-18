@@ -18,7 +18,7 @@ In a second terminal:
 npm run dev:frontend
 ```
 
-Verify changes with `npm run lint`, `npm run build`, and `python -m pytest backend/tests`. See [frontend environment options](frontend/.env.example) for the support inbox override, consent-gated analytics, and AdSense ownership verification.
+Verify changes with `npm run lint`, `npm run build`, and `python -m pytest backend/tests`. See [frontend environment options](frontend/.env.example) for the support inbox override and consent-gated analytics.
 
 ## Dataset and attribution
 
@@ -37,4 +37,6 @@ To reproduce the cleaned source from the original archive, pass a local copy of 
 
 ## Advertising setup
 
-`ADSENSE_PUBLISHER_ID` adds the optional account verification meta tag. Use the authorized seller record from AdSense in `frontend/public/ads.txt`. Ownership verification and the placeholder do not load ad code. Configure the applicable consent flow before enabling the advertising slot on editorial pages. Keep ads away from the username form and results.
+The publisher ID in `frontend/lib/advertising.ts` is public and matches the seller record in `frontend/public/ads.txt`. Production guide articles, the methodology article, and the manual X account guide load the AdSense publisher script. The global layout exposes the AdSense ownership meta tag.
+
+Enable Auto ads for the site in AdSense when the site is ready. Publish the applicable certified consent message through Privacy & messaging or your existing certified provider. AdSense controls eligibility and placement.

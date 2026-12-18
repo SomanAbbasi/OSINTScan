@@ -10,9 +10,6 @@ export const SITE_URL = process.env.NODE_ENV === "production" && (isLocalSite ||
 export const PROJECT_URL = "https://github.com/SomanAbbasi/OSINTScan";
 export const SUPPORT_URL = `${PROJECT_URL}/issues/new?template=support.yml`;
 export const SUPPORT_EMAIL = process.env.OSINTSCAN_SUPPORT_EMAIL?.trim() || "somanabbasi305@gmail.com";
-export const PUBLISHER_ID = /^ca-pub-\d{16}$/.test(process.env.ADSENSE_PUBLISHER_ID || "")
-  ? process.env.ADSENSE_PUBLISHER_ID
-  : undefined;
 
 export const brandDescription =
   "Check where your own username appears online, verify possible matches, and make a plan to secure or close old accounts.";
