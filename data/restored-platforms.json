@@ -1,0 +1,323 @@
+{
+  "note": "Platform pages kept for readers after their automated checks left the reviewed catalog on 2026-12-18. They are reviewed manually and are not scanned.",
+  "platforms": [
+    {
+      "slug": "247ctf",
+      "displayName": "247CTF",
+      "category": "tech",
+      "officialUrl": "https://www.247ctf.com"
+    },
+    {
+      "slug": "anilist",
+      "displayName": "AniList",
+      "category": "social",
+      "officialUrl": "https://www.anilist.co"
+    },
+    {
+      "slug": "anime-planet",
+      "displayName": "Anime-Planet",
+      "category": "social",
+      "officialUrl": "https://www.anime-planet.com"
+    },
+    {
+      "slug": "apex-legends",
+      "displayName": "Apex Legends",
+      "category": "gaming",
+      "officialUrl": "https://apex.tracker.gg"
+    },
+    {
+      "slug": "avid-community",
+      "displayName": "Avid Community",
+      "category": "music",
+      "officialUrl": "https://community.avid.com"
+    },
+    {
+      "slug": "blogmarks",
+      "displayName": "Blogmarks",
+      "category": "misc",
+      "officialUrl": "https://www.blogmarks.net"
+    },
+    {
+      "slug": "boardgamegeek",
+      "displayName": "BoardGameGeek",
+      "category": "gaming",
+      "officialUrl": "https://www.boardgamegeek.com"
+    },
+    {
+      "slug": "buy-me-a-coffee",
+      "displayName": "Buy Me a Coffee",
+      "category": "finance",
+      "officialUrl": "https://www.buymeacoffee.com"
+    },
+    {
+      "slug": "colourlovers",
+      "displayName": "COLOURlovers",
+      "category": "hobby",
+      "officialUrl": "https://www.colourlovers.com"
+    },
+    {
+      "slug": "destructoid",
+      "displayName": "Destructoid",
+      "category": "social",
+      "officialUrl": "https://www.destructoid.com"
+    },
+    {
+      "slug": "discord-user",
+      "displayName": "Discord (User)",
+      "category": "social",
+      "officialUrl": "https://www.discord.com"
+    },
+    {
+      "slug": "electrobel",
+      "displayName": "Electrobel",
+      "category": "social",
+      "officialUrl": "https://be.electrobel.org"
+    },
+    {
+      "slug": "engadget",
+      "displayName": "Engadget",
+      "category": "tech",
+      "officialUrl": "https://www.engadget.com"
+    },
+    {
+      "slug": "fanpop",
+      "displayName": "fanpop",
+      "category": "social",
+      "officialUrl": "https://www.fanpop.com"
+    },
+    {
+      "slug": "fark",
+      "displayName": "Fark",
+      "category": "social",
+      "officialUrl": "https://www.fark.com"
+    },
+    {
+      "slug": "fiverr",
+      "displayName": "Fiverr",
+      "category": "shopping",
+      "officialUrl": "https://www.fiverr.com"
+    },
+    {
+      "slug": "forumprawneorg",
+      "displayName": "forumprawne.org",
+      "category": "misc",
+      "officialUrl": "https://www.forumprawne.org"
+    },
+    {
+      "slug": "game-debate",
+      "displayName": "game_debate",
+      "category": "gaming",
+      "officialUrl": "https://www.game-debate.com"
+    },
+    {
+      "slug": "getmonero",
+      "displayName": "getmonero",
+      "category": "misc",
+      "officialUrl": "https://forum.getmonero.org"
+    },
+    {
+      "slug": "gigapan",
+      "displayName": "Gigapan",
+      "category": "hobby",
+      "officialUrl": "https://www.gigapan.com"
+    },
+    {
+      "slug": "hackerone",
+      "displayName": "HackerOne",
+      "category": "tech",
+      "officialUrl": "https://www.hackerone.com"
+    },
+    {
+      "slug": "hackrocks",
+      "displayName": "hackrocks",
+      "category": "tech",
+      "officialUrl": "https://www.hackrocks.com"
+    },
+    {
+      "slug": "hashnode",
+      "displayName": "Hashnode",
+      "category": "tech",
+      "officialUrl": "https://www.hashnode.com"
+    },
+    {
+      "slug": "hiberworld",
+      "displayName": "hiberworld",
+      "category": "gaming",
+      "officialUrl": "https://www.hiberworld.com"
+    },
+    {
+      "slug": "holopin",
+      "displayName": "Holopin",
+      "category": "hobby",
+      "officialUrl": "https://www.holopin.io"
+    },
+    {
+      "slug": "hubski",
+      "displayName": "Hubski",
+      "category": "social",
+      "officialUrl": "https://www.hubski.com"
+    },
+    {
+      "slug": "issuu",
+      "displayName": "Issuu",
+      "category": "social",
+      "officialUrl": "https://www.issuu.com"
+    },
+    {
+      "slug": "ixbt-forum",
+      "displayName": "iXBT Forum",
+      "category": "tech",
+      "officialUrl": "https://forum.ixbt.com"
+    },
+    {
+      "slug": "jsfiddle",
+      "displayName": "JSFiddle",
+      "category": "coding",
+      "officialUrl": "https://www.jsfiddle.net"
+    },
+    {
+      "slug": "kashipara",
+      "displayName": "kashipara",
+      "category": "tech",
+      "officialUrl": "https://www.kashipara.com"
+    },
+    {
+      "slug": "kipin",
+      "displayName": "kipin",
+      "category": "business",
+      "officialUrl": "https://www.kipin.app"
+    },
+    {
+      "slug": "kwork",
+      "displayName": "Kwork",
+      "category": "social",
+      "officialUrl": "https://www.kwork.ru"
+    },
+    {
+      "slug": "learn-cw-online",
+      "displayName": "Learn CW Online",
+      "category": "hobby",
+      "officialUrl": "https://www.lcwo.net"
+    },
+    {
+      "slug": "leetcode",
+      "displayName": "LeetCode",
+      "category": "coding",
+      "officialUrl": "https://www.leetcode.com"
+    },
+    {
+      "slug": "levelblue",
+      "displayName": "LevelBlue",
+      "category": "social",
+      "officialUrl": "https://otx.alienvault.com"
+    },
+    {
+      "slug": "minds",
+      "displayName": "Minds",
+      "category": "social",
+      "officialUrl": "https://www.minds.com"
+    },
+    {
+      "slug": "mybuildercom",
+      "displayName": "MyBuilder.com",
+      "category": "social",
+      "officialUrl": "https://www.mybuilder.com"
+    },
+    {
+      "slug": "myportfolio",
+      "displayName": "myportfolio",
+      "category": "misc",
+      "officialUrl": "https://www.myportfolio.com"
+    },
+    {
+      "slug": "myspreadshop",
+      "displayName": "Myspreadshop",
+      "category": "business",
+      "officialUrl": "https://www.myspreadshop.com"
+    },
+    {
+      "slug": "orbys",
+      "displayName": "Orbys",
+      "category": "social",
+      "officialUrl": "https://www.orbys.net"
+    },
+    {
+      "slug": "pikabu",
+      "displayName": "Pikabu",
+      "category": "social",
+      "officialUrl": "https://www.pikabu.ru"
+    },
+    {
+      "slug": "policja2009",
+      "displayName": "policja2009",
+      "category": "misc",
+      "officialUrl": "https://policja2009.fora.pl"
+    },
+    {
+      "slug": "promodj",
+      "displayName": "PromoDJ",
+      "category": "music",
+      "officialUrl": "https://www.promodj.com"
+    },
+    {
+      "slug": "publiccom",
+      "displayName": "Public.com",
+      "category": "finance",
+      "officialUrl": "https://www.public.com"
+    },
+    {
+      "slug": "quitterpl",
+      "displayName": "quitter.pl",
+      "category": "social",
+      "officialUrl": "https://www.quitter.pl"
+    },
+    {
+      "slug": "roblox",
+      "displayName": "Roblox",
+      "category": "gaming",
+      "officialUrl": "https://www.roblox.com"
+    },
+    {
+      "slug": "spiceworks",
+      "displayName": "SpiceWorks",
+      "category": "tech",
+      "officialUrl": "https://community.spiceworks.com"
+    },
+    {
+      "slug": "steemit",
+      "displayName": "Steemit",
+      "category": "social",
+      "officialUrl": "https://www.steemit.com"
+    },
+    {
+      "slug": "tindie",
+      "displayName": "Tindie",
+      "category": "shopping",
+      "officialUrl": "https://www.tindie.com"
+    },
+    {
+      "slug": "twitch",
+      "displayName": "Twitch",
+      "category": "gaming",
+      "officialUrl": "https://www.twitch.tv"
+    },
+    {
+      "slug": "ultras-diary",
+      "displayName": "Ultras Diary",
+      "category": "hobby",
+      "officialUrl": "https://www.ultrasdiary.pl"
+    },
+    {
+      "slug": "virustotal",
+      "displayName": "VirusTotal",
+      "category": "misc",
+      "officialUrl": "https://www.virustotal.com"
+    },
+    {
+      "slug": "wikimapia",
+      "displayName": "Wikimapia",
+      "category": "social",
+      "officialUrl": "https://www.wikimapia.org"
+    }
+  ]
+}

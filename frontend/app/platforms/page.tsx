@@ -1,5 +1,5 @@
 import Link from "@/components/site-link";
-import { getAllPlatforms } from "@/lib/platforms";
+import { getAllPlatforms, getRestoredPlatforms } from "@/lib/platforms";
 import { PLATFORM_ARTICLES } from "@/lib/platform-articles";
 import { constructMetadata } from "@/lib/seo";
 import { PlatformsDirectoryClient } from "./client";
@@ -8,7 +8,6 @@ export const metadata = constructMetadata({
   title: "Public Profile Coverage",
   description: "Browse the reviewed platforms available for your personal username self-audit.",
   canonical: "/platforms",
-  noIndex: true,
 });
 
 export default function PlatformsPage() {
@@ -27,6 +26,17 @@ export default function PlatformsPage() {
         ))}
       </nav>
       <PlatformsDirectoryClient platforms={platforms} categories={categories} />
+      <section aria-labelledby="manual-review" className="space-y-3">
+        <h2 id="manual-review" className="text-2xl font-bold tracking-tight">Platforms you can review by hand</h2>
+        <p className="max-w-2xl leading-7 text-slate-600">
+          These services are not part of the automated check. Each page explains how to confirm and tidy your own profile on the official site.
+        </p>
+        <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
+          {getRestoredPlatforms().map(({ slug, displayName }) => (
+            <li key={slug}><Link href={`/platforms/${slug}`}>{displayName}</Link></li>
+          ))}
+        </ul>
+      </section>
     </main>
   );
 }

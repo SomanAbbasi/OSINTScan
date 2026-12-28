@@ -5,7 +5,7 @@ import { constructMetadata } from "@/lib/seo";
 import { usernameSearchDescription, usernameSearchSchema } from "@/lib/structured-data";
 
 export const metadata = constructMetadata({
-  title: "Username Search Across Public Profiles",
+  title: "Username Search — Free Public Account Finder Across 550+ Sites",
   description: usernameSearchDescription,
   canonical: "/username-search",
 });

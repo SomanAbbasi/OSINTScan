@@ -6,6 +6,9 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-7 text-sm text-slate-600">
         <p>OSINTScan &middot; Personal digital footprint and account security</p>
         <nav aria-label="Site information" className="flex flex-wrap gap-x-5 gap-y-2">
+          <Link href="/digital-footprint-check">Footprint check</Link>
+          <Link href="/comparisons">Comparisons</Link>
+          <Link href="/faq">FAQ</Link>
           <Link href="/about">About</Link>
           <Link href="/privacy">Privacy</Link>
           <Link href="/terms">Terms</Link>

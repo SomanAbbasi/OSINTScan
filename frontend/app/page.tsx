@@ -8,7 +8,8 @@ import { FaqList } from "@/components/faq-list";
 import { websiteSchema } from "@/lib/structured-data";
 
 export const metadata = constructMetadata({
-  title: "Digital Footprint Checker and Username Search | OSINTScan",
+  title: "OSINTScan – Free Username Search & Digital Footprint Checker",
+  absoluteTitle: true,
   description: brandDescription,
   canonical: "/",
 });

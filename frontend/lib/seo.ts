@@ -3,18 +3,21 @@ import { SITE_URL, brandDescription } from "./site";
 
 export function constructMetadata({
   title,
+  absoluteTitle = false,
   description = brandDescription,
   canonical,
   noIndex = false,
 }: {
+  /** Page title; the layout appends " | OSINTScan". Use `absoluteTitle` to set the full title yourself. */
   title: string;
+  absoluteTitle?: boolean;
   description?: string;
   canonical: string;
   noIndex?: boolean;
 }): Metadata {
   const url = new URL(canonical, SITE_URL);
   return {
-    title,
+    title: absoluteTitle ? { absolute: title } : title,
     description,
     alternates: { canonical: url },
     robots: { index: !noIndex, follow: true },

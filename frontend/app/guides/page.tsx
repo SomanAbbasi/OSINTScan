@@ -1,5 +1,5 @@
 import Link from "@/components/site-link";
-import { GUIDE_DATE, GUIDES } from "@/lib/guides";
+import { GUIDES, formatGuideDate } from "@/lib/guides";
 import { constructMetadata } from "@/lib/seo";
 
 export const metadata = constructMetadata({
@@ -18,10 +18,13 @@ export default function GuidesPage() {
           <article key={guide.slug} className="rounded-xl border border-slate-200 bg-white p-5">
             <h2 className="text-xl font-semibold"><Link href={`/guides/${guide.slug}`}>{guide.title}</Link></h2>
             <p className="mt-2 text-slate-600">{guide.description}</p>
-            <time className="mt-3 block text-sm text-slate-500" dateTime={GUIDE_DATE}>December 18, 2026</time>
+            <time className="mt-3 block text-sm text-slate-500" dateTime={guide.date}>{formatGuideDate(guide.date)}</time>
           </article>
         ))}
       </div>
+      <p className="mt-10 text-slate-600">
+        Comparing tools? See the <Link href="/comparisons">username tool comparisons</Link>. Questions about the scanner are answered in the <Link href="/faq">FAQ</Link>.
+      </p>
     </main>
   );
 }

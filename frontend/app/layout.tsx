@@ -12,7 +12,7 @@ const analyticsId = /^G-[A-Z0-9]+$/.test(process.env.NEXT_PUBLIC_GA_MEASUREMENT_
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Personal Digital Footprint Check | OSINTScan", template: "%s | OSINTScan" },
+  title: { default: "OSINTScan – Free Username Search & Digital Footprint Checker", template: "%s | OSINTScan" },
   description: brandDescription,
   authors: [{ name: "Soman Abbasi", url: "/about" }],
   icons: {
