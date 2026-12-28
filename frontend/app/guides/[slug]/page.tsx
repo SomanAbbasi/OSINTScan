@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props) {
     description: guide.description,
     canonical: `/guides/${guide.slug}`,
   });
-  return { ...metadata, openGraph: { ...metadata.openGraph, type: "article" as const, publishedTime: guide.date } };
+  return { ...metadata, openGraph: { ...metadata.openGraph, type: "article" as const, publishedTime: guide.published, modifiedTime: guide.date } };
 }
 
 export default async function GuidePage({ params }: Props) {
@@ -41,6 +41,9 @@ export default async function GuidePage({ params }: Props) {
           { name: guide.title, path },
         ]}
       >
+        {guide.slug === "gaming-account-privacy" && (
+          <p>Step-by-step platform pages: <Link href="/platforms/roblox">Roblox</Link>, <Link href="/platforms/steam">Steam</Link>, <Link href="/platforms/twitch">Twitch</Link>.</p>
+        )}
         {guide.slug === "secure-social-profiles" && (
           <p>Review the settings for <Link href="/platforms/snapchat">Snapchat</Link>, <Link href="/platforms/instagram">Instagram</Link>, or <Link href="/platforms/tiktok">TikTok</Link> one account at a time.</p>
         )}

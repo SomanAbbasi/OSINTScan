@@ -1,8 +1,9 @@
 import type { ReactNode } from "react";
 import Link from "@/components/site-link";
+import { AuthorBio, Byline, authorSchema } from "@/components/author";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
-import { GUIDE_AUTHOR, formatGuideDate, type Guide } from "@/lib/guides";
+import { GUIDE_AUTHOR, type Guide } from "@/lib/guides";
 import type { Crumb } from "@/lib/structured-data";
 import { SITE_URL } from "@/lib/site";
 
@@ -24,8 +25,9 @@ export function GuideArticle({
     "@type": "Article",
     headline: guide.title,
     description: guide.description,
-    datePublished: guide.date,
-    author: { "@type": "Organization", name: GUIDE_AUTHOR, url: `${SITE_URL}/about` },
+    datePublished: guide.published,
+    dateModified: guide.date,
+    author: authorSchema,
     publisher: { "@type": "Organization", name: GUIDE_AUTHOR, url: `${SITE_URL}/` },
     mainEntityOfPage: `${SITE_URL}${path}`,
   };
@@ -36,17 +38,25 @@ export function GuideArticle({
       <Breadcrumbs items={breadcrumbs} />
       <article className="mt-5">
         <h1 className="text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">{guide.title}</h1>
-        <p className="mt-4 text-sm text-slate-600">
-          By <Link href="/about">{GUIDE_AUTHOR}</Link> &middot; <time dateTime={guide.date}>{formatGuideDate(guide.date)}</time>
-        </p>
+        <Byline published={guide.published} updated={guide.date} />
         {notice && (
           <aside className="mt-6 rounded-xl border border-indigo-200 bg-indigo-50 p-4 text-sm leading-6 text-slate-700">{notice}</aside>
         )}
+        {guide.sections.length >= 3 && (
+          <nav aria-labelledby="toc-heading" className="mt-8 rounded-xl border border-slate-200 bg-white p-5 text-sm">
+            <p id="toc-heading" className="font-semibold text-slate-900">On this page</p>
+            <ol className="mt-2 list-decimal space-y-1 pl-5 text-slate-700">
+              {guide.sections.map(({ title, id }) => (
+                <li key={id}><a href={`#${id}`} className="hover:underline">{title}</a></li>
+              ))}
+            </ol>
+          </nav>
+        )}
         <div className="reading-copy mt-8">
           <p>{guide.intro}</p>
-          {guide.sections.map(({ title, paragraphs }) => (
-            <section key={title}>
-              <h2>{title}</h2>
+          {guide.sections.map(({ title, id, paragraphs }) => (
+            <section key={id} aria-labelledby={id}>
+              <h2 id={id} className="scroll-mt-6">{title}</h2>
               {paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
             </section>
           ))}
@@ -57,6 +67,7 @@ export function GuideArticle({
             <Link href="/guides">Browse more privacy guides</Link>
           </p>
         </div>
+        <AuthorBio />
       </article>
     </main>
   );

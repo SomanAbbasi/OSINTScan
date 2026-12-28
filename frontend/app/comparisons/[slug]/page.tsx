@@ -3,7 +3,8 @@ import Link from "@/components/site-link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { JsonLd } from "@/components/json-ld";
 import { COMPARISONS, getComparisonBySlug } from "@/lib/comparisons";
-import { GUIDE_AUTHOR, formatGuideDate } from "@/lib/guides";
+import { AuthorBio, Byline, authorSchema } from "@/components/author";
+import { GUIDE_AUTHOR } from "@/lib/guides";
 import { constructMetadata } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 
@@ -35,7 +36,7 @@ export default async function ComparisonPage({ params }: Props) {
     headline: comparison.title,
     description: comparison.description,
     datePublished: comparison.date,
-    author: { "@type": "Organization", name: GUIDE_AUTHOR, url: `${SITE_URL}/about` },
+    author: authorSchema,
     publisher: { "@type": "Organization", name: GUIDE_AUTHOR, url: `${SITE_URL}/` },
     mainEntityOfPage: `${SITE_URL}${path}`,
   };
@@ -50,9 +51,7 @@ export default async function ComparisonPage({ params }: Props) {
       ]} />
       <article className="mt-5">
         <h1 className="text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">{comparison.title}</h1>
-        <p className="mt-4 text-sm text-slate-600">
-          By <Link href="/about">{GUIDE_AUTHOR}</Link> &middot; <time dateTime={comparison.date}>{formatGuideDate(comparison.date)}</time>
-        </p>
+        <Byline published={comparison.published} updated={comparison.date} />
         <div className="reading-copy mt-8">
           <p>{comparison.intro}</p>
         </div>
@@ -89,6 +88,7 @@ export default async function ComparisonPage({ params }: Props) {
             <Link href="/username-search">Check your own username</Link> &middot; <Link href="/comparisons">More comparisons</Link> &middot; <Link href="/how-it-works">How OSINTScan checks profiles</Link>
           </p>
         </div>
+        <AuthorBio />
       </article>
     </main>
   );

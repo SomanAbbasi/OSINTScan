@@ -1,6 +1,7 @@
 import { AdSenseScript } from "@/components/adsense-script";
 import Link from "@/components/site-link";
 import { notFound } from "next/navigation";
+import { AuthorBio } from "@/components/author";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqList } from "@/components/faq-list";
 import { ScanWorkspace } from "@/components/scan-workspace";
@@ -91,6 +92,7 @@ export default async function PlatformPage({ params }: Props) {
             </ol>
             <FaqList faqs={article.faqs} />
             <p><a href={article.help.href}>{article.help.text}</a></p>
+            <AuthorBio />
           </>
         ) : restored ? (
           <>

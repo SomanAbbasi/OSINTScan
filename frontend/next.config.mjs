@@ -21,6 +21,7 @@ const nextConfig = {
       redirect("/guides/sherlock-vs-maigret-vs-osintscan", "/comparisons/sherlock-vs-maigret"),
       redirect("/guides/whatsmyname-vs-osintscan", "/comparisons/whatsmyname-vs-sherlock"),
       redirect("/open-source", "/about"),
+      redirect("/privacy-policy", "/privacy"),
       redirect("/guides/how-to-verify-a-public-profile", "/guides/why-username-search-results-can-be-wrong"),
       redirect("/platforms/github", "/platforms/github-user"),
       redirect("/platforms/github-username-search", "/platforms/github-user"),

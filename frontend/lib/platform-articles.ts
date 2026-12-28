@@ -1,3 +1,4 @@
+import { MORE_PLATFORM_ARTICLES } from "./more-platform-articles";
 import { SOCIAL_PLATFORM_ARTICLES } from "./social-platform-articles";
 
 export type PlatformArticle = {
@@ -11,6 +12,7 @@ export type PlatformArticle = {
 
 export const PLATFORM_ARTICLES: Record<string, PlatformArticle> = {
   ...SOCIAL_PLATFORM_ARTICLES,
+  ...MORE_PLATFORM_ARTICLES,
   "github-user": {
     name: "GitHub",
     description: "Check your own GitHub username and review public repositories, profile links, and commit email visibility.",

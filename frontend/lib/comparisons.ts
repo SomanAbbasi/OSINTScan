@@ -3,6 +3,8 @@ export type Comparison = {
   title: string;
   description: string;
   date: string;
+  /** First publication of the URL. */
+  published: string;
   intro: string;
   columns: [string, string, string];
   rows: { dimension: string; values: [string, string, string] }[];
@@ -18,6 +20,7 @@ export const COMPARISONS: Comparison[] = [
     title: "Sherlock vs. Maigret: How the Two Username Search Tools Compare",
     description: "Sherlock and Maigret compared: how each checks usernames, setup, depth of results, speed, and when a browser tool such as OSINTScan is a better fit.",
     date: COMPARISON_DATE,
+    published: "2026-09-20",
     intro: "Sherlock and Maigret are two of the best-known open-source username search tools. Both run from the command line and check whether a handle has a public profile across many websites. They share a history, since Maigret began as a fork of Sherlock, but they have grown in different directions. This comparison is based on each project's public documentation and on how their detection approaches work; check each project for current features before relying on a detail.",
     columns: ["Sherlock", "Maigret", "OSINTScan"],
     rows: [
@@ -62,6 +65,7 @@ export const COMPARISONS: Comparison[] = [
     title: "WhatsMyName vs. Sherlock: Detection Rules and False Positives Compared",
     description: "How WhatsMyName's two-sided detection rules differ from Sherlock's, why that affects false positives, and what it means for your username search results.",
     date: COMPARISON_DATE,
+    published: "2026-09-20",
     intro: "WhatsMyName and Sherlock both maintain lists of websites and rules for detecting whether a username has a public profile. The way those rules are written affects how often each produces false positives. This comparison explains the difference in plain terms and what it means when you read results.",
     columns: ["WhatsMyName", "Sherlock", "OSINTScan"],
     rows: [
@@ -101,6 +105,7 @@ export const COMPARISONS: Comparison[] = [
     title: "Username OSINT Tools Compared: Web Scanners vs. CLI Utilities",
     description: "Browser username scanners, command-line OSINT tools, and handle availability checkers compared by purpose, setup, privacy, and accuracy.",
     date: COMPARISON_DATE,
+    published: "2026-09-22",
     intro: "Username tools fall into three broad groups: browser scanners, command-line utilities, and availability checkers. They overlap, but each is designed for a different job. Picking the right group matters more than picking a particular tool within it.",
     columns: ["Browser scanners", "Command-line tools", "Availability checkers"],
     rows: [
