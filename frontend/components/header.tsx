@@ -12,6 +12,7 @@ export function Header() {
           <Link href="/username-search">Check my username</Link>
           <Link href="/guides">Guides</Link>
           <Link href="/platforms">Platforms</Link>
+          <Link href="/comparisons">Comparisons</Link>
           <Link href="/how-it-works">Methodology</Link>
         </nav>
       </div>

@@ -1,4 +1,6 @@
 import { accountGuides } from "./guide-content/accounts";
+import { cleanupGuides } from "./guide-content/cleanup";
+import { everydayGuides } from "./guide-content/everyday";
 import { footprintGuides } from "./guide-content/footprint";
 import { lookupGuides } from "./guide-content/lookups";
 import { protectionGuides } from "./guide-content/protection";
@@ -13,6 +15,8 @@ export type GuideDraft = {
   /** ISO date the guide URL was first published, when earlier than `date`. */
   published?: string;
   tool?: { href: string; label: string };
+  /** Optional FAQs rendered after the article with FAQPage structured data. */
+  faqs?: { question: string; answer: string }[];
   body: string;
 };
 
@@ -21,9 +25,10 @@ export const GUIDE_DATE = "2026-12-18";
 
 /** Visible byline and bio for editorial pages. Change here to update every article. */
 export const AUTHOR = {
-  name: "Soman Abbasi",
-  role: "Maintainer of OSINTScan",
-  bio: "Soman Abbasi builds and maintains OSINTScan, a free tool for reviewing your own public usernames. Guides are checked against each platform's official help pages at the time of writing and updated when settings or processes change.",
+  name: "OSINTScan Editorial Team",
+  role: "Privacy and account-security guides",
+  founder: "Soman Abbasi",
+  bio: "The OSINTScan Editorial Team writes and maintains these guides. OSINTScan was founded and is maintained by Soman Abbasi, who builds the scanner and reviews every guide before publication. Each guide is checked against the platform's official help pages at the time of writing and updated when settings or processes change.",
 } as const;
 
 /** First publication dates for guide URLs that existed before their current revision. */
@@ -69,7 +74,7 @@ export function parseGuide(draft: GuideDraft) {
 
 export type Guide = ReturnType<typeof parseGuide>;
 
-export const GUIDES = [...accountGuides, ...footprintGuides, ...usernameGuides, ...lookupGuides, ...protectionGuides].map(parseGuide);
+export const GUIDES = [...accountGuides, ...footprintGuides, ...usernameGuides, ...lookupGuides, ...protectionGuides, ...cleanupGuides, ...everydayGuides].map(parseGuide);
 
 export function getGuideBySlug(slug: string) {
   return GUIDES.find((guide) => guide.slug === slug);

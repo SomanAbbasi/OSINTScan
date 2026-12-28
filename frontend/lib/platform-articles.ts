@@ -1,3 +1,5 @@
+import { COMMUNITY_PLATFORM_ARTICLES } from "./community-platform-articles";
+import { CREATOR_PLATFORM_ARTICLES } from "./creator-platform-articles";
 import { MORE_PLATFORM_ARTICLES } from "./more-platform-articles";
 import { SOCIAL_PLATFORM_ARTICLES } from "./social-platform-articles";
 
@@ -13,6 +15,8 @@ export type PlatformArticle = {
 export const PLATFORM_ARTICLES: Record<string, PlatformArticle> = {
   ...SOCIAL_PLATFORM_ARTICLES,
   ...MORE_PLATFORM_ARTICLES,
+  ...COMMUNITY_PLATFORM_ARTICLES,
+  ...CREATOR_PLATFORM_ARTICLES,
   "github-user": {
     name: "GitHub",
     description: "Check your own GitHub username and review public repositories, profile links, and commit email visibility.",
@@ -27,6 +31,7 @@ export const PLATFORM_ARTICLES: Record<string, PlatformArticle> = {
       { title: "Test change impact on Git and published documentation", text: "If your username will change, choose one repository you administer and record its current remote URL before editing the profile. Check that project documentation and the badges you publish still lead to the intended repository afterward. If a dependency reference, package index, or external tutorial uses the old address, update it in the place that owns the reference. Review GitHub?s current rename guidance before you rely on a redirect." },
     ],
     faqs: [
+      { question: "Can I make my GitHub profile private?", answer: "GitHub offers a private profile setting that hides details such as your activity and achievements from other users. It does not change repository visibility, so public repositories stay public until you change them individually." },
       { question: "Why can an old GitHub username lead to a different page?", answer: "A username can be changed or reused over time. A stored profile link may redirect or eventually identify a different account. Confirm the current URL from settings before treating an old link as evidence, and update links you maintain." },
       { question: "Will removing my profile email remove it from old commits?", answer: "Your current profile field and existing commit metadata are separate. Verify the current profile while signed out and review any affected repository through its official controls. Consult GitHub's guidance before changing history that other contributors use." },
     ],
@@ -46,6 +51,7 @@ export const PLATFORM_ARTICLES: Record<string, PlatformArticle> = {
       { title: "Review Story Highlights and account suggestions individually", text: "Open a Highlight you saved long ago and look at its cover, title, and stories in order. Removing an outdated link from the bio does not revise a caption that still identifies another profile. Review discovery settings and any contact uploads you no longer want to use through Instagram?s own controls. Reopen one Highlight and the profile header after your changes so you can confirm which surface now shows the updated details." },
     ],
     faqs: [
+      { question: "How do I find my own Instagram profile link?", answer: "Open your profile in the app and use the share or copy profile link option. The address is instagram.com followed by your current username, so it changes if you rename the account." },
       { question: "Does a missing check mean my Instagram account is gone?", answer: "An external request may encounter a sign-in prompt or an unavailable profile, and the username may have changed. Check the current handle and account status in the official app or use Instagram's recovery assistance." },
       { question: "Does changing the account audience hide everything that mentions me?", answer: "The setting controls the account and content you publish under Instagram's rules. Posts from other accounts, links shared elsewhere, and public profile basics can remain visible. Compare the signed-out view and address each remaining item where it is controlled." },
     ],
@@ -65,6 +71,7 @@ export const PLATFORM_ARTICLES: Record<string, PlatformArticle> = {
       { title: "Recheck the public result after a profile edit", text: "For example, a profile description may no longer mention a public project after you update it, while a pinned post still links to that project. Confirm which of those links should remain. If a community has quoted older text you wrote, use its moderation process if you need help and avoid providing unrelated account details. Keep your own case note short and record whether you checked the profile or the specific thread." },
     ],
     faqs: [
+      { question: "Can I change my Reddit username?", answer: "No. Reddit usernames are permanent. You can set a display name in your profile settings, or create a new account and delete the old one if the username itself identifies you." },
       { question: "Does removing an account also remove all of its posts and comments?", answer: "Account deletion and deleting individual posts or comments are separate actions on Reddit. Check Reddit's current deletion instructions before proceeding. Review any specific public thread you care about after making changes." },
       {
         question: "Why might a Reddit profile return no clear result?",
@@ -87,6 +94,7 @@ export const PLATFORM_ARTICLES: Record<string, PlatformArticle> = {
       { title: "Inspect trade and inventory visibility with a specific example", text: "Visit your own profile?s public inventory link and compare the signed-out result with the audience selected in Steam?s privacy page. Review a trading or community link you still have on another site and remove it if you no longer want people to use it. Confirm that the setting did not interfere with sharing you still rely on with friends. Use Steam?s own help pages for questions about account and trade access." },
     ],
     faqs: [
+      { question: "Why does my Steam profile show old names?", answer: "Steam can keep a list of recent profile names. When editing your profile you can clear previous aliases, and you can set your profile to friends only or private to limit who sees it." },
       { question: "Can several Steam profiles have the same displayed name?", answer: "Displayed names can be similar or shared. Use the exact URL listed on your own verified profile. If there is no custom alias, open your own official profile link directly before concluding a scan output is relevant." },
       { question: "What should I check before closing a Steam account?", answer: "Review the official deletion guidance, purchases, wallet balance, subscriptions, and data you may need. Try more limited profile privacy controls first if your goal is simply to change what visitors can see. Use Steam Support if you cannot access a confirmed account." },
     ],

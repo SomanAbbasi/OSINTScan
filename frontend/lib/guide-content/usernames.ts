@@ -36,7 +36,18 @@ For each confirmed account, decide whether to keep, tidy, or close it. Keep acco
 Write down the date of each change. Search results and cached pages can lag behind, so a profile you deleted today may still show up in a search engine for a while.
 
 ## Repeat the check occasionally
-Accounts appear in surprising places: a sign-in you created to comment once, a shopping site, a fitness app. Running your main handles every few months keeps the list current. If you change your primary username, check both the old and new handle so you know which links still point at you and which now belong to someone else.`,
+Accounts appear in surprising places: a sign-in you created to comment once, a shopping site, a fitness app. Running your main handles every few months keeps the list current. If you change your primary username, check both the old and new handle so you know which links still point at you and which now belong to someone else.
+
+## A worked example
+Jordan used the handle skyline_jo from about 2012 to 2018, then switched to jordanbuilds for work. Jordan's password manager lists eleven sites under the old handle. A search of skyline_jo returns twenty-three possible matches. Jordan opens each one on the official site. Nine show posts, photos, or links Jordan recognises; these go on the confirmed list. Six belong to other people, including a photographer in another country; these go on the not mine list and are left alone. Eight are inconclusive because the sites require sign-in; Jordan checks the ones that matter by signing in directly and finds two more accounts.
+
+For the eleven confirmed accounts, Jordan deletes six that are no longer used, tidies three that hold useful history, and secures two that Jordan still uses with new passwords and two-step verification. A second search a month later shows the deleted profiles are gone and the tidied ones no longer show a home town.
+
+## Checklist
+List handles from your password manager and email. Search one handle at a time. Open each result on the official site. Sort results into confirmed, not mine, and unresolved. Keep, tidy, or close each confirmed account. Record what you changed. Repeat for each handle and recheck in a few months.
+
+## When a platform will not let you in
+Sometimes you find an old account but cannot sign in because the email address is gone or the phone number has changed. Start with the platform's account recovery form and give as much detail as you can: the username, the approximate creation date, old email addresses, and devices you used. Some platforms ask for a photo or a code posted to the profile. If recovery fails and the account shows personal information, use the platform's privacy or impersonation report form and explain that it is your old account. Keep records of each request and the date, so you can follow up if nothing happens.`,
   },
   {
     slug: "username-osint",
@@ -68,7 +79,21 @@ If you are researching on behalf of an organisation, record where each finding c
 ## Reduce what a handle search reveals about you
 The same technique anyone else can use on your handle is a good way to see your own exposure. Run your main usernames and note which profiles show personal details such as a location, an employer, or a phone number. Remove what you no longer want to share. Consider using different handles for accounts that you want to keep separate, such as a professional profile and a gaming account.
 
-Finally, close accounts you no longer use. A dormant profile with an old bio and a reused handle is one of the easiest ways for someone to connect parts of your life you would rather keep apart.`,
+Finally, close accounts you no longer use. A dormant profile with an old bio and a reused handle is one of the easiest ways for someone to connect parts of your life you would rather keep apart.
+
+## A self-audit workflow
+Turn the technique into a simple routine. First, list your handles: current ones, old ones, and variations with numbers or underscores. Second, search each handle and save the results. Third, verify each possible match on the official site and record whether it is yours. Fourth, review what each confirmed profile shows to visitors, noting personal details such as location, employer, school, and links to other accounts. Fifth, act: remove details, tighten privacy, or close the account. Sixth, repeat the search to confirm the changes took effect.
+
+Keep your notes private and short. The point is to improve your accounts, not to build a detailed file about yourself that could leak.
+
+## Username hygiene going forward
+The best way to reduce what a handle search reveals is to choose handles deliberately. Use one recognisable handle for public or professional work, and different handles for hobbies, gaming, and sensitive communities. Avoid including your full name, birth year, or town in handles you want to keep private. Use separate email addresses or aliases for each group of accounts, and avoid linking them in bios. When you retire a handle, rename or close the accounts that use it so it no longer points to you.
+
+## For organisations
+If you manage a brand, run your brand name and common misspellings through a username search to find accounts that may confuse customers. Register the handles you need on the platforms you use, and report impersonating accounts through each platform's official process. Keep the scope to your own brand; researching employees' personal accounts without consent is not appropriate.
+
+## Interpreting results carefully
+A result list is a set of leads, not a set of facts. A profile with a matching handle may belong to someone else, may be a placeholder, or may be a reserved name the platform created. Look for evidence you recognise, such as your own photos, posts, linked accounts, or a creation date that fits your history. When you cannot tell, mark the result as unresolved rather than guessing. For profiles that are clearly yours, note what they show today so you can confirm later that your changes stuck.`,
   },
   {
     slug: "username-search-vs-username-availability",
@@ -98,7 +123,33 @@ Use a username search when you want to know where your own handle is already in 
 Use an availability checker when you are about to create accounts under a new name and want them to match. Then confirm on each platform by starting its sign-up process, because only the platform's own form gives a definitive answer.
 
 ## A note on privacy
-Neither kind of tool needs your password, and neither should ask for one. Be cautious with any service that wants you to sign in to a platform through it in order to check a name. Run checks only on handles you own or are authorised to research, and verify anything important on the official website.`,
+Neither kind of tool needs your password, and neither should ask for one. Be cautious with any service that wants you to sign in to a platform through it in order to check a name. Run checks only on handles you own or are authorised to research, and verify anything important on the official website.
+
+## Worked examples
+Example one: you want to find your old accounts. You search your old handle with a username search and get a list of public profiles. You verify which are yours and close the ones you no longer use. An availability checker would not help here, because it would only tell you the handle is taken.
+
+Example two: you are launching a podcast called Night Garden and want the same handle everywhere. You run nightgarden through an availability checker and find it free on most platforms but taken on two. You choose nightgardenpod for consistency, then confirm on each platform's sign-up page before announcing it.
+
+Example three: a username search shows no profile for your handle on a platform, but the platform's sign-up form says it is taken. The account may be private, suspended, or reserved, or it may be an old account of yours. Try that platform's password reset with your email address to find out.
+
+## Reserving a consistent handle safely
+If you are choosing a new handle for a project, register it on the platforms you plan to use within a short period, before someone else does. Use a dedicated email address or alias for the project. Turn on two-step verification for each new account immediately, since new accounts with weak protection are easy targets. Keep a list of where you registered, so you can find and close the accounts later if the project ends.
+
+Avoid registering handles on dozens of platforms you will never use. Each one is another account to secure and another place your details are stored.
+
+## Privacy considerations for each tool
+A username search sends requests to public profile addresses, so the platforms see that someone looked up the handle, although not who. Availability checkers may interact with registration systems. Prefer tools that explain what they send and do not store your searches. Never enter a password into either kind of tool.
+
+## A quick decision guide
+Ask yourself one question: do I want to know where this handle is already used, or whether I can claim it? Use a username search for the first and an availability checker for the second. Confirm important results on the platform itself.
+
+## Frequently confused situations
+Some cases confuse both kinds of tool. Platforms that do not distinguish upper and lower case treat NightGarden and nightgarden as the same handle, while others do not. Some platforms recycle handles from deleted accounts after a waiting period, so a handle that was taken last year may be free today. Others never release them. Some platforms reserve common words, brand names, and offensive terms, so a handle can be unavailable without any visible profile. And private accounts may exist without public pages, so a username search reports nothing while the sign-up form says the name is in use.
+
+When results disagree, the platform's own sign-up form and your own sign-in attempt are the final word.
+
+## Choosing a good handle for a new project
+If you are picking a handle from scratch, keep it short, easy to spell, and free of numbers that look like years or birthdays. Say it out loud to check it is not easily misheard. Search for it on a username search tool first, to see whether it is tied to someone else's reputation, then use an availability checker to see where you can claim it.`,
   },
   {
     slug: "whatsmyname-alternative-web-tool",
@@ -125,7 +176,27 @@ Blackbird is another open-source command-line tool. It draws on WhatsMyName data
 ## How to choose
 Pick a browser tool when you want a quick, private check of your own handles without installing anything. Pick a command-line tool when you need to automate searches, control the network path, or work with the results in scripts. Whatever you choose, check the project's own documentation for current features and site coverage, since all of these tools change over time.
 
-Remember that every tool in this list reports public signals. None of them proves that an account belongs to a particular person. Verify matches on the official website, and use any of them only on handles you own or are authorised to research.`,
+Remember that every tool in this list reports public signals. None of them proves that an account belongs to a particular person. Verify matches on the official website, and use any of them only on handles you own or are authorised to research.
+
+## Questions to ask before using any tool
+Before you rely on a username tool, ask a few questions. Where does it run? A browser tool is convenient; a local tool keeps the search on your machine. What does it do with your search? Look for a clear privacy policy that says whether searches are stored. How does it decide a profile exists? Tools that check for both a found signal and a missing signal produce fewer false positives. How current are its rules? Projects that are updated regularly handle platform changes better. Does it ask for anything sensitive? A username tool should never need your password or a sign-in to another platform.
+
+## Running a self-audit with any of these tools
+The process is the same whichever tool you choose. Start with your current handle, then old handles and variations. Save the results and open each possible match on the official site. Record which accounts are yours, which belong to other people, and which are unclear. For your own accounts, review what they show and decide whether to keep, tidy, or close them. Run the search again after a few weeks to confirm the changes.
+
+If you use more than one tool, compare their results. A profile found by one tool but not another is worth checking manually; it may be a false positive in one or a missed profile in the other.
+
+## How the options compare at a glance
+For a quick personal review without installing anything, the WhatsMyName web app and OSINTScan are the simplest starting points; OSINTScan adds confidence labels, filtering, exports, and step-by-step guides for securing what you find, while leaving out checks that rely on sign-up forms or adult services. For automated or large-scale authorised work, Sherlock is lightweight and scriptable, Maigret goes deeper with profile parsing, and Blackbird combines WhatsMyName data with extra search modes. None of them is best at everything, and their coverage changes over time.
+
+## Responsible use
+All of these tools can be misused to track people. Use them for your own handles, for brands you manage, or for research you are authorised to carry out. Treat results as leads and never act against another person on the basis of a matching handle.
+
+## Keeping your results private
+Search results about your own accounts are personal data. If you export them, store the file somewhere private and delete it once you have acted on it. Avoid sharing screenshots of results that show handles you keep separate from your real name. If you are helping a friend or family member, run the search together with their consent, give them the results, and do not keep a copy yourself.
+
+## Rechecking after changes
+Platforms can take days or weeks to remove deleted profiles, and search engines may keep cached copies longer. Run a second search a few weeks after your cleanup. If a deleted account still appears, open the address to check whether it is truly gone, and use the search engine's outdated content tool to request removal of cached pages.`,
   },
   {
     slug: "best-username-search-tools-osint-comparison",
@@ -162,7 +233,24 @@ Another availability-focused web tool that checks many social and web platforms 
 For a personal privacy review, a browser search tool is the quickest start: you can run your old handles in a few minutes and verify the results on each platform. For automated or large-scale authorised work, a command-line tool gives you more control. For naming a new project, use an availability checker and then confirm on each platform's sign-up page.
 
 ## Accuracy is a shared limitation
-Every tool here depends on platforms behaving predictably, and platforms change. Expect some false positives, especially on sites that return a normal page for missing profiles, and some missed accounts on sites that hide profiles behind sign-in. Treat results as leads, confirm them on the official site, and remember that a matching handle never proves that two accounts belong to the same person.`,
+Every tool here depends on platforms behaving predictably, and platforms change. Expect some false positives, especially on sites that return a normal page for missing profiles, and some missed accounts on sites that hide profiles behind sign-in. Treat results as leads, confirm them on the official site, and remember that a matching handle never proves that two accounts belong to the same person.
+
+## How to test a tool yourself
+You can judge a tool's accuracy with a quick test. Pick a handle you know well, such as your own, and note the platforms where you know you have an account. Then pick a random string that is unlikely to exist anywhere, such as a long mix of letters and numbers. Run both through the tool. A good tool finds most of your real accounts and reports very few matches for the random string. Many matches for the random string mean the tool is producing false positives; few matches for your real handle may mean its rules are out of date or many platforms are blocking it.
+
+Repeat the test every few months, since platform changes affect every tool.
+
+## Red flags in username tools
+Be wary of any tool that asks for your password or a sign-in to another platform, charges to reveal results it claims to have already found, promises private information such as email addresses or phone numbers behind a username, or offers to track someone. These are signs of a scam or of a tool built for misuse. Also be cautious with tools that have no privacy policy or that require you to install browser extensions with broad permissions.
+
+## Choosing for your situation
+If you are reviewing your own accounts for the first time, start with a browser tool and spend your effort on verifying and cleaning up results rather than on finding the longest list. If you are a security professional, keep a command-line tool in your kit for authorised work and document your scope. If you are naming a new project, use an availability checker and then register the handle directly on each platform you need.
+
+## The step that matters most
+Whichever tool you pick, the value comes from what you do next: confirming which accounts are yours, removing personal details, tightening privacy settings, and closing accounts you no longer use. A shorter list you act on is worth more than a long one you never review.
+
+## Keeping a tool current
+Platforms change their page layouts, block automated requests, and shut down without notice. A tool whose rules have not been updated for a year will miss accounts and report false matches. Before you rely on a tool, look at when its site list or detection rules were last updated, whether its maintainers respond to reports, and whether it explains which sites it checks. Open-source projects usually show this in their public history. For hosted tools, look for a changelog or a published methodology page.`,
   },
   {
     slug: "osint-methodology",
@@ -197,6 +285,23 @@ Ask what could happen if your findings were shared or misread. Could they expose
 Follow each website's terms of use and avoid techniques that bypass access controls, such as using leaked credentials or exploiting sign-up forms to test whether an account exists. Laws on data collection and privacy differ between countries. If you work professionally, get advice on the rules that apply to you.
 
 ## Close the loop
-For a personal review, finish by acting on what you found: secure the accounts you keep, close the ones you do not, and remove details you no longer want to share. For professional work, report findings with their confidence levels and sources, and recommend proportionate fixes. A good method ends with less unnecessary exposure, not more collected data.`,
+For a personal review, finish by acting on what you found: secure the accounts you keep, close the ones you do not, and remove details you no longer want to share. For professional work, report findings with their confidence levels and sources, and recommend proportionate fixes. A good method ends with less unnecessary exposure, not more collected data.
+
+## A worked example: auditing your own footprint
+Suppose your purpose is to reduce your own public exposure before starting a new job. Your scope is your current and former usernames, your main email address, and your name with your city. Your sources are a username search, two search engines, a breach notification service, and the platforms where you have accounts. You set a limit of two evenings.
+
+On the first evening, you collect: results for each handle, search results for your name and email, and breach listings. You record each item with its address, the date, and what it shows. On the second evening, you verify: for each possible account, you sign in or check signed-in settings to confirm it is yours, and you mark unclear items as unresolved. Then you act: you remove personal details from six profiles, close four accounts, change two reused passwords, and request removal of one directory listing. Finally, you delete your working notes except a short list of what you changed and when.
+
+## A simple note-taking template
+For each finding, record five things: the source and address, the date and time you checked, what you observed, your confidence level (confirmed, likely, unclear), and the action you took or plan to take. Keep notes in a private document, avoid copying more personal data than you need, and delete them when the purpose is complete. For professional work, follow your organisation's retention rules.
+
+## Common mistakes to avoid
+Assuming a shared username means a shared identity. Relying on a single source. Recording conclusions without the evidence behind them. Collecting information about people outside your scope because it was easy to find. Leaving notes and screenshots lying around after the work is done. Each of these is easy to avoid with a written scope and a habit of recording sources.
+
+## When to stop
+A good method includes an end point. For a personal review, stop when you have acted on every confirmed account in your scope. For professional work, stop when you can answer the agreed question with confidence. Continuing past that point adds risk without adding value.
+
+## Ethics and law
+Lawful, ethical research starts with a legitimate purpose and stays proportionate to it. Public information is not free of rules: data protection laws in many countries cover the collection and storage of personal data even when it is publicly visible, and platform terms often restrict automated collection. Never use research to harass, intimidate, or locate someone, and never try to get around privacy settings, log-ins, or paywalls. When you are unsure whether something is appropriate, stop and ask someone responsible for the work, such as a supervisor, client, or legal adviser.`,
   },
 ];

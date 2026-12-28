@@ -1,7 +1,11 @@
 import { AdSenseScript } from "@/components/adsense-script";
 import Link from "@/components/site-link";
 import { notFound } from "next/navigation";
-import { AuthorBio } from "@/components/author";
+import { AuthorBio, authorSchema } from "@/components/author";
+import { JsonLd } from "@/components/json-ld";
+import { GUIDE_LINK_MAP } from "@/lib/guide-links";
+import { AUTHOR, GUIDES, formatGuideDate } from "@/lib/guides";
+import { SITE_URL } from "@/lib/site";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqList } from "@/components/faq-list";
 import { ScanWorkspace } from "@/components/scan-workspace";
@@ -16,6 +20,17 @@ import {
 import { constructMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
+
+/** Date the platform articles were last reviewed against each platform's help pages. */
+const ARTICLES_UPDATED = "2026-12-28";
+
+function relatedGuides(slug: string) {
+  const slugs = Object.entries(GUIDE_LINK_MAP)
+    .filter(([, links]) => links.platforms.includes(slug))
+    .map(([guide]) => guide);
+  if (slugs.length < 2) slugs.push("audit-username-reuse", "delete-old-accounts", "lock-down-public-social-media-profiles");
+  return GUIDES.filter((guide) => slugs.includes(guide.slug)).slice(0, 3);
+}
 
 function getPlatformPage(slug: string) {
   const article = getPlatformArticle(slug);
@@ -58,6 +73,24 @@ export default async function PlatformPage({ params }: Props) {
         { name, path: `/platforms/${slug}` },
       ]} />
       <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">{name} username search</h1>
+      {article && (
+        <>
+          <JsonLd data={{
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: `${name} username search and privacy guide`,
+            description: article.description,
+            dateModified: ARTICLES_UPDATED,
+            author: authorSchema,
+            publisher: { "@type": "Organization", name: "OSINTScan", url: SITE_URL },
+            mainEntityOfPage: `${SITE_URL}/platforms/${slug}`,
+          }} />
+          <p className="text-sm text-slate-600">
+            By <Link href="/about#editorial-standards">{AUTHOR.name}</Link> &middot; Last updated{" "}
+            <time dateTime={ARTICLES_UPDATED}>{formatGuideDate(ARTICLES_UPDATED)}</time>
+          </p>
+        </>
+      )}
       <p className="max-w-3xl text-lg leading-8 text-slate-600">
         {article?.intro || (restored
           ? `Review a username you have used on ${name}. ${name} is checked by hand rather than by the automated scanner, so confirm the profile on the official website and use the scan below to find the same handle on other public platforms.`
@@ -92,6 +125,16 @@ export default async function PlatformPage({ params }: Props) {
             </ol>
             <FaqList faqs={article.faqs} />
             <p><a href={article.help.href}>{article.help.text}</a></p>
+            {relatedGuides(slug).length > 0 && (
+              <>
+                <h2>Related guides</h2>
+                <ul>
+                  {relatedGuides(slug).map((guide) => (
+                    <li key={guide.slug}><Link href={`/guides/${guide.slug}`}>{guide.title}</Link></li>
+                  ))}
+                </ul>
+              </>
+            )}
             <AuthorBio />
           </>
         ) : restored ? (

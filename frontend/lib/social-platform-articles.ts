@@ -32,6 +32,7 @@ export const SOCIAL_PLATFORM_ARTICLES: Record<string, PlatformArticle> = {
       },
     ],
     faqs: [
+      { question: "Can I change my Snapchat username?", answer: "Snapchat allows a username change on a limited schedule, currently about once a year. Your display name can be changed more often. After a change, your old username is not reassigned to you automatically." },
       {
         question: "Can I use my Snapchat Display Name in the username search?",
         answer: "Use the exact username from Snapchat settings or the part after @ in your public profile link. Display Names can be shared by several accounts and may contain formatting absent from the handle. Your signed-in settings provide the right identifier for your own self-audit.",
@@ -77,6 +78,7 @@ export const SOCIAL_PLATFORM_ARTICLES: Record<string, PlatformArticle> = {
       },
     ],
     faqs: [
+      { question: "Can I change my TikTok username?", answer: "Yes, TikTok lets you change your username, with a waiting period between changes. Your profile link changes too, so update links you have shared elsewhere." },
       {
         question: "Does a private TikTok account remove its username from public view?",
         answer: "TikTok says some profile basics, including the username, remain visible on a private account. Content and interaction permissions are separate. Verify your own profile while signed out and use the official settings to see which items have a narrower audience.",
@@ -122,6 +124,7 @@ export const SOCIAL_PLATFORM_ARTICLES: Record<string, PlatformArticle> = {
       },
     ],
     faqs: [
+      { question: "How do I limit who can see my posts on X?", answer: "Turn on the protect your posts option in privacy and safety settings. Only approved followers will see new posts, and existing followers keep access unless you remove them." },
       {
         question: "Does OSINTScan automatically check an X or Twitter username?",
         answer: "X is a manual review on this page. Use your own X account settings and current public profile address together. The OSINTScan username search can check the other supported public sources when you want to audit a handle you have used elsewhere.",
@@ -164,6 +167,7 @@ export const SOCIAL_PLATFORM_ARTICLES: Record<string, PlatformArticle> = {
       },
     ],
     faqs: [
+      { question: "What is a YouTube handle?", answer: "A handle is the unique @ name that forms your channel address at youtube.com followed by @ and the handle. It is separate from the channel name and can be changed within limits set by YouTube." },
       {
         question: "Why can two links lead to the same YouTube channel?",
         answer: "YouTube supports a handle address and a channel ID address, and older personalized links may still resolve to the same channel. Compare the destination while signed out and confirm the channel in Studio before deciding which link to share.",
@@ -206,6 +210,7 @@ export const SOCIAL_PLATFORM_ARTICLES: Record<string, PlatformArticle> = {
       },
     ],
     faqs: [
+      { question: "Can I limit who sees my old Facebook posts?", answer: "Facebook offers a setting to limit past posts, which changes older public or friends-of-friends posts to friends only. You can still change individual posts afterwards." },
       {
         question: "Can I search for my Facebook profile using my full name?",
         answer: "Use the username from the profile link rather than a display name. Display names are not unique. If your profile address uses a numeric ID, use the link obtained from your own account settings and verify it through Facebook directly.",

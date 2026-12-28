@@ -3,10 +3,10 @@ import { AUTHOR, formatGuideDate } from "@/lib/guides";
 import { SITE_URL } from "@/lib/site";
 
 export const authorSchema = {
-  "@type": "Person",
+  "@type": "Organization",
   name: AUTHOR.name,
-  jobTitle: AUTHOR.role,
-  url: `${SITE_URL}/about`,
+  url: `${SITE_URL}/about#editorial-standards`,
+  founder: { "@type": "Person", name: AUTHOR.founder },
 } as const;
 
 export function Byline({ published, updated }: { published: string; updated: string }) {

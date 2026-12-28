@@ -2,6 +2,8 @@ import type { ReactNode } from "react";
 import Link from "@/components/site-link";
 import { AuthorBio, Byline, authorSchema } from "@/components/author";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { FaqList } from "@/components/faq-list";
+import { getGuideLinks } from "@/lib/guide-links";
 import { JsonLd } from "@/components/json-ld";
 import { GUIDE_AUTHOR, type Guide } from "@/lib/guides";
 import type { Crumb } from "@/lib/structured-data";
@@ -60,7 +62,9 @@ export function GuideArticle({
               {paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
             </section>
           ))}
+          {guide.faqs && guide.faqs.length > 0 && <FaqList faqs={guide.faqs} />}
           {children}
+          <RelatedLinks slug={guide.slug} />
           <p className="mt-8 border-t border-slate-200 pt-4">
             <Link href={guide.tool?.href || "/username-search"}>{guide.tool?.label || "Check your own username"}</Link>
             {" "} &middot; {" "}
@@ -70,5 +74,19 @@ export function GuideArticle({
         <AuthorBio />
       </article>
     </main>
+  );
+}
+
+function RelatedLinks({ slug }: { slug: string }) {
+  const { guides, platforms } = getGuideLinks(slug);
+  if (!guides.length && !platforms.length) return null;
+  return (
+    <section aria-labelledby="related-heading">
+      <h2 id="related-heading">Related reading</h2>
+      <ul>
+        {guides.map(({ href, title }) => <li key={href}><Link href={href}>{title}</Link></li>)}
+        {platforms.map(({ href, title }) => <li key={href}><Link href={href}>{title}</Link></li>)}
+      </ul>
+    </section>
   );
 }
