@@ -10,8 +10,8 @@ export const metadata = constructMetadata({
 
 export default function GuidesPage() {
   return (
-    <main className="mx-auto max-w-5xl px-5 py-14 sm:py-20">
-      <h1 className="text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">Privacy and digital footprint guides</h1>
+    <main className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8 lg:py-16">
+      <h1 className="max-w-4xl text-3xl font-bold tracking-tight text-balance text-slate-950 sm:text-4xl lg:text-5xl">Privacy and digital footprint guides</h1>
       <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-600">Find your old accounts, decide what to keep public, and work through account security one step at a time.</p>
       <div className="mt-10 grid gap-4 sm:grid-cols-2">
         {GUIDES.map((guide) => (

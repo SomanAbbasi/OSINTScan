@@ -11,12 +11,12 @@ export const metadata = constructMetadata({
 
 export default function ComparisonsPage() {
   return (
-    <main className="mx-auto max-w-3xl px-5 py-12 sm:py-16">
+    <main className="mx-auto w-full max-w-3xl px-4 py-10 sm:px-6 sm:py-14 lg:py-16">
       <Breadcrumbs items={[
         { name: "Home", path: "/" },
         { name: "Comparisons", path: "/comparisons" },
       ]} />
-      <h1 className="mt-5 text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">Username tool comparisons</h1>
+      <h1 className="mt-5 text-3xl font-bold tracking-tight text-balance text-slate-950 sm:text-4xl lg:text-5xl">Username tool comparisons</h1>
       <p className="mt-5 text-lg leading-8 text-slate-600">
         How popular username search tools differ in the way they check profiles, what they need to run, and which job each suits best.
         Each comparison is based on the projects&apos; public documentation and on how their detection rules work.

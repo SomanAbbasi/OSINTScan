@@ -92,13 +92,13 @@ const categories = [
 export default function FaqPage() {
   const all = categories.flatMap(({ items }) => items);
   return (
-    <main className="mx-auto max-w-3xl px-5 py-12 sm:py-16">
+    <main className="mx-auto w-full max-w-3xl px-4 py-10 sm:px-6 sm:py-14 lg:py-16">
       <JsonLd data={faqSchema(all)} />
       <Breadcrumbs items={[
         { name: "Home", path: "/" },
         { name: "FAQ", path: "/faq" },
       ]} />
-      <h1 className="mt-5 text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">Frequently asked questions</h1>
+      <h1 className="mt-5 text-3xl font-bold tracking-tight text-balance text-slate-950 sm:text-4xl lg:text-5xl">Frequently asked questions</h1>
       <p className="mt-5 text-lg leading-8 text-slate-600">
         How the username search works, what it cannot see, how your searches are handled, and how to use the results responsibly.
       </p>

@@ -50,6 +50,21 @@ export function getApiBase(): string {
   return (process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:8000").replace(/\/+$/, "");
 }
 
+/** Error from the scan API, with the HTTP status (0 when the server could not be reached). */
+export class ScanApiError extends Error {
+  constructor(message: string, readonly status: number, readonly retryAfter?: number) {
+    super(message);
+    this.name = "ScanApiError";
+  }
+}
+
+function errorDetail(data: unknown): string | undefined {
+  const detail = (data as { detail?: unknown } | null)?.detail;
+  if (typeof detail === "string") return detail;
+  if (Array.isArray(detail) && typeof detail[0]?.msg === "string") return detail[0].msg.replace(/^Value error, /, "");
+  return undefined;
+}
+
 export interface CreateScanOptions {
   target?: string;
   username?: string;
@@ -97,12 +112,13 @@ export async function createScan(
         `Unable to reach local backend at ${apiBase}. Please ensure your Python backend is running on port 8000 (uvicorn app.main:app --port 8000).`
       );
     }
-    throw new Error(err.message || "Failed to reach scan backend.");
+    throw new ScanApiError(err?.message || "Failed to reach scan backend.", 0);
   }
 
   if (!res.ok) {
-    const errorData = await res.json().catch(() => ({ detail: "Failed to start scan" }));
-    throw new Error(errorData.detail || `Server returned HTTP ${res.status}`);
+    const errorData = await res.json().catch(() => null);
+    const retryAfter = Number(res.headers.get("Retry-After")) || undefined;
+    throw new ScanApiError(errorDetail(errorData) || `Server returned HTTP ${res.status}`, res.status, retryAfter);
   }
 
   return res.json();

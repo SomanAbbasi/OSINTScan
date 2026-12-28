@@ -65,14 +65,14 @@ export default async function PlatformPage({ params }: Props) {
   const { article, platform, restored, name } = getPlatformPage(slug);
 
   return (
-    <main className="mx-auto max-w-5xl space-y-6 px-5 py-14 sm:py-16">
+    <main className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8 lg:py-16 space-y-6">
       <AdSenseScript pathname={`/platforms/${slug}`} />
       <Breadcrumbs items={[
         { name: "Home", path: "/" },
         { name: "Platforms", path: "/platforms" },
         { name, path: `/platforms/${slug}` },
       ]} />
-      <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">{name} username search</h1>
+      <h1 className="max-w-4xl text-3xl font-bold tracking-tight text-balance text-slate-950 sm:text-4xl lg:text-5xl">{name} username search</h1>
       {article && (
         <>
           <JsonLd data={{
@@ -91,7 +91,7 @@ export default async function PlatformPage({ params }: Props) {
           </p>
         </>
       )}
-      <p className="max-w-3xl text-lg leading-8 text-slate-600">
+      <p className="max-w-3xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
         {article?.intro || (restored
           ? `Review a username you have used on ${name}. ${name} is checked by hand rather than by the automated scanner, so confirm the profile on the official website and use the scan below to find the same handle on other public platforms.`
           : `Check a username you have used on ${name}. Use the official website or app to confirm a match and update your account settings.`)}
@@ -111,7 +111,7 @@ export default async function PlatformPage({ params }: Props) {
           <Link className="underline" href="/username-search">OSINTScan username search</Link> to review the same handle across supported public platforms.
         </p>
       )}
-      <div className="reading-copy mx-auto max-w-3xl">
+      <div className="reading-copy max-w-3xl">
         {article ? (
           <>
             <h2>How to review your {name} account</h2>

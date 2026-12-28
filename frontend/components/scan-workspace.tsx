@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { cancelScan, createScan, getScanEventsUrl, getScanSummary } from "@/lib/api-client";
+import { ScanApiError, cancelScan, createScan, getScanEventsUrl, getScanSummary } from "@/lib/api-client";
 import { filterResults, sortResults } from "@/lib/platform-utils";
 import type { PlatformResult, ScanResponse, ScanSummary } from "@/lib/types";
 import { UsernameSearchForm } from "./username-search-form";
@@ -15,6 +15,32 @@ import { PrintableReport } from "./printable-report";
 import { Pagination } from "./pagination";
 
 type SortOrder = Parameters<typeof sortResults>[1];
+
+const isTransient = (err: unknown) =>
+  !(err instanceof ScanApiError) || err.status === 0 || err.status >= 500;
+
+/** Retries once after a short pause when the network or the server briefly fails. */
+async function createScanWithRetry(username: string) {
+  try {
+    return await createScan({ target: username, engines: ["whatsmyname"] });
+  } catch (err) {
+    if (!isTransient(err)) throw err;
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+    return createScan({ target: username, engines: ["whatsmyname"] });
+  }
+}
+
+function startErrorMessage(err: unknown) {
+  if (err instanceof ScanApiError) {
+    if (err.status === 429) {
+      return `You have started several checks in a short time. Try again in ${err.retryAfter ? `${Math.ceil(err.retryAfter / 60)} minute(s)` : "a few minutes"}.`;
+    }
+    if (err.status === 400 || err.status === 422) {
+      return `${err.message} Reload the page if the problem continues.`;
+    }
+  }
+  return "The check could not reach the scan server. Check your connection, allow api.osintscan.app if you use a content blocker, and try again.";
+}
 
 export function ScanWorkspace({ allowedIds }: { allowedIds: string[] }) {
   const [scan, setScan] = useState<ScanResponse | null>(null);
@@ -110,10 +136,10 @@ export function ScanWorkspace({ allowedIds }: { allowedIds: string[] }) {
     setStatusFilter("matches");
     setSearchQuery("");
     try {
-      const active = await createScan({ target: username, engines: ["whatsmyname"] });
+      const active = await createScanWithRetry(username);
       setScan(active);
-    } catch {
-      setError("The check could not start. Wait a moment and try again.");
+    } catch (err) {
+      setError(startErrorMessage(err));
     } finally {
       setSubmitting(false);
     }
@@ -160,7 +186,7 @@ export function ScanWorkspace({ allowedIds }: { allowedIds: string[] }) {
   } : null;
 
   return (
-    <div id="scanner" className="scroll-mt-6 space-y-5 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+    <div id="scanner" className="min-w-0 scroll-mt-6 space-y-5 rounded-2xl border border-slate-200 bg-white p-4 sm:p-6">
       <UsernameSearchForm onSearch={start} isLoading={submitting || running} />
       <PrivacyNotice />
       {running && scan && <ScanProgress totalChecked={results.length} totalPlatforms={scan.totalPlatforms} currentPlatform={currentPlatform} onCancel={stop} isCancelling={cancelling} />}

@@ -62,7 +62,8 @@ body {
 }
 
 
-.reading-copy { color: #334155; line-height: 1.8; }
+.reading-copy { color: #334155; line-height: 1.8; overflow-wrap: break-word; min-width: 0; }
+.reading-copy a, .reading-copy code { overflow-wrap: anywhere; }
 .reading-copy h2 { margin-top: 2.2rem; margin-bottom: .75rem; color: #0f172a; font-size: 1.5rem; font-weight: 700; line-height: 1.3; }
 .reading-copy h3 { margin-top: 1.4rem; color: #0f172a; font-size: 1.1rem; font-weight: 700; }
 .reading-copy p, .reading-copy ul, .reading-copy ol, .reading-copy details { margin-block: .75rem; }

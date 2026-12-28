@@ -35,14 +35,14 @@ const faqs = [
 
 export default function HomePage() {
   return (
-    <main className="mx-auto max-w-6xl px-5 py-12 sm:py-16">
+    <main className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8 lg:py-16">
       <JsonLd data={websiteSchema} />
       <section className="space-y-6">
-        <h1 className="max-w-4xl text-4xl font-bold tracking-tight text-slate-950 sm:text-6xl">Check your own digital footprint</h1>
-        <p className="max-w-2xl text-lg leading-8 text-slate-600">{brandDescription}</p>
+        <h1 className="max-w-4xl text-3xl font-bold tracking-tight text-balance text-slate-950 sm:text-4xl lg:text-5xl">Check your own digital footprint</h1>
+        <p className="max-w-3xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">{brandDescription}</p>
         <ScanWorkspace allowedIds={reviewedPlatformIds} />
       </section>
-      <div className="reading-copy mx-auto mt-10 max-w-3xl">
+      <div className="reading-copy mt-10 max-w-3xl sm:mt-12">
         <h2>Start with a username you remember using</h2>
         <p>Your old usernames can connect to profiles you created for a game, a forum, a public project, or a service you no longer use. Those profiles may still show biographies, links, and posts from a time when you had different privacy preferences.</p>
         <p>Think of a username you entered yourself during registration. If you had different handles for work and hobbies, check them separately. Your password manager and registration emails are also useful because they can confirm which services you actually used. Keep anything sensitive out of the search field and in your own records.</p>

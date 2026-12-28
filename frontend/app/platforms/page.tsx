@@ -14,8 +14,8 @@ export default function PlatformsPage() {
   const platforms = getAllPlatforms();
   const categories = Array.from(new Set(platforms.map(({ category }) => category))).sort();
   return (
-    <main className="mx-auto max-w-6xl space-y-6 px-5 py-14">
-      <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Public profile coverage</h1>
+    <main className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8 lg:py-16 space-y-6">
+      <h1 className="max-w-4xl text-3xl font-bold tracking-tight text-balance text-slate-950 sm:text-4xl lg:text-5xl">Public profile coverage</h1>
       <p className="max-w-2xl leading-7 text-slate-600">
         Browse the {platforms.length} platform rules in the username self-audit. Each check evaluates a public profile signal.
         Results can become stale as platforms change. <Link href="/how-it-works">How the checks work</Link>.
